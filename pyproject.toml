@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "maturabank"
+version = "0.1.0"
+description = "MaturaBank – otwarty bank zadań maturalnych"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7", "jinja2>=3.1"]
+
+[project.optional-dependencies]
+ingest = ["pymupdf>=1.24"]
+dev = ["pytest>=8", "ruff>=0.5", "maturabank[ingest]"]
+
+[project.scripts]
+maturabank = "maturabank.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maturabank"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

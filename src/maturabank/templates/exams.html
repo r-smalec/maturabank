@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Arkusze maturalne</h1>
+<p class="lead">Oficjalne arkusze z fizyki, poziom rozszerzony, termin główny.</p>
+<table class="exams"><thead><tr><th>Rok</th><th>Formuła</th><th>Zadania</th><th>Dokumenty</th></tr></thead><tbody>
+{% for s, e in exams %}
+<tr><th scope="row"><a href="{{ url('/arkusze/' ~ e.year ~ '/') }}">{{ e.year }}</a></th><td>{{ e.formula }}</td><td>{{ e.tasks|length }}</td><td class="src">{% for d in e.documents %}<a href="{{ d.url }}">{{ 'Arkusz' if d.kind == 'paper' else 'Zasady oceniania' }}</a> {% endfor %}</td></tr>
+{% endfor %}
+</tbody></table>
+<p class="note">Arkuszy sprzed {{ totals.year_from }} roku i terminów dodatkowych jeszcze nie ma w bazie.</p>
+{% endblock %}

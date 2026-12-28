@@ -1,0 +1,1190 @@
+{
+  "id": "physics-2017-main-f2015-ext",
+  "subject": "physics",
+  "year": 2017,
+  "session": "main",
+  "cover_date": "2017-05-18",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MFA-R1_1P-172",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7751/799532b6265adad69c5886d67d9065dadb0834a94b55e7967b1f43cc15bcd65b",
+      "sha256": "21235e2f7b8c5a6c30dc8c737d1e430edee5cf65202ec511b39fa55388120634",
+      "pages": 18
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7752/9db48d52d2806443dda735cec7499a208f67b5ed15f3078cec77eb7e0ba55ab4",
+      "sha256": "fb0c928bb117f1689ae44095ea5c95770c6962705d17e4ef7dbeef8c272e3ccf",
+      "pages": 24
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2017-main-f2015-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "extended",
+            "text": "wykorzystuje związki pomiędzy położeniem, prędkością i przyśpieszeniem w ruchu […] jednostajnie zmiennym do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.12",
+            "stage": "extended",
+            "text": "posługuje się pojęciem siły tarcia do wyjaśniania ruchu ciał."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 3,
+        "paper_page": 2,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "extended",
+            "text": "wykorzystuje związki pomiędzy położeniem, prędkością i przyśpieszeniem w ruchu […] jednostajnie zmiennym do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "1.1",
+            "stage": "extended",
+            "text": "wykonuje działania na wektorach (dodawanie, […], rozkładanie na składowe)."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "1.8",
+            "stage": "extended",
+            "text": "wyjaśnia ruch ciał na podstawie drugiej zasady dynamiki Newtona."
+          },
+          {
+            "code": "1.9",
+            "stage": "extended",
+            "text": "stosuje trzecią zasadę dynamiki Newtona do opisu zachowania się ciał."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "9.8",
+            "stage": "extended",
+            "text": "oblicza strumień indukcji magnetycznej przez powierzchnię."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "9.8",
+            "stage": "extended",
+            "text": "oblicza strumień indukcji magnetycznej przez powierzchnię."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "9.9",
+            "stage": "extended",
+            "text": "analizuje napięcie uzyskiwane na końcach przewodnika podczas jego ruchu w polu magnetycznym."
+          },
+          {
+            "code": "9.10",
+            "stage": "extended",
+            "text": "oblicza siłę elektromotoryczną powstającą w wyniku zjawiska indukcji elektromagnetycznej."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "1.12",
+            "stage": "lower",
+            "text": "opisuje wpływ oporów ruchu na poruszające się ciała."
+          },
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "szacuje wartość spodziewanego wyniku obliczeń, krytycznie analizuje realność otrzymanego wyniku."
+          },
+          {
+            "code": "1.8",
+            "stage": "extended",
+            "text": "wyjaśnia ruch ciał na podstawie drugiej zasady dynamiki Newtona."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "1.12",
+            "stage": "lower",
+            "text": "opisuje wpływ oporów ruchu na poruszające się ciała."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "extended",
+            "text": "wykorzystuje związki pomiędzy położeniem, prędkością i przyśpieszeniem w ruchu […] jednostajnie zmiennym do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "2.9",
+            "stage": "extended",
+            "text": "uwzględnia energię kinetyczną ruchu obrotowego w bilansie energii."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "basic",
+            "text": "[…] opisuje ruch sztucznych satelitów wokół Ziemi […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "orbits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "basic",
+            "text": "posługuje się pojęciem […] satelity geostacjonarnego; opisuje ruch sztucznych satelitów wokół Ziemi (jakościowo), wskazuje siłę grawitacji jako siłę dośrodkową."
+          },
+          {
+            "code": "4.7",
+            "stage": "extended",
+            "text": "oblicza okres ruchu satelitów (bez napędu) wokół Ziemi."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "orbits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-7-1",
+      "official": {
+        "number": "7.1",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "lower",
+            "text": "opisuje zachowanie się ciał na podstawie pierwszej zasady dynamiki Newtona."
+          },
+          {
+            "code": "4.2",
+            "stage": "lower",
+            "text": "opisuje jakościowo oddziaływanie ładunków jednoimiennych i różnoimiennych."
+          },
+          {
+            "code": "1.13",
+            "stage": "extended",
+            "text": "składa i rozkłada siły działające wzdłuż prostych nierównoległych."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-7-2",
+      "official": {
+        "number": "7.2",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "1.9",
+            "stage": "lower",
+            "text": "posługuje się pojęciem siły ciężkości."
+          },
+          {
+            "code": "4.2",
+            "stage": "lower",
+            "text": "opisuje jakościowo oddziaływanie ładunków jednoimiennych i różnoimiennych."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "7.2",
+            "stage": "lower",
+            "text": "wyjaśnia powstawanie obszarów cienia i półcienia za pomocą prostoliniowego rozchodzenia się światła w ośrodku jednorodnym."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "3.6",
+            "stage": "lower",
+            "text": "posługuje się pojęciem ciśnienia (w tym ciśnienia hydrostatycznego […])."
+          },
+          {
+            "code": "3.7",
+            "stage": "lower",
+            "text": "formułuje prawo Pascala i podaje przykłady jego zastosowania."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "3.6",
+            "stage": "lower",
+            "text": "posługuje się pojęciem ciśnienia (w tym ciśnienia hydrostatycznego […])."
+          },
+          {
+            "code": "3.7",
+            "stage": "lower",
+            "text": "formułuje prawo Pascala i podaje przykłady jego zastosowania."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 9,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "2.10",
+            "stage": "lower",
+            "text": "posługuje się pojęciem ciepła właściwego, ciepła topnienia i ciepła parowania."
+          },
+          {
+            "code": "5.12",
+            "stage": "extended",
+            "text": "wykorzystuje pojęcie ciepła właściwego oraz ciepła przemiany fazowej w analizie bilansu cieplnego."
+          },
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "szacuje wartość spodziewanego wyniku obliczeń, krytycznie analizuje realność otrzymanego wyniku."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "6.10",
+            "stage": "extended",
+            "text": "opisuje zjawisko interferencji, wyznacza długość fali na podstawie obrazu interferencyjnego."
+          },
+          {
+            "code": "10.6",
+            "stage": "extended",
+            "text": "stosuje prawa odbicia i załamania fal do wyznaczenia biegu promieni w pobliżu granicy dwóch ośrodków."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mechanical-waves",
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "7.11",
+            "stage": "lower",
+            "text": "podaje przybliżoną wartość prędkości światła w próżni; wskazuje prędkość światła jako maksymalną prędkość przepływu informacji."
+          },
+          {
+            "code": "6.8",
+            "stage": "extended",
+            "text": "stosuje w obliczeniach związek między parametrami fali: długością, częstotliwością, okresem, prędkością."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "wave-optics",
+          "mechanical-waves"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "10.8",
+            "stage": "extended",
+            "text": "[…] wyjaśnia konstrukcje tworzenia obrazów rzeczywistych […] otrzymywane za pomocą soczewek skupiających i rozpraszających."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "10.9",
+            "stage": "extended",
+            "text": "[…] wyznacza położenie i powiększenie otrzymanych obrazów."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "2.2",
+            "stage": "extended",
+            "text": "rozróżnia pojęcia: masa i moment bezwładności."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "5.1",
+            "stage": "lower",
+            "text": "nazywa bieguny magnetyczne magnesów trwałych i opisuje charakter oddziaływania między nimi."
+          },
+          {
+            "code": "5.4",
+            "stage": "lower",
+            "text": "opisuje działanie przewodnika z prądem na igłę magnetyczną."
+          },
+          {
+            "code": "5.5",
+            "stage": "lower",
+            "text": "opisuje działanie elektromagnesu […]."
+          },
+          {
+            "code": "9.1",
+            "stage": "extended",
+            "text": "szkicuje przebieg linii pola magnetycznego w pobliżu […] przewodników z prądem (przewodnik liniowy, pętla, zwojnica)."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "9.2",
+            "stage": "extended",
+            "text": "oblicza wektor indukcji magnetycznej wytworzonej przez przewodniki z prądem ([…] pętla, zwojnica)."
+          },
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "szacuje wartość spodziewanego wyniku obliczeń, krytycznie analizuje realność otrzymanego wyniku."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-14-3",
+      "official": {
+        "number": "14.3",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "[…] krytycznie analizuje realność otrzymanego wyniku."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-14-4",
+      "official": {
+        "number": "14.4",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "12.6",
+            "stage": "extended",
+            "text": "opisuje podstawowe zasady niepewności pomiaru ([…] obliczanie niepewności względnej […])."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-14-5",
+      "official": {
+        "number": "14.5",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "9.2",
+            "stage": "extended",
+            "text": "oblicza wektor indukcji magnetycznej wytworzonej przez przewodniki z prądem ([…] pętla, zwojnica)."
+          },
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "[…] krytycznie analizuje realność otrzymanego wyniku."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 14,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "4.7",
+            "stage": "lower",
+            "text": "posługuje się pojęciem natężenia prądu elektrycznego."
+          },
+          {
+            "code": "12.7",
+            "stage": "extended",
+            "text": "szacuje wartość spodziewanego wyniku obliczeń […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "7.1",
+            "stage": "extended",
+            "text": "wykorzystuje prawo Coulomba […]."
+          },
+          {
+            "code": "1.8",
+            "stage": "extended",
+            "text": "wyjaśnia ruch ciał na podstawie drugiej zasady dynamiki Newtona."
+          },
+          {
+            "code": "1.9",
+            "stage": "extended",
+            "text": "stosuje trzecią zasadę dynamiki Newtona do opisu zachowania się ciał."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "1.10",
+            "stage": "extended",
+            "text": "wykorzystuje zasadę zachowania pędu […]."
+          },
+          {
+            "code": "3.2",
+            "stage": "extended",
+            "text": "oblicza wartość energii kinetycznej […]."
+          },
+          {
+            "code": "3.1",
+            "stage": "basic",
+            "text": "posługuje się pojęciami pierwiastek, jądro atomowe, izotop […] podaje skład jądra atomowego na podstawie liczby masowej i atomowej."
+          },
+          {
+            "code": "3.5",
+            "stage": "basic",
+            "text": "opisuje reakcje jądrowe, stosując zasadę zachowania liczby nukleonów […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions",
+          "momentum",
+          "work-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-16-3",
+      "official": {
+        "number": "16.3",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "3.4",
+            "stage": "basic",
+            "text": "opisuje rozpad izotopu promieniotwórczego, posługując się pojęciem czasu połowicznego rozpadu; rysuje wykres zależności liczby jąder, które uległy rozpadowi od czasu […]."
+          },
+          {
+            "code": "12.4",
+            "stage": "extended",
+            "text": "interpoluje, ocenia orientacyjnie wartość pośrednią (interpolowaną) między danymi […] także za pomocą wykresu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "2.5",
+            "stage": "basic",
+            "text": "interpretuje zasadę zachowania energii przy przejściach elektronu między poziomami energetycznymi w atomie z udziałem fotonu."
+          },
+          {
+            "code": "11.1",
+            "stage": "extended",
+            "text": "opisuje założenia kwantowego modelu światła."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "atomic-physics",
+          "photons-photoelectric"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "7.10",
+            "stage": "lower",
+            "text": "opisuje światło białe jako mieszaninę barw, a światło lasera jako światło jednobarwne."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "wave-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-17-3",
+      "official": {
+        "number": "17.3",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "11.1",
+            "stage": "extended",
+            "text": "opisuje założenia kwantowego modelu światła."
+          },
+          {
+            "code": "11.3",
+            "stage": "extended",
+            "text": "stosuje zasadę zachowania energii do wyznaczania częstotliwości promieniowania emitowanego i absorbowanego przez atomy."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric",
+          "atomic-physics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-17-4",
+      "official": {
+        "number": "17.4",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "1.2",
+            "stage": "basic",
+            "text": "[…] wskazuje przykłady sił pełniących rolę siły dośrodkowej."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circular-motion"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2017-main-f2015-ext-17-5",
+      "official": {
+        "number": "17.5",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "2.3",
+            "stage": "basic",
+            "text": "opisuje budowę atomu wodoru, stan podstawowy i stany wzbudzone."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "atomic-physics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

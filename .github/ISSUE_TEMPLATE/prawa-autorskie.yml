@@ -1,0 +1,17 @@
+name: Prawa autorskie
+description: Zgłoszenie dotyczące praw do materiału
+title: "[Prawa autorskie] "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Adres strony MaturaBank
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Czego dotyczy zgłoszenie?
+      description: Zgłoszenie jest publiczne. Nie podawaj danych osobowych.
+    validations:
+      required: true

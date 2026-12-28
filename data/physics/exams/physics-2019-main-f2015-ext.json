@@ -1,0 +1,995 @@
+{
+  "id": "physics-2019-main-f2015-ext",
+  "subject": "physics",
+  "year": 2019,
+  "session": "main",
+  "cover_date": "2019-05-20",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MFA-R1_1P-192",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7516/fee88ae9a6e103e8e1f99fe92180c736da44e4aa9cb7b1234291494acc20634b",
+      "sha256": "8d624770445957b71b5011b4334dbef3fe57a13d2cb571fb0873eb65e111f342",
+      "pages": 20
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7517/e585cabefc5f63e08ce95e13f9ecb84d78b8079f91ef0f121e3c3039beee315d",
+      "sha256": "3bfcdd3aa0d8fefe47527e6e1f32abbbd626da63604c6f7aa0fd496f1969cd2e",
+      "pages": 24
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2019-main-f2015-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.15",
+            "stage": "extended",
+            "text": "analizuje ruch ciał w dwóch wymiarach na przykładzie rzutu poziomego"
+          },
+          {
+            "code": "1.6",
+            "stage": "extended",
+            "text": "oblicza parametry ruchu podczas swobodnego spadku."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "projectile-motion",
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.15",
+            "stage": "extended",
+            "text": "analizuje ruch ciał w dwóch wymiarach na przykładzie rzutu poziomego"
+          },
+          {
+            "code": "1.4",
+            "stage": "extended",
+            "text": "wykorzystuje związki pomiędzy położeniem, prędkością, i przyspieszeniem w ruchu jednostajnym i jednostajnie zmiennym do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "projectile-motion",
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "1.5",
+            "stage": "extended",
+            "text": "[…] interpretuje wykresy zależności parametrów ruchu od czasu"
+          },
+          {
+            "code": "3.2",
+            "stage": "extended",
+            "text": "oblicza wartość energii kinetycznej ciał […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics",
+          "work-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-1-4",
+      "official": {
+        "number": "1.4",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "1.15",
+            "stage": "extended",
+            "text": "analizuje ruch ciał w dwóch wymiarach na przykładzie rzutu poziomego."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "basic",
+            "text": "wyjaśnia, na czym polega stan nieważkości, i podaje warunki jego występowania"
+          },
+          {
+            "code": "1.11",
+            "stage": "extended",
+            "text": "wyjaśnia różnice między opisem ruchu ciał w układach inercjalnych i nieinercjalnych"
+          },
+          {
+            "code": "1.7",
+            "stage": "extended",
+            "text": "opisuje swobodny ruch ciał."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "gravitational-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "1.8",
+            "stage": "extended",
+            "text": "wyjaśnia ruch ciał na podstawie drugiej zasady dynamiki Newtona"
+          },
+          {
+            "code": "1.9",
+            "stage": "extended",
+            "text": "stosuje trzecią zasadę dynamiki Newtona do opisu zachowania się ciał"
+          },
+          {
+            "code": "2.7",
+            "stage": "extended",
+            "text": "analizuje ruch obrotowy bryły sztywnej pod wpływem momentu sił"
+          },
+          {
+            "code": "1.1",
+            "stage": "extended",
+            "text": "[…] wykonuje działania na wektorach."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "rigid-body"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 5,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "extended",
+            "text": "wykorzystuje związki pomiędzy położeniem, prędkością, i przyspieszeniem w ruchu jednostajnym i jednostajnie zmiennym do obliczania parametrów ruchu"
+          },
+          {
+            "code": "12.6",
+            "stage": "extended",
+            "text": "opisuje podstawowe zasady niepewności pomiaru (szacowanie niepewności pomiaru […], wskazywanie wielkości, której pomiar ma decydujący wkład na niepewność otrzymanego wyniku wyznaczonej wielkości fizycznej). a) (0–2)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "2.2",
+            "stage": "extended",
+            "text": "rozróżnia pojęcia: masa i moment bezwładności"
+          },
+          {
+            "code": "2.7",
+            "stage": "extended",
+            "text": "analizuje ruch obrotowy bryły sztywnej pod wpływem momentu sił"
+          },
+          {
+            "code": "2.9",
+            "stage": "extended",
+            "text": "uwzględnia energię kinetyczną ruchu obrotowego w bilansie energii"
+          },
+          {
+            "code": "3.3",
+            "stage": "extended",
+            "text": "wykorzystuje zasadę zachowania energii mechanicznej do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body",
+          "work-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-3-4",
+      "official": {
+        "number": "3.4",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "2.2",
+            "stage": "extended",
+            "text": "rozróżnia pojęcia: masa i moment bezwładności"
+          },
+          {
+            "code": "2.7",
+            "stage": "extended",
+            "text": "analizuje ruch obrotowy bryły sztywnej pod wpływem momentu sił"
+          },
+          {
+            "code": "1.8",
+            "stage": "extended",
+            "text": "wyjaśnia ruch ciał na podstawie drugiej zasady dynamiki Newtona."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body",
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-4",
+      "official": {
+        "number": "4",
+        "points": 4,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "6.1",
+            "stage": "extended",
+            "text": "analizuje ruch pod wpływem sił sprężystych (harmonicznych) […]"
+          },
+          {
+            "code": "6.3",
+            "stage": "extended",
+            "text": "oblicza okres drgań ciężarka na sprężynie […]"
+          },
+          {
+            "code": "8.11",
+            "stage": "lower",
+            "text": "zapisuje wynik pomiaru lub obliczenia fizycznego jako przybliżony."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "harmonic-motion"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "1.2",
+            "stage": "basic",
+            "text": "opisuje zależności między siłą dośrodkową a masą, prędkością liniową i promieniem […]"
+          },
+          {
+            "code": "1.6",
+            "stage": "basic",
+            "text": "wskazuje siłę grawitacji jako siłę dośrodkową"
+          },
+          {
+            "code": "1.14",
+            "stage": "extended",
+            "text": "oblicza parametry ruchu jednostajnego po okręgu, opisuje wektory prędkości i przyspieszenia dośrodkowego"
+          },
+          {
+            "code": "4.6",
+            "stage": "extended",
+            "text": "Wyjaśnia pojęcie pierwszej i drugiej prędkości kosmicznej, oblicza ich wartości […]"
+          },
+          {
+            "code": "2.8",
+            "stage": "extended",
+            "text": "stosuje zasadę zachowania momentu pędu do analizy ruchu"
+          },
+          {
+            "code": "3.3",
+            "stage": "extended",
+            "text": "wykorzystuje zasadę zachowania energii mechanicznej do obliczania parametrów ruchu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circular-motion",
+          "orbits",
+          "rigid-body",
+          "work-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 3,
+        "paper_page": 11,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "12.2",
+            "stage": "extended",
+            "text": "samodzielnie wykonuje poprawne wykresy (właściwe oznaczenie i opis osi, wybór skali, oznaczenie niepewności punktów pomiarowych)"
+          },
+          {
+            "code": "12.5",
+            "stage": "extended",
+            "text": "dopasowuje prostą y = ax + b do wykresu i ocenia trafność tego dopasowania; oblicza wartości współczynników a i b. a) (0–1)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrostatics"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 5,
+        "paper_page": 11,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "lower",
+            "text": "opisuje zachowanie się ciał na podstawie pierwszej zasady dynamiki Newtona"
+          },
+          {
+            "code": "3.3",
+            "stage": "lower",
+            "text": "posługuje się pojęciem gęstości"
+          },
+          {
+            "code": "3.8",
+            "stage": "lower",
+            "text": "analizuje i porównuje wartości sił wyporu dla ciał zanurzonych w cieczy lub gazie"
+          },
+          {
+            "code": "3.9",
+            "stage": "lower",
+            "text": "wyjaśnia pływanie ciał na podstawie prawa Archimedesa."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrostatics",
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-7-1",
+      "official": {
+        "number": "7.1",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "7.5",
+            "stage": "lower",
+            "text": "opisuje (jakościowo) bieg promieni przy przejściu światła z ośrodka rzadszego do ośrodka gęstszego optycznie i odwrotnie"
+          },
+          {
+            "code": "7.6",
+            "stage": "lower",
+            "text": "opisuje bieg promieni przechodzących przez soczewkę skupiającą i rozpraszającą […]"
+          },
+          {
+            "code": "10.6",
+            "stage": "extended",
+            "text": "stosuje prawo […] załamania fal do wyznaczenia biegu promieni w pobliżu granicy dwóch ośrodków."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-7-2",
+      "official": {
+        "number": "7.2",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "10.8",
+            "stage": "extended",
+            "text": "rysuje i wyjaśnia konstrukcje tworzenia obrazów rzeczywistych i pozornych otrzymywane za pomocą soczewek skupiających i rozpraszających."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-7-3",
+      "official": {
+        "number": "7.3",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "10.9",
+            "stage": "extended",
+            "text": "stosuje równanie soczewki, wyznacza położenie i powiększenie otrzymanych obrazów."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 13,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "11.1",
+            "stage": "extended",
+            "text": "opisuje założenia kwantowego modelu światła"
+          },
+          {
+            "code": "11.2",
+            "stage": "extended",
+            "text": "stosuje zależność między energią fotonu a częstotliwością i długością fali […]"
+          },
+          {
+            "code": "11.3",
+            "stage": "extended",
+            "text": "stosuje zasadę zachowania energii do wyznaczenia częstotliwości promieniowania emitowanego i absorbowanego przez atomy"
+          },
+          {
+            "code": "6.8",
+            "stage": "extended",
+            "text": "stosuje w obliczeniach związek między parametrami fali: długością, częstotliwością, okresem, prędkością."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric",
+          "atomic-physics",
+          "mechanical-waves"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 2,
+        "paper_page": 14,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "1.2",
+            "stage": "basic",
+            "text": "[…] wskazuje przykłady sił pełniących rolę siły dośrodkowej"
+          },
+          {
+            "code": "1.1",
+            "stage": "extended",
+            "text": "[…] wykonuje działania na wektorach"
+          },
+          {
+            "code": "9.3",
+            "stage": "extended",
+            "text": "analizuje ruch cząstki naładowanej w stałym jednorodnym polu magnetycznym."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circular-motion",
+          "magnetic-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 3,
+        "paper_page": 15,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "1.2",
+            "stage": "basic",
+            "text": "opisuje zależności między siłą dośrodkową a masą, prędkością liniową i promieniem […]"
+          },
+          {
+            "code": "9.3",
+            "stage": "extended",
+            "text": "analizuje ruch cząstki naładowanej w stałym jednorodnym polu magnetycznym"
+          },
+          {
+            "code": "7.11",
+            "stage": "extended",
+            "text": "analizuje ruch cząstki naładowanej w stałym jednorodnym polu elektrycznym"
+          },
+          {
+            "code": "2.3",
+            "stage": "lower",
+            "text": "opisuje wpływ wykonanej pracy na zmianę energii"
+          },
+          {
+            "code": "3.2",
+            "stage": "extended",
+            "text": "oblicza wartość energii kinetycznej ciał […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "work-energy",
+          "circular-motion",
+          "magnetic-field",
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-10-1",
+      "official": {
+        "number": "10.1",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "5.2",
+            "stage": "extended",
+            "text": "opisuje przemianę […] izobaryczną i izochoryczną"
+          },
+          {
+            "code": "5.3",
+            "stage": "extended",
+            "text": "interpretuje wykresy ilustrujące przemiany gazu doskonałego"
+          },
+          {
+            "code": "5.6",
+            "stage": "extended",
+            "text": "oblicza […] pracę wykonaną w przemianie izobarycznej."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ideal-gas",
+          "laws-of-thermodynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-10-2",
+      "official": {
+        "number": "10.2",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "5.5",
+            "stage": "extended",
+            "text": "stosuje pierwszą zasadę termodynamiki, odróżnia przekaz energii w formie pracy od przekazu energii w formie ciepła"
+          },
+          {
+            "code": "5.6",
+            "stage": "extended",
+            "text": "oblicza zmianę energii wewnętrznej w przemianie izobarycznej i izochorycznej oraz pracę wykonaną w przemianie izobarycznej"
+          },
+          {
+            "code": "5.10",
+            "stage": "extended",
+            "text": "analizuje przedstawione cykle termodynamiczne […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "laws-of-thermodynamics",
+          "heat-engines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-10-3",
+      "official": {
+        "number": "10.3",
+        "points": 3,
+        "paper_page": 16,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "5.5",
+            "stage": "extended",
+            "text": "stosuje pierwszą zasadę termodynamiki, odróżnia przekaz energii w formie pracy od przekazu energii w formie ciepła"
+          },
+          {
+            "code": "5.10",
+            "stage": "extended",
+            "text": "analizuje przedstawione cykle termodynamiczne, oblicza sprawność silników cieplnych w oparciu o wymieniane ciepło i wykonaną pracę."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "laws-of-thermodynamics",
+          "heat-engines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "8.3",
+            "stage": "extended",
+            "text": "rysuje charakterystykę prądowo-napięciową opornika podlegającego prawu Ohma"
+          },
+          {
+            "code": "8.4",
+            "stage": "extended",
+            "text": "stosuje prawa Kirchhoffa do analizy obwodów elektrycznych"
+          },
+          {
+            "code": "8.5",
+            "stage": "extended",
+            "text": "oblicza opór zastępczy oporników połączonych szeregowo i równolegle."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 2,
+        "paper_page": 18,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "4.9",
+            "stage": "lower",
+            "text": "posługuje się pojęciem oporu elektrycznego, stosuje prawo Ohma w prostych obwodach elektrycznych"
+          },
+          {
+            "code": "8.1",
+            "stage": "extended",
+            "text": "wyjaśnia pojęcie siły elektromotorycznej ogniwa"
+          },
+          {
+            "code": "8.4",
+            "stage": "extended",
+            "text": "stosuje prawa Kirchhoffa do analizy obwodów elektrycznych"
+          },
+          {
+            "code": "8.5",
+            "stage": "extended",
+            "text": "oblicza opór zastępczy oporników połączonych szeregowo i równolegle."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 2,
+        "paper_page": 19,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "3.2",
+            "stage": "basic",
+            "text": "posługuje się pojęciami: energii spoczynkowej […]"
+          },
+          {
+            "code": "3.5",
+            "stage": "basic",
+            "text": "opisuje reakcje jądrowe, stosując […] zasadę zachowania energii"
+          },
+          {
+            "code": "3.10",
+            "stage": "basic",
+            "text": "opisuje działanie elektrowni atomowej"
+          },
+          {
+            "code": "12.8",
+            "stage": "extended",
+            "text": "przedstawia […] tezy poznanego artykułu popularnonaukowego z dziedziny fizyki."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions",
+          "mass-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 3,
+        "paper_page": 19,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "3.5",
+            "stage": "basic",
+            "text": "opisuje reakcje jądrowe, stosując zasadę zachowania liczby nukleonów i zasadę zachowania ładunku oraz zasadę zachowania energii."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2019-main-f2015-ext-12-3",
+      "official": {
+        "number": "12.3",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "12.8",
+            "stage": "extended",
+            "text": "przedstawia własnymi słowami główne tezy poznanego artykułu popularnonaukowego z dziedziny fizyki."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

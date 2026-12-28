@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<h1>Wyszukiwarka zadań</h1>
+{{ m.filters(subjects) }}
+<noscript><p class="note">Filtry wymagają JavaScriptu. Poniżej jest pełna lista, a zadania według tematów znajdziesz na stronie <a href="{{ url('/fizyka/') }}">Fizyka</a>.</p></noscript>
+<table class="tasks" data-list>
+{{ m.head() }}
+<tbody>
+{% for s, exam, task in all_tasks %}{{ m.row(s, exam, task) }}{% endfor %}
+</tbody></table>
+{% endblock %}

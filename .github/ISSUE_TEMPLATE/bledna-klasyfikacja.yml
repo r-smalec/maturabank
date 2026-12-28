@@ -1,0 +1,23 @@
+name: Błędna klasyfikacja
+description: Zadanie przypisane do złego zagadnienia
+title: "[Klasyfikacja] "
+body:
+  - type: input
+    id: task_id
+    attributes:
+      label: Identyfikator zadania
+      description: Znajdziesz go na stronie zadania, w części Dane.
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Właściwe zagadnienie
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Uzasadnienie
+    validations:
+      required: false

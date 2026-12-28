@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<h1>{{ topic.name }} – zadania maturalne z {{ subject.taxonomy.name_genitive }}</h1>
+<p class="lead">{{ topic.description }}</p>
+<p>W bazie: {{ tasks_label(rows|length) }} ({{ span }}).</p>
+{% if topic.children %}
+<h2>Zagadnienia</h2>
+<ul class="areas">
+{% for leaf in topic.children %}{% set k = subject.tasks_in(leaf.id)|length %}{% if k %}
+  <li><a href="{{ url(topic_path(subject, leaf)) }}">{{ leaf.name }}</a> <span>{{ k }}</span></li>
+{% endif %}{% endfor %}
+</ul>
+{% endif %}
+<h2>Zadania</h2>
+{{ m.filters() }}
+<table class="tasks" data-list>
+{{ m.head() }}
+<tbody>
+{% for exam, task in rows %}{{ m.row(subject, exam, task) }}{% endfor %}
+</tbody></table>
+<p class="note">Treść zadań znajduje się w oryginalnych arkuszach. Przypisanie do zagadnień jest opracowaniem MaturaBank na podstawie oficjalnych wymagań egzaminacyjnych, a nie klasyfikacją CKE.</p>
+{% if related %}
+<h2>Powiązane zagadnienia</h2>
+<ul class="areas">{% for r in related %}<li><a href="{{ url(topic_path(subject, r)) }}">{{ r.name }}</a></li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<article data-task-page="{{ task.id }}">
+<h1>Zadanie {{ task.official.number }} <span class="pts">0–{{ task.official.points }}</span></h1>
+<p class="lead">Matura z {{ subject.taxonomy.name_genitive }} {{ exam.year }}, formuła {{ exam.formula }}, poziom {{ 'rozszerzony' if exam.level == 'extended' else 'podstawowy' }}</p>
+<p>Treść tego zadania znajduje się w oryginalnym arkuszu.</p>
+<p class="actions">
+  <a class="button" href="{{ page_link(exam, task, 'paper') }}">Otwórz arkusz, strona {{ task.official.paper_page }}</a>
+  <a class="button second" href="{{ page_link(exam, task, 'scoring_guide') }}">Zasady oceniania, strona {{ task.official.scoring_page }}</a>
+  <span class="pick"></span>
+</p>
+<p class="note">Zasady oceniania zawierają rozwiązanie.</p>
+<h2>Zagadnienia</h2>
+{% if topics %}<ul class="areas">{% for t in topics %}<li><a href="{{ url(topic_path(subject, t)) }}">{{ t.name }}</a></li>{% endfor %}</ul>{% endif %}
+<p class="note">Klasyfikacja MaturaBank{% if task.community.basis == 'requirements' %}, na podstawie oficjalnych wymagań{% elif task.community.basis == 'sibling_tasks' %}, na podstawie pozostałych części tego samego zadania{% elif task.community.basis == 'manual' %}, poprawiona ręcznie{% endif %}.</p>
+<h2>Wymagania egzaminacyjne według CKE</h2>
+{% if task.official.requirements %}
+<ul class="reqs">{% for r in task.official.requirements %}<li><b>{{ r.code }}</b> {{ r.text }}{% if STAGES[r.stage] %} <small>({{ STAGES[r.stage] }})</small>{% endif %}</li>{% endfor %}</ul>
+{% else %}<p>Zasady oceniania nie podają wymagań dla tego zadania.</p>{% endif %}
+<h2>Dane</h2>
+<dl class="facts">
+  <div><dt>Identyfikator</dt><dd><code>{{ task.id }}</code></dd></div>
+  <div><dt>Kod arkusza</dt><dd>{{ exam.paper_code }}</dd></div>
+  <div><dt>Data na arkuszu</dt><dd>{{ exam.cover_date.strftime('%d.%m.%Y') }}</dd></div>
+  <div><dt>Źródło</dt><dd>Centralna Komisja Egzaminacyjna, egzaminy.gov.pl</dd></div>
+  <div><dt>Status danych</dt><dd>{{ STATUS[task.verification] }}</dd></div>
+  {% if task.community.note %}<div><dt>Uwaga</dt><dd>{{ task.community.note }}</dd></div>{% endif %}
+</dl>
+{% if issue_url('blad-w-zadaniu', task) %}<p><a href="{{ issue_url('blad-w-zadaniu', task) }}">Zgłoś błąd</a></p>{% endif %}
+{% if related %}
+<h2>Podobne zadania z innych lat</h2>
+<table class="tasks">{{ m.head() }}<tbody>{% for e, t in related %}{{ m.row(subject, e, t) }}{% endfor %}</tbody></table>
+{% endif %}
+<nav class="pager" aria-label="Zadania w arkuszu">
+{% if previous %}<a rel="prev" href="{{ url(task_path(previous)) }}">← Zadanie {{ previous.official.number }}</a>{% endif %}
+<a href="{{ url('/arkusze/' ~ exam.year ~ '/') }}">Cały arkusz {{ exam.year }}</a>
+{% if following %}<a rel="next" href="{{ url(task_path(following)) }}">Zadanie {{ following.official.number }} →</a>{% endif %}
+</nav>
+</article>
+{% endblock %}

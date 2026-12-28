@@ -1,0 +1,36 @@
+{% macro row(subject, exam, task, show_year=true) %}
+<tr data-task="{{ task.id }}" data-year="{{ exam.year }}" data-formula="{{ exam.formula }}" data-points="{{ task.official.points }}"
+    data-topics="{% for t in task.community.topics %}{{ t }} {{ subject.parents[t].id }} {% endfor %}"
+    data-text="{% for r in task.official.requirements %}{{ r.code }} {{ r.text }} {% endfor %}">
+  <td class="pick"></td>
+  <th scope="row"><a href="{{ url(task_path(task)) }}">{% if show_year %}{{ exam.year }}, zad. {{ task.official.number }}{% else %}Zadanie {{ task.official.number }}{% endif %}</a>{% if show_year %}<small>formuła {{ exam.formula }}</small>{% endif %}</th>
+  <td class="topics">{% for t in task.community.topics %}<a href="{{ url(topic_path(subject, subject.topics[t])) }}">{{ subject.topics[t].name }}</a>{% endfor %}</td>
+  <td class="pts" aria-label="{{ points_label(task.official.points) }}">0–{{ task.official.points }}</td>
+  <td class="src"><a href="{{ page_link(exam, task, 'paper') }}">Arkusz, s. {{ task.official.paper_page }}</a> <a href="{{ page_link(exam, task, 'scoring_guide') }}">Zasady, s. {{ task.official.scoring_page }}</a>{% if task.verification == 'extracted' %}<small>źródła niezgodne</small>{% endif %}</td>
+</tr>
+{% endmacro %}
+
+{% macro head() %}
+<thead><tr><th class="pick"><span class="sr">Dodaj do zestawu</span></th><th>Zadanie</th><th>Zagadnienia</th><th>Punkty</th><th>Oficjalne źródła</th></tr></thead>
+{% endmacro %}
+
+{% macro filters(subjects=none) %}
+<form class="filters" data-filters hidden>
+  {% if subjects %}
+  <label class="wide">Słowa z wymagań egzaminacyjnych<input type="search" name="q" placeholder="np. zasada zachowania energii"></label>
+  <label>Dział lub zagadnienie<select name="topic"><option value="">Wszystkie</option>
+  {% for s in subjects %}{% for area in s.taxonomy.topics %}{% if s.tasks_in(area.id) %}
+    <option value="{{ area.id }}">{{ area.name }}</option>
+    {% for leaf in area.children %}{% if s.tasks_in(leaf.id) %}<option value="{{ leaf.id }}">&nbsp;&nbsp;{{ leaf.name }}</option>{% endif %}{% endfor %}
+  {% endif %}{% endfor %}{% endfor %}
+  </select></label>
+  {% endif %}
+  <label>Od roku<select name="from"><option value="">Dowolny</option>{% for y in range(totals.year_to, totals.year_from - 1, -1) %}<option>{{ y }}</option>{% endfor %}</select></label>
+  <label>Do roku<select name="to"><option value="">Dowolny</option>{% for y in range(totals.year_to, totals.year_from - 1, -1) %}<option>{{ y }}</option>{% endfor %}</select></label>
+  <label>Formuła<select name="formula"><option value="">Każda</option><option>2023</option><option>2015</option></select></label>
+  <label>Punkty<select name="points"><option value="">Dowolne</option>{% for p in range(1, 6) %}<option>{{ p }}</option>{% endfor %}</select></label>
+  <label>Kolejność<select name="sort"><option value="">Od najnowszych</option><option value="old">Od najstarszych</option><option value="points">Najwięcej punktów</option><option value="points-asc">Najmniej punktów</option></select></label>
+  <button type="reset" class="plain">Wyczyść</button>
+</form>
+<p class="found" data-found role="status" hidden></p>
+{% endmacro %}

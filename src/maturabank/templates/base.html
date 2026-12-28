@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+{% if not index %}
+<meta name="robots" content="noindex, follow">
+{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaturaBank">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<link rel="icon" href="{{ url('/static/icon.svg') }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ url('/static/style.css') }}">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){}</script>
+<script src="{{ url('/static/app.js') }}" defer></script>
+{% if json_ld %}
+<script type="application/ld+json">{{ json_ld }}</script>
+{% endif %}
+</head>
+<body data-base="{{ url('') }}">
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="{{ url('/') }}">MaturaBank</a>
+    <nav aria-label="Główna">
+      <a href="{{ url('/fizyka/') }}">Fizyka</a>
+      <a href="{{ url('/arkusze/') }}">Arkusze</a>
+      <a href="{{ url('/wyszukiwarka/') }}">Wyszukiwarka</a>
+      <a href="{{ url('/zestaw/') }}">Zestaw <span class="count" data-set-count hidden></span></a>
+    </nav>
+    <button type="button" class="plain" data-theme-toggle hidden>Ciemny motyw</button>
+  </div>
+</header>
+<main id="tresc" class="wrap">
+{% if crumbs|length > 1 %}
+<nav class="crumbs" aria-label="Okruszki"><ol>
+{% for name, path in crumbs %}
+  <li>{% if loop.last %}<span aria-current="page">{{ name }}</span>{% else %}<a href="{{ url(path) }}">{{ name }}</a>{% endif %}</li>
+{% endfor %}
+</ol></nav>
+{% endif %}
+{% block main %}{% endblock %}
+</main>
+<footer><div class="wrap">
+  <p>MaturaBank jest niezależnym projektem open source. Nie jest oficjalnym serwisem Centralnej Komisji Egzaminacyjnej ani Okręgowych Komisji Egzaminacyjnych. Materiały źródłowe pochodzą z oficjalnych publikacji odpowiednich instytucji.</p>
+  <p><a href="{{ url('/o-projekcie/') }}">O projekcie</a> <a href="{{ url('/dla-programistow/') }}">Dla programistów i AI</a>{% if repo_url %} <a href="{{ repo_url }}">GitHub</a>{% endif %}</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+name: Propozycja zagadnienia
+description: Nowe zagadnienie w spisie tematów
+title: "[Zagadnienie] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Nazwa zagadnienia
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Przykładowe zadania
+      description: Podaj identyfikatory lub rok i numer zadania.
+    validations:
+      required: true

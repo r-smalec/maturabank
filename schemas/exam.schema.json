@@ -1,0 +1,299 @@
+{
+  "$defs": {
+    "Community": {
+      "additionalProperties": false,
+      "description": "Not official CKE data.",
+      "properties": {
+        "topics": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Topics",
+          "type": "array"
+        },
+        "basis": {
+          "anyOf": [
+            {
+              "enum": [
+                "requirements",
+                "sibling_tasks",
+                "manual"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Basis"
+        },
+        "difficulty": {
+          "anyOf": [
+            {
+              "enum": [
+                "easy",
+                "medium",
+                "hard"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Difficulty"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "topics"
+      ],
+      "title": "Community",
+      "type": "object"
+    },
+    "Document": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "paper",
+            "scoring_guide"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "pages": {
+          "minimum": 1,
+          "title": "Pages",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "kind",
+        "url",
+        "sha256",
+        "pages"
+      ],
+      "title": "Document",
+      "type": "object"
+    },
+    "Official": {
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "pattern": "^\\d+(\\.\\d+)*$",
+          "title": "Number",
+          "type": "string"
+        },
+        "points": {
+          "maximum": 10,
+          "minimum": 1,
+          "title": "Points",
+          "type": "integer"
+        },
+        "paper_page": {
+          "minimum": 1,
+          "title": "Paper Page",
+          "type": "integer"
+        },
+        "scoring_page": {
+          "minimum": 1,
+          "title": "Scoring Page",
+          "type": "integer"
+        },
+        "requirements": {
+          "items": {
+            "$ref": "#/$defs/Requirement"
+          },
+          "title": "Requirements",
+          "type": "array"
+        }
+      },
+      "required": [
+        "number",
+        "points",
+        "paper_page",
+        "scoring_page",
+        "requirements"
+      ],
+      "title": "Official",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "stage": {
+          "default": "extended",
+          "enum": [
+            "extended",
+            "basic",
+            "lower"
+          ],
+          "title": "Stage",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "text"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "Task": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "official": {
+          "$ref": "#/$defs/Official"
+        },
+        "community": {
+          "$ref": "#/$defs/Community"
+        },
+        "verification": {
+          "$ref": "#/$defs/VerificationStatus"
+        },
+        "content_policy": {
+          "const": "metadata_only",
+          "default": "metadata_only",
+          "title": "Content Policy",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "official",
+        "community",
+        "verification"
+      ],
+      "title": "Task",
+      "type": "object"
+    },
+    "VerificationStatus": {
+      "enum": [
+        "extracted",
+        "cross_checked",
+        "human_verified"
+      ],
+      "title": "VerificationStatus",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "subject": {
+      "title": "Subject",
+      "type": "string"
+    },
+    "year": {
+      "minimum": 2005,
+      "title": "Year",
+      "type": "integer"
+    },
+    "session": {
+      "const": "main",
+      "title": "Session",
+      "type": "string"
+    },
+    "cover_date": {
+      "format": "date",
+      "title": "Cover Date",
+      "type": "string"
+    },
+    "formula": {
+      "enum": [
+        "2005",
+        "2015",
+        "2023"
+      ],
+      "title": "Formula",
+      "type": "string"
+    },
+    "level": {
+      "enum": [
+        "basic",
+        "extended"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "paper_code": {
+      "title": "Paper Code",
+      "type": "string"
+    },
+    "total_points": {
+      "title": "Total Points",
+      "type": "integer"
+    },
+    "documents": {
+      "items": {
+        "$ref": "#/$defs/Document"
+      },
+      "title": "Documents",
+      "type": "array"
+    },
+    "tasks": {
+      "items": {
+        "$ref": "#/$defs/Task"
+      },
+      "title": "Tasks",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "subject",
+    "year",
+    "session",
+    "cover_date",
+    "formula",
+    "level",
+    "paper_code",
+    "total_points",
+    "documents",
+    "tasks"
+  ],
+  "title": "Exam",
+  "type": "object"
+}

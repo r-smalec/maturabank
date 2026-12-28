@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <h1>Zadania maturalne według tematów</h1>
+  <p class="lead">Znajdź zadania z oficjalnych arkuszy CKE według działu, roku i punktacji. Od razu z zasadami oceniania.</p>
+  <form action="{{ url('/wyszukiwarka/') }}" class="search">
+    <label for="q">Czego szukasz?</label>
+    <div><input id="q" type="search" name="q" placeholder="np. prawo Kirchhoffa, soczewka, rozpad"><button>Szukaj</button></div>
+  </form>
+</section>
+{% for s in subjects %}
+<section>
+  <h2><a href="{{ url('/' ~ s.taxonomy.slug ~ '/') }}">{{ s.taxonomy.name }}</a></h2>
+  <ul class="areas">
+  {% for area in s.taxonomy.topics %}{% set n = s.tasks_in(area.id)|length %}{% if n %}
+    <li><a href="{{ url(topic_path(s, area)) }}">{{ area.name }}</a> <span>{{ n }}</span></li>
+  {% endif %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<section>
+  <h2>Co jest teraz w bazie</h2>
+  <dl class="stats">
+    <div><dt>liczba zadań</dt><dd>{{ totals.tasks }}</dd></div>
+    <div><dt>liczba arkuszy</dt><dd>{{ totals.exams }}</dd></div>
+    <div><dt>liczba przedmiotów</dt><dd>{{ totals.subjects }}</dd></div>
+    <div><dt>zakres lat</dt><dd>{{ totals.year_from }}–{{ totals.year_to }}</dd></div>
+    <div><dt>uzgodnione automatycznie w dwóch dokumentach</dt><dd>{{ totals.cross_checked }}</dd></div>
+    <div><dt>sprawdzone przez człowieka</dt><dd>{{ totals.human_verified }}</dd></div>
+  </dl>
+  <p>Na razie baza obejmuje fizykę na poziomie rozszerzonym, wyłącznie z majowego terminu głównego. Starsze arkusze, terminy dodatkowe i kolejne przedmioty będą dochodzić stopniowo.</p>
+</section>
+{% endblock %}

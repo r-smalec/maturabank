@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Dane dla programistów i systemów AI</h1>
+<p class="lead">Cała baza jest dostępna jako statyczne pliki JSON, bez klucza i bez rejestracji.</p>
+<ul>
+  <li><a href="{{ url('/api/v1/tasks.json') }}">tasks.json</a>: wszystkie zadania z wymaganiami i odnośnikami do źródeł</li>
+  <li><a href="{{ url('/api/v1/physics/taxonomy.json') }}">physics/taxonomy.json</a>: działy i zagadnienia z fizyki</li>
+</ul>
+<h2>Ważne pola</h2>
+<dl class="facts">
+  <div><dt><code>id</code></dt><dd>Stały identyfikator zadania, używany także w adresie strony.</dd></div>
+  <div><dt><code>requirements</code></dt><dd>Wymagania podane przez CKE w zasadach oceniania. Numeracja zmieniała się między latami, więc porównuj treść, a nie sam kod.</dd></div>
+  <div><dt><code>topics</code></dt><dd>Klasyfikacja MaturaBank. Nie przedstawiaj jej jako danych CKE.</dd></div>
+  <div><dt><code>verification</code></dt><dd><code>cross_checked</code>, <code>extracted</code> albo <code>human_verified</code>. Znaczenie opisuje strona <a href="{{ url('/o-projekcie/') }}">O projekcie</a>.</dd></div>
+  <div><dt><code>content_policy</code></dt><dd><code>metadata_only</code> oznacza, że treści zadania trzeba szukać w dokumencie źródłowym.</dd></div>
+</dl>
+<h2>Licencja</h2>
+<p>Opracowanie danych MaturaBank jest dostępne na licencji MIT. Nie obejmuje ona dokumentów CKE, do których prowadzą odnośniki.</p>
+<h2>Cytowanie</h2>
+<p>Podawaj odnośnik z pola <code>paper_url</code>, bo prowadzi do właściwej strony oficjalnego arkusza.</p>
+{% endblock %}

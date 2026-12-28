@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block main %}
+{% set st = subject.stats() %}
+<h1>Zadania maturalne z {{ subject.taxonomy.name_genitive }}</h1>
+<p class="lead">{{ subject.taxonomy.description }} W bazie: {{ tasks_label(st.tasks) }} z lat {{ st.year_from }}–{{ st.year_to }}.</p>
+{% for area in subject.taxonomy.topics %}{% set n = subject.tasks_in(area.id)|length %}{% if n %}
+<section class="area">
+  <h2><a href="{{ url(topic_path(subject, area)) }}">{{ area.name }}</a></h2>
+  <p>{{ area.description }}</p>
+  <ul class="areas">
+  {% for leaf in area.children %}{% set k = subject.tasks_in(leaf.id)|length %}{% if k %}
+    <li><a href="{{ url(topic_path(subject, leaf)) }}">{{ leaf.name }}</a> <span>{{ k }}</span></li>
+  {% endif %}{% endfor %}
+  </ul>
+</section>
+{% endif %}{% endfor %}
+<p class="note">Jedno zadanie może należeć do kilku zagadnień, dlatego liczby nie sumują się do liczby wszystkich zadań.</p>
+{% endblock %}

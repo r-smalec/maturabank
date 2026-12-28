@@ -1,0 +1,977 @@
+{
+  "id": "physics-2024-main-f2023-ext",
+  "subject": "physics",
+  "year": 2024,
+  "session": "main",
+  "cover_date": "2024-05-23",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MFAP-R0-100-2405",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/6471/ea0147fbf50e7671d155913a10bfddb8f3127ba04281382e776ac6ca39a123c8",
+      "sha256": "c859a7f4d9736ad81da8a27e9d5f14b7ecd6b034e7dceb3f989b9606877e1b79",
+      "pages": 32
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/6473/f825e08336531ed9290b6ad5c66994c8b5b556918097ad0a841f85256dd40f84",
+      "sha256": "ce0a8d5cbdc30a40467813a06e69530eb5f31cc78838b3e6a4329b19fac1b581",
+      "pages": 51
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2024-main-f2023-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] wykresów […] informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "II.5",
+            "stage": "extended",
+            "text": "[…] interpretuje wykresy zależności parametrów ruchu od czasu"
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "kinematics",
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "I.6",
+            "stage": "extended",
+            "text": "tworzy […] rysunki schematyczne lub blokowe dla zilustrowania zjawisk […]"
+          },
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] wykresów […] informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "II.5",
+            "stage": "extended",
+            "text": "[…] interpretuje wykresy zależności parametrów ruchu od czasu"
+          },
+          {
+            "code": "II.12",
+            "stage": "extended",
+            "text": "wyznacza graficznie siłę wypadkową […]"
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał"
+          },
+          {
+            "code": "II.17",
+            "stage": "extended",
+            "text": "opisuje opory ruchu […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "kinematics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów […] informacje kluczowe dla opisywanego zjawiska bądź problemu; przedstawia te informacje w różnych postaciach"
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał"
+          },
+          {
+            "code": "II.17",
+            "stage": "extended",
+            "text": "opisuje opory ruchu […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "III.5",
+            "stage": "extended",
+            "text": "oblicza energię ruchu bryły sztywnej jako sumę energii kinetycznej ruchu postępowego środka masy i ruchu obrotowego wokół osi przechodzącej przez środek masy."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "III.2",
+            "stage": "extended",
+            "text": "stosuje pojęcie bryły sztywnej; opisuje ruch obrotowy bryły sztywnej wokół osi"
+          },
+          {
+            "code": "III.4",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki dla ruchu obrotowego; posługuje się pojęciami przyspieszenia kątowego oraz momentu bezwładności jako wielkości zależnej od rozkładu mas, wraz z ich jednostkami; LUB"
+          },
+          {
+            "code": "II.20",
+            "stage": "extended",
+            "text": "[…] stosuje zasadę zachowania energii mechanicznej do obliczeń."
+          },
+          {
+            "code": "III.5",
+            "stage": "extended",
+            "text": "oblicza energię ruchu bryły sztywnej jako sumę energii kinetycznej ruchu postępowego środka masy i ruchu obrotowego wokół osi przechodzącej przez środek masy."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "rigid-body",
+          "work-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] wykresów […] informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "V.2",
+            "stage": "extended",
+            "text": "analizuje ruch pod wpływem siły sprężystości; posługuje się pojęciem ruchu harmonicznego […]"
+          },
+          {
+            "code": "V.4",
+            "stage": "extended",
+            "text": "analizuje zależności położenia, prędkości i przyspieszenia od czasu dla ciała w ruchu drgającym harmonicznym oraz interpretuje wykresy tych zależności"
+          },
+          {
+            "code": "V.6",
+            "stage": "extended",
+            "text": "oblicza energię potencjalną sprężystości i uwzględnia ją w analizie przemian energii."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "harmonic-motion"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "I.6",
+            "stage": "extended",
+            "text": "tworzy […] rysunki schematyczne lub blokowe dla zilustrowania zjawisk […]"
+          },
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] rysunków schematycznych […] informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał."
+          },
+          {
+            "code": "V.2",
+            "stage": "extended",
+            "text": "analizuje ruch pod wpływem siły sprężystości […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "harmonic-motion"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] rysunków schematycznych […] informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał."
+          },
+          {
+            "code": "V.1",
+            "stage": "extended",
+            "text": "opisuje proporcjonalność siły sprężystości do wydłużenia; posługuje się pojęciem współczynnika sprężystości i jego jednostką"
+          },
+          {
+            "code": "V.2",
+            "stage": "extended",
+            "text": "analizuje ruch pod wpływem siły sprężystości"
+          },
+          {
+            "code": "V.5",
+            "stage": "extended",
+            "text": "stosuje do obliczeń zależność okresu małych drgań […] ciężarka na sprężynie od ich parametrów."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "harmonic-motion",
+          "dynamics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów, […] rysunków schematycznych lub blokowych informacje kluczowe dla opisywanego zjawiska […]."
+          },
+          {
+            "code": "X.11",
+            "stage": "extended",
+            "text": "analizuje efekt Dopplera dla fal w przypadku, gdy źródło lub obserwator poruszają się znacznie wolniej niż fala; podaje przykłady występowania tego zjawiska."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "doppler-effect"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "I.2",
+            "stage": "extended",
+            "text": "posługuje się […] kartą wybranych wzorów i stałych fizykochemicznych"
+          },
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów, […] rysunków schematycznych lub blokowych informacje kluczowe dla opisywanego zjawiska bądź problemu […]."
+          },
+          {
+            "code": "X.11",
+            "stage": "extended",
+            "text": "analizuje efekt Dopplera dla fal w przypadku, gdy źródło lub obserwator poruszają się znacznie wolniej niż fala; podaje przykłady występowania tego zjawiska."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "doppler-effect"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów […] informacje kluczowe dla opisywanego zjawiska bądź problemu […]"
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał."
+          },
+          {
+            "code": "III.1",
+            "stage": "extended",
+            "text": "wyznacza położenie środka masy układu ciał."
+          },
+          {
+            "code": "IV.1",
+            "stage": "extended",
+            "text": "posługuje się prawem powszechnego ciążenia do opisu oddziaływania grawitacyjnego […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "rigid-body",
+          "gravitational-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 3,
+        "paper_page": 16,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów […] informacje kluczowe dla opisywanego zjawiska bądź problemu […]."
+          },
+          {
+            "code": "II.13",
+            "stage": "extended",
+            "text": "stosuje zasady dynamiki do opisu zachowania się ciał."
+          },
+          {
+            "code": "IV.1",
+            "stage": "extended",
+            "text": "posługuje się prawem powszechnego ciążenia do opisu oddziaływania grawitacyjnego […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "gravitational-field"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 17,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "I.6",
+            "stage": "extended",
+            "text": "tworzy […] rysunki schematyczne lub blokowe dla zilustrowania zjawisk […]."
+          },
+          {
+            "code": "VII.4",
+            "stage": "extended",
+            "text": "analizuje natężenie pola wytwarzanego przez układ ładunków punktowych i oblicza jego wartość."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-7-1",
+      "official": {
+        "number": "7.1",
+        "points": 2,
+        "paper_page": 18,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "VI.12",
+            "stage": "lower",
+            "text": "posługuje się pojęciem oporu elektrycznego jako własnością przewodnika; stosuje do obliczeń związek między napięciem a natężeniem prądu i oporem […]."
+          },
+          {
+            "code": "VIII.10",
+            "stage": "extended",
+            "text": "interpretuje I prawo Kirchhoffa jako przykład zasady zachowania ładunku"
+          },
+          {
+            "code": "VIII.11",
+            "stage": "extended",
+            "text": "analizuje dodawanie i odejmowanie napięć w obwodzie z uwzględnieniem źródeł i odbiorników energii (II prawo Kirchhoffa)."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-7-2",
+      "official": {
+        "number": "7.2",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "VI.12",
+            "stage": "lower",
+            "text": "posługuje się pojęciem oporu elektrycznego jako własnością przewodnika […]."
+          },
+          {
+            "code": "VIII.8",
+            "stage": "extended",
+            "text": "stosuje do obliczeń związek mocy wydzielonej na oporniku (ciepła Joule’a-Lenza) z natężeniem prądu i oporem oraz napięciem i oporem"
+          },
+          {
+            "code": "VIII.11",
+            "stage": "extended",
+            "text": "analizuje dodawanie i odejmowanie napięć w obwodzie z uwzględnieniem źródeł i odbiorników energii (II prawo Kirchhoffa)."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-7-3",
+      "official": {
+        "number": "7.3",
+        "points": 3,
+        "paper_page": 19,
+        "scoring_page": 33,
+        "requirements": [
+          {
+            "code": "VI.12",
+            "stage": "lower",
+            "text": "posługuje się pojęciem oporu elektrycznego jako własnością przewodnika; stosuje do obliczeń związek między napięciem a natężeniem prądu i oporem […]."
+          },
+          {
+            "code": "VIII.10",
+            "stage": "extended",
+            "text": "interpretuje I prawo Kirchhoffa jako przykład zasady zachowania ładunku"
+          },
+          {
+            "code": "VIII.11",
+            "stage": "extended",
+            "text": "analizuje dodawanie i odejmowanie napięć w obwodzie z uwzględnieniem źródeł i odbiorników energii (II prawo Kirchhoffa)"
+          },
+          {
+            "code": "VIII.12",
+            "stage": "extended",
+            "text": "posługuje się pojęciem oporu zastępczego; oblicza opór zastępczy układu oporników połączonych szeregowo lub równolegle."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-8-1",
+      "official": {
+        "number": "8.1",
+        "points": 1,
+        "paper_page": 20,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "VI.7",
+            "stage": "extended",
+            "text": "stosuje pierwszą zasadę termodynamiki do analizy przemian gazowych; rozróżnia przemiany: […] izobaryczną, izochoryczną […] gazów"
+          },
+          {
+            "code": "VI.10",
+            "stage": "extended",
+            "text": "analizuje wykresy przemian gazu doskonałego"
+          },
+          {
+            "code": "VI.13",
+            "stage": "extended",
+            "text": "analizuje przepływ energii w postaci ciepła i pracy mechanicznej w silnikach […] cieplnych."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "laws-of-thermodynamics",
+          "ideal-gas",
+          "heat-engines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-8-2",
+      "official": {
+        "number": "8.2",
+        "points": 3,
+        "paper_page": 21,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "VI.7",
+            "stage": "extended",
+            "text": "stosuje pierwszą zasadę termodynamiki do analizy przemian gazowych; rozróżnia przemiany: […] izobaryczną, izochoryczną […] gazów"
+          },
+          {
+            "code": "VI.9",
+            "stage": "extended",
+            "text": "opisuje związek pomiędzy temperaturą w skali Kelvina a […] energią wewnętrzną gazu doskonałego"
+          },
+          {
+            "code": "VI.11",
+            "stage": "extended",
+            "text": "stosuje równanie gazu doskonałego (równanie Clapeyrona) do wyznaczenia parametrów gazu"
+          },
+          {
+            "code": "VI.12",
+            "stage": "extended",
+            "text": "posługuje się pojęciem ciepła molowego gazu; interpretuje związek między ciepłem molowym przy stałym ciśnieniu a ciepłem molowym w stałej objętości dla gazu doskonałego."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "laws-of-thermodynamics",
+          "ideal-gas"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 2,
+        "paper_page": 22,
+        "scoring_page": 40,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z tekstów, […] rysunków schematycznych lub blokowych informacje kluczowe dla opisywanego zjawiska bądź problemu; przedstawia te informacje w różnych postaciach."
+          },
+          {
+            "code": "IX.7",
+            "stage": "lower",
+            "text": "opisuje bieg promieni równoległych do osi optycznej przechodzących przez soczewkę skupiającą i rozpraszającą, posługując się pojęciami ogniska i ogniskowej."
+          },
+          {
+            "code": "X.15",
+            "stage": "extended",
+            "text": "rysuje konstrukcyjnie obrazy wytworzone przez soczewki […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 2,
+        "paper_page": 23,
+        "scoring_page": 44,
+        "requirements": [
+          {
+            "code": "I.6",
+            "stage": "extended",
+            "text": "tworzy […] rysunki schematyczne […] dla zilustrowania zjawisk bądź problemu […]."
+          },
+          {
+            "code": "IX.7",
+            "stage": "lower",
+            "text": "opisuje bieg promieni równoległych do osi optycznej przechodzących przez soczewkę skupiającą i rozpraszającą, posługując się pojęciami ogniska i ogniskowej."
+          },
+          {
+            "code": "X.15",
+            "stage": "extended",
+            "text": "rysuje konstrukcyjnie obrazy wytworzone przez soczewki […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-10-1",
+      "official": {
+        "number": "10.1",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 46,
+        "requirements": [
+          {
+            "code": "XII.2",
+            "stage": "extended",
+            "text": "posługuje się związkiem między energią całkowitą, masą cząstki i jej prędkością; posługuje się pojęciem energii spoczynkowej."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mass-energy"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-10-2",
+      "official": {
+        "number": "10.2",
+        "points": 3,
+        "paper_page": 24,
+        "scoring_page": 47,
+        "requirements": [
+          {
+            "code": "I.20",
+            "stage": "extended",
+            "text": "posługuje się pojęciami pracy mechanicznej, mocy, energii kinetycznej, energii potencjalnej wraz z ich jednostkami; stosuje zasadę zachowania energii mechanicznej do obliczeń."
+          },
+          {
+            "code": "VII.6",
+            "stage": "extended",
+            "text": "analizuje pracę jako zmianę energii potencjalnej podczas przemieszczenia ładunku w polu elektrycznym."
+          },
+          {
+            "code": "XII.2",
+            "stage": "extended",
+            "text": "posługuje się związkiem między energią całkowitą, masą cząstki i jej prędkością; posługuje się pojęciem energii spoczynkowej"
+          },
+          {
+            "code": "XII.3",
+            "stage": "extended",
+            "text": "opisuje równoważność masy i energii spoczynkowej."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mass-energy",
+          "work-energy",
+          "electrostatics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 49,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "wyodrębnia z […] wykresów […] informacje kluczowe dla opisywanego zjawiska bądź problemu; przedstawia te informacje w różnych postaciach."
+          },
+          {
+            "code": "XII.12",
+            "stage": "extended",
+            "text": "opisuje rozpad izotopu promieniotwórczego; posługuje się pojęciem czasu połowicznego rozpadu."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 2,
+        "paper_page": 26,
+        "scoring_page": 49,
+        "requirements": [
+          {
+            "code": "I.2",
+            "stage": "extended",
+            "text": "posługuje się […] tablicami fizycznymi i chemicznymi oraz kartą wybranych wzorów i stałych fizykochemicznych."
+          },
+          {
+            "code": "XII.5",
+            "stage": "extended",
+            "text": "posługuje się pojęciami pierwiastek, jądro atomowe, izotop, proton, neutron, elektron; opisuje skład jądra atomowego na podstawie liczb masowej i atomowej"
+          },
+          {
+            "code": "XII.6",
+            "stage": "extended",
+            "text": "zapisuje reakcje jądrowe stosując zasadę zachowania liczby nukleonów i zasadę zachowania ładunku"
+          },
+          {
+            "code": "XII.9",
+            "stage": "extended",
+            "text": "[…] opisuje rozpady alfa, beta (β+, β−). 110"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions",
+          "radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2024-main-f2023-ext-11-3",
+      "official": {
+        "number": "11.3",
+        "points": 3,
+        "paper_page": 27,
+        "scoring_page": 50,
+        "requirements": [
+          {
+            "code": "I.2",
+            "stage": "extended",
+            "text": "posługuje się […] tablicami fizycznymi i chemicznymi oraz kartą wybranych wzorów i stałych fizykochemicznych."
+          },
+          {
+            "code": "XII.3",
+            "stage": "extended",
+            "text": "opisuje równoważność masy i energii spoczynkowej"
+          },
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "stosuje zasadę zachowania energii do opisu reakcji jądrowych […]"
+          },
+          {
+            "code": "XII.8",
+            "stage": "extended",
+            "text": "oblicza dla dowolnego izotopu energię spoczynkową […]."
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mass-energy",
+          "nuclear-reactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

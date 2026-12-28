@@ -1,0 +1,73 @@
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .export import to_markdown
+from .models import Exam, Taxonomy
+from .store import ROOT, load_subject, write_json
+
+
+def main(argv: list[str] | None = None) -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(
+        prog="maturabank", description="Otwarty bank zadań maturalnych"
+    )
+    parser.add_argument("--subject", default="physics")
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("ingest", help="pobierz PDF-y i zbuduj dane JSON")
+    commands.add_parser("validate", help="sprawdź wszystkie dane")
+    commands.add_parser("stats", help="pokaż statystyki bazy")
+    commands.add_parser("schema", help="zapisz JSON Schema do schemas/")
+    search = commands.add_parser("search", help="wyszukaj zadania")
+    search.add_argument("--topic", help="identyfikator lub slug działu albo zagadnienia")
+    search.add_argument("--year-from", type=int, default=0)
+    search.add_argument("--year-to", type=int, default=9999)
+    search.add_argument("--formula", choices=["2005", "2015", "2023"])
+    search.add_argument("--points", type=int)
+    search.add_argument("--format", choices=["md", "json"], default="md")
+    site = commands.add_parser("site", help="wygeneruj statyczną stronę")
+    site.add_argument("--out", type=Path, default=ROOT / "dist")
+    args = parser.parse_args(argv)
+
+    if args.command == "ingest":
+        from .pipeline import run
+
+        for exam in run(args.subject):
+            print(f"{exam.id}: {len(exam.tasks)} zadań")
+        return 0
+    if args.command == "schema":
+        for model in (Exam, Taxonomy):
+            path = ROOT / "schemas" / f"{model.__name__.lower()}.schema.json"
+            write_json(path, model.model_json_schema())
+        return 0
+
+    subject = load_subject(args.subject)
+    if args.command in ("validate", "stats"):
+        print(json.dumps(subject.stats(), indent=2))
+    elif args.command == "search":
+        rows = list(subject.tasks())
+        if args.topic:
+            ids = [t.id for t in subject.topics.values() if args.topic in (t.id, t.slug)]
+            if not ids:
+                parser.error(f"nieznane zagadnienie: {args.topic}")
+            rows = subject.tasks_in(ids[0])
+        rows = [
+            (e, t)
+            for e, t in rows
+            if args.year_from <= e.year <= args.year_to
+            and args.formula in (None, e.formula)
+            and args.points in (None, t.official.points)
+        ]
+        if args.format == "json":
+            payload = [{"exam": e.id, **t.model_dump(mode="json")} for e, t in rows]
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
+        else:
+            print(to_markdown(rows, {t.id: t.name for t in subject.topics.values()}), end="")
+    elif args.command == "site":
+        from .site import build
+
+        print(f"{build([subject], args.out)} stron -> {args.out}")
+    return 0

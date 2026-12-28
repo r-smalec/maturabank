@@ -1,0 +1,10 @@
+name: Propozycja funkcji
+description: Pomysł na rozwój serwisu
+title: "[Funkcja] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Co chcesz zrobić i co Ci w tym przeszkadza?
+    validations:
+      required: true

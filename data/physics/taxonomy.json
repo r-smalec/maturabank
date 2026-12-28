@@ -1,0 +1,615 @@
+{
+  "subject": "physics",
+  "slug": "fizyka",
+  "name": "Fizyka",
+  "name_genitive": "fizyki",
+  "description": "Zadania z oficjalnych arkuszy maturalnych z fizyki na poziomie rozszerzonym, uporządkowane według działów i zagadnień.",
+  "transversal_patterns": [
+    "przedstawia jednostki",
+    "kart[ąy] wybranych|tablicami fizycznymi|materiałami pomocniczymi",
+    "rysunki schematyczne",
+    "tworzy.{0,12}wykresy",
+    "wyodrębnia (z|zjawisko)",
+    "nachylenie .{0,6}prostej",
+    "dopasowuje prost",
+    "samodzielnie wykonuje",
+    "złożone obliczenia|obliczenia liczbowe|przeprowadza obliczenia",
+    "interpoluje",
+    "krytycznie analizuje",
+    "niepewności pomiar",
+    "szacuje wartość",
+    "tezy poznanego",
+    "wynik zaokrąglony|wynik pomiaru",
+    "przelicza wielokrotno",
+    "odczytuje dane",
+    "rozróżnia wielkości wektorowe|działania na wektorach",
+    "przeprowadza (wybrane )?badania|opisie i analizie wyników"
+  ],
+  "topics": [
+    {
+      "id": "mechanics",
+      "slug": "mechanika",
+      "name": "Mechanika",
+      "description": "Ruch ciał i jego przyczyny: kinematyka, zasady dynamiki, praca i energia, pęd, bryła sztywna oraz statyka cieczy i gazów.",
+      "related": [],
+      "children": [
+        {
+          "id": "rigid-body",
+          "slug": "bryla-sztywna",
+          "name": "Bryła sztywna",
+          "description": "Ruch obrotowy i równowaga brył: moment siły, moment bezwładności, moment pędu, środek masy oraz energia ruchu obrotowego.",
+          "related": [
+            "dynamics",
+            "circular-motion"
+          ],
+          "patterns": [
+            "bry(ł|l)",
+            "^(?!.*Keplera).*moment(y|u|em|ów|ami)? (sił|bezwład|pędu)",
+            "momentami (sił|bezwład)",
+            "środka masy",
+            "energię kinetyczną ruchu obrotowego",
+            "ruchu obrotowego"
+          ]
+        },
+        {
+          "id": "momentum",
+          "slug": "zasada-zachowania-pedu",
+          "name": "Zasada zachowania pędu i zderzenia",
+          "description": "Pęd układu ciał, zjawisko odrzutu oraz zderzenia sprężyste i niesprężyste.",
+          "related": [
+            "dynamics",
+            "work-energy"
+          ],
+          "patterns": [
+            "zachowania pędu",
+            "zderze(ń|nia)",
+            "pojęciem pędu"
+          ]
+        },
+        {
+          "id": "projectile-motion",
+          "slug": "rzut-poziomy-i-ukosny",
+          "name": "Rzut poziomy i ukośny",
+          "description": "Ruch dwuwymiarowy w jednorodnym polu grawitacyjnym jako złożenie ruchów prostych.",
+          "related": [
+            "kinematics"
+          ],
+          "patterns": [
+            "rzut",
+            "w dwóch wymiarach"
+          ]
+        },
+        {
+          "id": "circular-motion",
+          "slug": "ruch-po-okregu",
+          "name": "Ruch po okręgu",
+          "description": "Ruch jednostajny i niejednostajny po okręgu, prędkość kątowa, przyspieszenie i siła dośrodkowa.",
+          "related": [
+            "dynamics",
+            "orbits"
+          ],
+          "patterns": [
+            "po okręgu",
+            "promieniem okręgu",
+            "(?<!jako )sił(ą|y) dośrodkow(ą|ej) a masą",
+            "przykłady sił pełni"
+          ]
+        },
+        {
+          "id": "kinematics",
+          "slug": "kinematyka",
+          "name": "Kinematyka",
+          "description": "Opis ruchu bez wnikania w jego przyczyny: położenie, prędkość, przyspieszenie i wykresy zależności tych wielkości od czasu.",
+          "related": [
+            "dynamics",
+            "projectile-motion"
+          ],
+          "patterns": [
+            "parametrów ruchu od czasu",
+            "prędkości względne",
+            "związki pomiędzy położeniem",
+            "swobodnego spadku|spadek swobodny",
+            "ruchy (postępowe|prostoliniowe|złożone)",
+            "wyznacza położenie[, ].{0,15}wartość prędkości"
+          ]
+        },
+        {
+          "id": "hydrostatics",
+          "slug": "hydrostatyka",
+          "name": "Hydrostatyka",
+          "description": "Ciśnienie, parcie, prawo Pascala, siła wyporu i pływanie ciał.",
+          "related": [
+            "dynamics"
+          ],
+          "patterns": [
+            "ciśnieni(a|e|em)\\b(?!.*przemian)(?!.*gazu dosk)",
+            "Pascala",
+            "wyporu",
+            "Archimedesa",
+            "pojęciem gęstości"
+          ]
+        },
+        {
+          "id": "work-energy",
+          "slug": "praca-moc-energia",
+          "name": "Praca, moc i energia mechaniczna",
+          "description": "Praca siły, moc, energia kinetyczna i potencjalna oraz zasada zachowania energii mechanicznej.",
+          "related": [
+            "dynamics",
+            "momentum"
+          ],
+          "patterns": [
+            "pracę siły",
+            "wartość energii kinetycznej",
+            "energii mechanicznej",
+            "pracy mechanicznej(?!.*siln)",
+            "energii kinetycznej(?!.*(drgając|grawitacji))",
+            "wykonanej pracy",
+            "pojęci(em|ami) .{0,12}mocy(?!.*prądu)"
+          ]
+        },
+        {
+          "id": "dynamics",
+          "slug": "dynamika",
+          "name": "Dynamika",
+          "description": "Zasady dynamiki Newtona, siła wypadkowa, tarcie, opory ruchu, równia pochyła i układy nieinercjalne.",
+          "related": [
+            "kinematics",
+            "work-energy",
+            "circular-motion"
+          ],
+          "patterns": [
+            "\\bdynamiki",
+            "swobodny ruch ciał",
+            "sił(ami|y) bezwładności",
+            "układach inercjal",
+            "tarcia",
+            "rozkłada siły",
+            "siłę wypadkową",
+            "opor(y|ów) ruchu",
+            "równi pochyłej",
+            "rozpoznaje.{0,12}siły|przykłady sił|pojęcie siły jako",
+            "siły ciężkości"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gravitation-astronomy",
+      "slug": "grawitacja-i-astronomia",
+      "name": "Grawitacja i astronomia",
+      "description": "Prawo powszechnego ciążenia, ruch planet i satelitów, prawa Keplera oraz elementy astronomii.",
+      "related": [],
+      "children": [
+        {
+          "id": "orbits",
+          "slug": "prawa-keplera-i-satelity",
+          "name": "Prawa Keplera, planety i satelity",
+          "description": "Ruch orbitalny: prawa Keplera, prędkości kosmiczne, okresy obiegu i siła grawitacji jako siła dośrodkowa.",
+          "related": [
+            "gravitational-field",
+            "circular-motion"
+          ],
+          "patterns": [
+            "Keplera",
+            "prędkości kosmicznej",
+            "satelit",
+            "okres(y|u)? obiegu",
+            "masę ciała niebieskiego",
+            "grawitacji jako siłę dośrodkową",
+            "grawitacji Słońca"
+          ]
+        },
+        {
+          "id": "gravitational-field",
+          "slug": "prawo-powszechnego-ciazenia",
+          "name": "Prawo powszechnego ciążenia i pole grawitacyjne",
+          "description": "Siła grawitacji, natężenie pola grawitacyjnego, energia potencjalna grawitacji i stan nieważkości.",
+          "related": [
+            "orbits"
+          ],
+          "patterns": [
+            "ciążenia",
+            "pola grawitacyjnego",
+            "przyspieszeniem grawitacyjnym",
+            "potencjalnej grawitacji",
+            "nieważkości"
+          ]
+        },
+        {
+          "id": "astronomy",
+          "slug": "astronomia",
+          "name": "Astronomia i kosmologia",
+          "description": "Obserwacje nieba, odległości we Wszechświecie, budowa Galaktyki i rozszerzanie się Wszechświata.",
+          "related": [
+            "orbits"
+          ],
+          "patterns": [
+            "planety widziane",
+            "odległości do najbliższych",
+            "Galaktyk",
+            "Wszechświat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oscillations-waves",
+      "slug": "drgania-i-fale",
+      "name": "Drgania i fale mechaniczne",
+      "description": "Ruch harmoniczny, wahadła, fale mechaniczne i dźwięk, interferencja oraz efekt Dopplera.",
+      "related": [],
+      "children": [
+        {
+          "id": "doppler-effect",
+          "slug": "efekt-dopplera",
+          "name": "Efekt Dopplera",
+          "description": "Zmiana częstotliwości fali odbieranej, gdy źródło lub obserwator się porusza.",
+          "related": [
+            "mechanical-waves"
+          ],
+          "patterns": [
+            "Dopplera"
+          ]
+        },
+        {
+          "id": "harmonic-motion",
+          "slug": "ruch-harmoniczny",
+          "name": "Ruch harmoniczny i wahadła",
+          "description": "Drgania pod wpływem siły sprężystości, okres drgań ciężarka na sprężynie i wahadła oraz przemiany energii w ruchu drgającym.",
+          "related": [
+            "work-energy",
+            "dynamics"
+          ],
+          "patterns": [
+            "sprężyst(ych|ości)(?!.*niesprę)",
+            "drgań",
+            "ruchu drgającym",
+            "zależności położenia, prędkości i przyspieszenia"
+          ]
+        },
+        {
+          "id": "mechanical-waves",
+          "slug": "fale-mechaniczne",
+          "name": "Fale mechaniczne i dźwięk",
+          "description": "Długość, częstotliwość i natężenie fali, rozchodzenie się fal, interferencja i fale stojące.",
+          "related": [
+            "doppler-effect",
+            "wave-optics"
+          ],
+          "patterns": [
+            "parametrami fali",
+            "fale stojące",
+            "interferencji(?!.*Young)",
+            "superpozycji fal",
+            "natężenia fali",
+            "fali kulistej",
+            "długości fali(?!.*(de Broglie|energi))",
+            "rozchodzenie się fal na",
+            "fal na powierzchni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thermodynamics",
+      "slug": "termodynamika",
+      "name": "Termodynamika",
+      "description": "Gaz doskonały i jego przemiany, zasady termodynamiki, silniki cieplne oraz przekazywanie ciepła.",
+      "related": [],
+      "children": [
+        {
+          "id": "heat-engines",
+          "slug": "silniki-cieplne",
+          "name": "Cykle termodynamiczne i silniki cieplne",
+          "description": "Cykle termodynamiczne, sprawność silników cieplnych i druga zasada termodynamiki.",
+          "related": [
+            "laws-of-thermodynamics"
+          ],
+          "patterns": [
+            "cykle termodynamiczne",
+            "drugą zasadę termodynamiki",
+            "przepływ energii w postaci ciepła i pracy",
+            "silnik"
+          ]
+        },
+        {
+          "id": "laws-of-thermodynamics",
+          "slug": "pierwsza-zasada-termodynamiki",
+          "name": "Pierwsza zasada termodynamiki i ciepło molowe",
+          "description": "Energia wewnętrzna, ciepło i praca w przemianach gazowych oraz ciepło molowe.",
+          "related": [
+            "ideal-gas",
+            "heat-engines"
+          ],
+          "patterns": [
+            "pierwszą zasadę termodynamiki",
+            "energii wewnętrznej",
+            "pracę wykonaną w przemian",
+            "ciepła molowego",
+            "rozróżnia przemiany"
+          ]
+        },
+        {
+          "id": "ideal-gas",
+          "slug": "gaz-doskonaly",
+          "name": "Gaz doskonały i jego przemiany",
+          "description": "Równanie Clapeyrona, przemiany izotermiczna, izobaryczna, izochoryczna i adiabatyczna oraz temperatura w skali Kelvina.",
+          "related": [
+            "laws-of-thermodynamics"
+          ],
+          "patterns": [
+            "gazu doskonałego",
+            "równanie stanu",
+            "przemianę",
+            "skali Kel[vw]ina"
+          ]
+        },
+        {
+          "id": "heat-transfer",
+          "slug": "cieplo-i-przemiany-fazowe",
+          "name": "Przekazywanie ciepła i przemiany fazowe",
+          "description": "Ciepło właściwe, ciepło przemiany fazowej, przewodnictwo cieplne i konwekcja.",
+          "related": [
+            "laws-of-thermodynamics"
+          ],
+          "patterns": [
+            "ciepła właściwego",
+            "przepływ ciepła",
+            "konwekcji",
+            "przekaz energii w postaci ciepła"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electromagnetism",
+      "slug": "elektromagnetyzm",
+      "name": "Elektryczność i magnetyzm",
+      "description": "Elektrostatyka, obwody prądu stałego, pole magnetyczne, indukcja elektromagnetyczna i prąd przemienny.",
+      "related": [],
+      "children": [
+        {
+          "id": "electromagnetic-induction",
+          "slug": "indukcja-i-prad-przemienny",
+          "name": "Indukcja elektromagnetyczna i prąd przemienny",
+          "description": "Strumień magnetyczny, siła elektromotoryczna indukcji, reguła Lenza, prądnice, transformatory i prąd przemienny.",
+          "related": [
+            "magnetic-field",
+            "electric-circuits"
+          ],
+          "patterns": [
+            "strumień indukcji",
+            "zjawiska indukcji",
+            "napięcie uzyskiwane",
+            "elektromotoryczną",
+            "regułę Lenza",
+            "prąd przemienny",
+            "prądnicy",
+            "diody",
+            "transformator"
+          ]
+        },
+        {
+          "id": "magnetic-field",
+          "slug": "pole-magnetyczne",
+          "name": "Pole magnetyczne",
+          "description": "Wektor indukcji magnetycznej, siła Lorentza, siła elektrodynamiczna i ruch cząstek naładowanych w polu magnetycznym.",
+          "related": [
+            "electromagnetic-induction",
+            "electrostatics"
+          ],
+          "patterns": [
+            "(?<!elektro)magne(s|t)",
+            "elektromagnesu",
+            "elektrodynamiczn",
+            "Lorentza"
+          ]
+        },
+        {
+          "id": "electrostatics",
+          "slug": "elektrostatyka",
+          "name": "Elektrostatyka",
+          "description": "Prawo Coulomba, natężenie pola elektrycznego, ruch ładunków w polu, przewodniki i kondensatory.",
+          "related": [
+            "magnetic-field",
+            "electric-circuits"
+          ],
+          "patterns": [
+            "Coulomba",
+            "elektrostatyczn",
+            "pola (elektrycznego|centralnego|wytwarzanego)",
+            "pole pochodzące",
+            "polu elektrycznym",
+            "kondensator",
+            "elektryzowania",
+            "oddziaływani(e|a) ładunków",
+            "ładunku elektrycznego",
+            "energii potencjalnej podczas przem"
+          ]
+        },
+        {
+          "id": "electric-circuits",
+          "slug": "prad-staly",
+          "name": "Prąd stały i obwody elektryczne",
+          "description": "Opór elektryczny, prawo Ohma, prawa Kirchhoffa, siła elektromotoryczna ogniwa oraz praca i moc prądu.",
+          "related": [
+            "electrostatics",
+            "electromagnetic-induction"
+          ],
+          "patterns": [
+            "Kirchhoffa",
+            "Ohma",
+            "elektromotorycznej ogniwa",
+            "op(ó|o)r(u|em|y)? (przewodnika|zastępcz|elektryczn|od )",
+            "oporników|opornika|oporniku",
+            "napięć w obwodzie",
+            "natężenia prądu",
+            "przepływu prądu",
+            "mocy prądu",
+            "mocy wydzielonej",
+            "dane znamionowe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optics",
+      "slug": "optyka",
+      "name": "Optyka",
+      "description": "Odbicie i załamanie światła, soczewki i zwierciadła oraz falowe własności światła.",
+      "related": [],
+      "children": [
+        {
+          "id": "wave-optics",
+          "slug": "optyka-falowa",
+          "name": "Optyka falowa i fale elektromagnetyczne",
+          "description": "Dyfrakcja, interferencja i polaryzacja światła, siatka dyfrakcyjna oraz widmo fal elektromagnetycznych.",
+          "related": [
+            "geometric-optics",
+            "mechanical-waves"
+          ],
+          "patterns": [
+            "Younga",
+            "dyfrak",
+            "siatki",
+            "fal elektromagnetycznych",
+            "światło jako fal",
+            "poprzeczne i podłużne",
+            "polaryza",
+            "natężenia światła po przejśc",
+            "prędkości światła w próżni(?!.*niezależ)(?!.*źródła)",
+            "światło białe",
+            "rozszczepieni"
+          ]
+        },
+        {
+          "id": "geometric-optics",
+          "slug": "optyka-geometryczna",
+          "name": "Optyka geometryczna",
+          "description": "Prawa odbicia i załamania, całkowite wewnętrzne odbicie, soczewki, zwierciadła i konstrukcje obrazów.",
+          "related": [
+            "wave-optics"
+          ],
+          "patterns": [
+            "odbicia",
+            "załamania",
+            "soczew",
+            "obraz(y|ów)",
+            "cienia i półcienia",
+            "bieg promieni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantum-physics",
+      "slug": "fizyka-kwantowa",
+      "name": "Fizyka kwantowa i atomowa",
+      "description": "Fotony, zjawisko fotoelektryczne, falowa natura materii, poziomy energetyczne atomów i widma.",
+      "related": [],
+      "children": [
+        {
+          "id": "photons-photoelectric",
+          "slug": "fotony-i-efekt-fotoelektryczny",
+          "name": "Fotony i efekt fotoelektryczny",
+          "description": "Kwantowy model światła, energia i pęd fotonu, zjawisko fotoelektryczne i praca wyjścia.",
+          "related": [
+            "atomic-physics",
+            "matter-waves"
+          ],
+          "patterns": [
+            "kwantowego modelu",
+            "energię? fotonu|energią fotonu",
+            "foto(komórki|elektr)",
+            "pojęci(e|em) fotonu"
+          ]
+        },
+        {
+          "id": "atomic-physics",
+          "slug": "budowa-atomu-i-widma",
+          "name": "Budowa atomu i widma",
+          "description": "Model Bohra, poziomy energetyczne atomu wodoru, linie widmowe oraz promieniowanie rentgenowskie.",
+          "related": [
+            "photons-photoelectric"
+          ],
+          "patterns": [
+            "atomu wodoru",
+            "linie widmowe",
+            "poziomami",
+            "przejściach elektron",
+            "emisji i absorpcji",
+            "rentgenowskiego",
+            "wyznacz(e|a)nia częstotliwości",
+            "stany wzbudzone"
+          ]
+        },
+        {
+          "id": "matter-waves",
+          "slug": "fale-materii",
+          "name": "Fale materii",
+          "description": "Hipoteza de Broglie'a i długość fali związanej z poruszającą się cząstką.",
+          "related": [
+            "photons-photoelectric"
+          ],
+          "patterns": [
+            "de Broglie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuclear-physics",
+      "slug": "fizyka-jadrowa",
+      "name": "Fizyka jądrowa i relatywistyczna",
+      "description": "Budowa jądra, reakcje jądrowe, promieniotwórczość oraz równoważność masy i energii.",
+      "related": [],
+      "children": [
+        {
+          "id": "radioactivity",
+          "slug": "promieniotworczosc",
+          "name": "Promieniotwórczość",
+          "description": "Rozpady alfa, beta i gamma, czas połowicznego rozpadu oraz własności promieniowania jądrowego.",
+          "related": [
+            "nuclear-reactions"
+          ],
+          "patterns": [
+            "rozpad",
+            "promieniowania jądrowego"
+          ]
+        },
+        {
+          "id": "mass-energy",
+          "slug": "energia-spoczynkowa-i-relatywistyka",
+          "name": "Energia spoczynkowa i elementy relatywistyki",
+          "description": "Równoważność masy i energii, deficyt masy, energia wiązania oraz stałość prędkości światła.",
+          "related": [
+            "nuclear-reactions"
+          ],
+          "patterns": [
+            "energi(i|ę) spoczynkow",
+            "energią całkowitą",
+            "deficyt",
+            "prędkości światła w próżni od"
+          ]
+        },
+        {
+          "id": "nuclear-reactions",
+          "slug": "jadro-atomowe-i-reakcje-jadrowe",
+          "name": "Jądro atomowe i reakcje jądrowe",
+          "description": "Skład jądra, izotopy, zapis reakcji jądrowych, rozszczepienie i synteza termojądrowa.",
+          "related": [
+            "radioactivity",
+            "mass-energy"
+          ],
+          "patterns": [
+            "jądro atomowe",
+            "skład jądra",
+            "reakcj(e|i) (jądrow|termojądrow)",
+            "elektrowni atomowej|elektrowni jądrowej"
+          ]
+        }
+      ]
+    }
+  ]
+}

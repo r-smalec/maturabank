@@ -1,0 +1,17 @@
+name: Brakujący arkusz
+description: Oficjalny arkusz, którego nie ma w bazie
+title: "[Arkusz] "
+body:
+  - type: input
+    id: exam
+    attributes:
+      label: Przedmiot, rok, poziom i termin
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Adres na stronie CKE lub OKE
+      description: Przyjmujemy tylko oficjalne źródła.
+    validations:
+      required: true

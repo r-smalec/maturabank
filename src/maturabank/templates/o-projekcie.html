@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>O projekcie</h1>
+<p class="lead">MaturaBank porządkuje oficjalne zadania maturalne według tematów, żeby łatwiej było ćwiczyć konkretne zagadnienie albo ułożyć kartę pracy.</p>
+<h2>Skąd są dane</h2>
+<p>Z arkuszy i zasad oceniania opublikowanych w serwisie <a href="https://egzaminy.gov.pl/cke">egzaminy.gov.pl</a>. Numer zadania, punktację, stronę i wymagania egzaminacyjne odczytujemy automatycznie z tych dokumentów.</p>
+<h2>Jak przypisujemy zagadnienia</h2>
+<p>CKE nie publikuje podziału na zagadnienia. Tworzymy go na podstawie wymagań, które zasady oceniania podają przy każdym zadaniu. Jest to opracowanie MaturaBank i może zawierać błędy. Poziomu trudności jeszcze nie podajemy, bo nie mamy na to rzetelnych danych.</p>
+<h2>Co oznacza status danych</h2>
+<dl class="facts">
+  <div><dt>Uzgodnione automatycznie</dt><dd>Numer i punktacja są takie same w arkuszu i w zasadach oceniania, a punkty sumują się do wyniku całego arkusza. Dotyczy to {{ totals.cross_checked }} z {{ totals.tasks }} zadań.</dd></div>
+  <div><dt>Źródła niezgodne</dt><dd>Oficjalne dokumenty różnią się między sobą. Szczegóły są na stronie zadania.</dd></div>
+  <div><dt>Sprawdzone przez człowieka</dt><dd>Ktoś porównał rekord z dokumentem. Liczba takich zadań: {{ totals.human_verified }}.</dd></div>
+</dl>
+<h2>Dlaczego nie ma treści zadań</h2>
+<p>Podajemy dane zadania i odnośnik do właściwej strony oficjalnego arkusza. Samej treści nie kopiujemy.</p>
+<h2>Prywatność</h2>
+<p>Strona nie wymaga konta, nie zbiera danych i nie używa narzędzi śledzących. Zestaw zadań i wybrany motyw są zapisane tylko w Twojej przeglądarce.</p>
+{% if repo_url %}<h2>Jak pomóc</h2><p>Błędy i brakujące arkusze możesz <a href="{{ repo_url }}/issues/new/choose">zgłosić na GitHubie</a>. Nie trzeba umieć programować.</p>{% endif %}
+{% endblock %}

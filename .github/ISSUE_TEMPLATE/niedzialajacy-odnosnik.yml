@@ -1,0 +1,16 @@
+name: Niedziałający odnośnik
+description: Odnośnik nie otwiera właściwego dokumentu
+title: "[Odnośnik] "
+body:
+  - type: input
+    id: page_url
+    attributes:
+      label: Adres strony MaturaBank
+    validations:
+      required: true
+  - type: input
+    id: broken_url
+    attributes:
+      label: Niedziałający odnośnik
+    validations:
+      required: false

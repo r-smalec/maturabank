@@ -1,0 +1,23 @@
+name: Niepoprawna punktacja
+description: Liczba punktów inna niż w arkuszu
+title: "[Punktacja] "
+body:
+  - type: input
+    id: task_id
+    attributes:
+      label: Identyfikator zadania
+      description: Znajdziesz go na stronie zadania, w części Dane.
+    validations:
+      required: true
+  - type: input
+    id: points
+    attributes:
+      label: Poprawna liczba punktów
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Strona arkusza
+    validations:
+      required: false
