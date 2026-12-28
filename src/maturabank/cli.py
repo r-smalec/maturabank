@@ -26,6 +26,7 @@ def main(argv: list[str] | None = None) -> int:
     search.add_argument("--year-from", type=int, default=0)
     search.add_argument("--year-to", type=int, default=9999)
     search.add_argument("--formula", choices=["2005", "2015", "2023"])
+    search.add_argument("--level", choices=["basic", "extended"])
     search.add_argument("--points", type=int)
     search.add_argument("--format", choices=["md", "json"], default="md")
     site = commands.add_parser("site", help="wygeneruj statyczną stronę")
@@ -59,6 +60,7 @@ def main(argv: list[str] | None = None) -> int:
             for e, t in rows
             if args.year_from <= e.year <= args.year_to
             and args.formula in (None, e.formula)
+            and args.level in (None, e.level)
             and args.points in (None, t.official.points)
         ]
         if args.format == "json":

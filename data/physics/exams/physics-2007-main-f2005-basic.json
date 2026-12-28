@@ -1,0 +1,570 @@
+{
+  "id": "physics-2007-main-f2005-basic",
+  "subject": "physics",
+  "year": 2007,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MFA-P1_1P-072",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/fiz_pp.pdf",
+      "sha256": "1b22551f79c0fbc7e9e94ae75ef9184f3b910913004e9dfcde76abbc3a2f433d",
+      "pages": 11
+    },
+    {
+      "kind": "solutions",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/fizyka_pp_rozw_a.pdf",
+      "sha256": "181e095173dd932998fb60622ea257370f02a84b29578551e8bb95f7c7e6ac2e",
+      "pages": 11
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2007-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "wave-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "matter-waves"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "work-energy",
+          "harmonic-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-engines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-13",
+      "official": {
+        "number": "13",
+        "points": 3,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "work-energy",
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-14",
+      "official": {
+        "number": "14",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "gravitational-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "orbits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "gravitational-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "orbits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-18-1",
+      "official": {
+        "number": "18.1",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "harmonic-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-18-2",
+      "official": {
+        "number": "18.2",
+        "points": 4,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "harmonic-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-19",
+      "official": {
+        "number": "19",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-20-1",
+      "official": {
+        "number": "20.1",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "atomic-physics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-20-2",
+      "official": {
+        "number": "20.2",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric",
+          "atomic-physics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-21",
+      "official": {
+        "number": "21",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-22",
+      "official": {
+        "number": "22",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "matter-waves"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2007-main-f2005-basic-23",
+      "official": {
+        "number": "23",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

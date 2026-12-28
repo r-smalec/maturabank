@@ -3,13 +3,13 @@
 <h1>O projekcie</h1>
 <p class="lead">MaturaBank porządkuje oficjalne zadania maturalne według tematów, żeby łatwiej było ćwiczyć konkretne zagadnienie albo ułożyć kartę pracy.</p>
 <h2>Skąd są dane</h2>
-<p>Z arkuszy i zasad oceniania opublikowanych w serwisie <a href="https://egzaminy.gov.pl/cke">egzaminy.gov.pl</a>. Numer zadania, punktację, stronę i wymagania egzaminacyjne odczytujemy automatycznie z tych dokumentów.</p>
+<p>Z arkuszy i zasad oceniania CKE opublikowanych w serwisie <a href="https://egzaminy.gov.pl/cke">egzaminy.gov.pl</a>, a dla lat 2007 i 2009–2012 na stronie <a href="https://oke.wroc.pl/">OKE we Wrocławiu</a>. Numer zadania, punktację, stronę i wymagania egzaminacyjne odczytujemy automatycznie z tych dokumentów.</p>
 <h2>Jak przypisujemy zagadnienia</h2>
-<p>CKE nie publikuje podziału na zagadnienia. Tworzymy go na podstawie wymagań, które zasady oceniania podają przy każdym zadaniu. Jest to opracowanie MaturaBank i może zawierać błędy. Poziomu trudności jeszcze nie podajemy, bo nie mamy na to rzetelnych danych.</p>
+<p>CKE nie publikuje podziału na zagadnienia. Tworzymy go na podstawie wymagań, które zasady oceniania podają przy każdym zadaniu. Arkusze do 2014 roku nie mają takich wymagań, więc zagadnienia przypisał model AI na podstawie treści zadania. Jest to opracowanie MaturaBank i może zawierać błędy. Poziomu trudności jeszcze nie podajemy, bo nie mamy na to rzetelnych danych.</p>
 <h2>Co oznacza status danych</h2>
 <dl class="facts">
   <div><dt>Uzgodnione automatycznie</dt><dd>Numer i punktacja są takie same w arkuszu i w zasadach oceniania, a punkty sumują się do wyniku całego arkusza. Dotyczy to {{ totals.cross_checked }} z {{ totals.tasks }} zadań.</dd></div>
-  <div><dt>Źródła niezgodne</dt><dd>Oficjalne dokumenty różnią się między sobą. Szczegóły są na stronie zadania.</dd></div>
+  <div><dt>Bez potwierdzenia punktacji</dt><dd>Punktację odczytaliśmy z arkusza, ale nie potwierdziliśmy jej automatycznie w drugim dokumencie. Dotyczy to między innymi lat 2005, 2007 i 2008. O rozbieżnościach informuje uwaga na stronie zadania.</dd></div>
   <div><dt>Sprawdzone przez człowieka</dt><dd>Ktoś porównał rekord z dokumentem. Liczba takich zadań: {{ totals.human_verified }}.</dd></div>
 </dl>
 <h2>Dlaczego nie ma treści zadań</h2>

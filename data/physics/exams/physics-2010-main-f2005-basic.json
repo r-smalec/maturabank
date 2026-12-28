@@ -1,0 +1,707 @@
+{
+  "id": "physics-2010-main-f2005-basic",
+  "subject": "physics",
+  "year": 2010,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MFA-P1_1P-102",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MFA-P1-1P-102.pdf",
+      "sha256": "3160b6496bcd5ca2532bfd307db1a53918f141ae18ac0ca6dfaf133956e8bb2f",
+      "pages": 18
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MFA-P1-1P-102kp.pdf",
+      "sha256": "60120cd2ab64ed656e05f16064ed187ab31f978e1c45c00c4d7554f6e9c441b5",
+      "pages": 9
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2010-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": null,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "orbits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": "Oficjalny klucz punktowania nie zawiera tego zadania."
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "magnetic-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-13-1",
+      "official": {
+        "number": "13.1",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-13-2",
+      "official": {
+        "number": "13.2",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-engines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-14-3",
+      "official": {
+        "number": "14.3",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-engines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-15-1",
+      "official": {
+        "number": "15.1",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-15-2",
+      "official": {
+        "number": "15.2",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "wave-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-17-3",
+      "official": {
+        "number": "17.3",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-18-1",
+      "official": {
+        "number": "18.1",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-18-2",
+      "official": {
+        "number": "18.2",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photons-photoelectric"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-19-1",
+      "official": {
+        "number": "19.1",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-19-2",
+      "official": {
+        "number": "19.2",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-20-1",
+      "official": {
+        "number": "20.1",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrostatics",
+          "magnetic-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-20-2",
+      "official": {
+        "number": "20.2",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-21",
+      "official": {
+        "number": "21",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circular-motion",
+          "gravitational-field"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-22-1",
+      "official": {
+        "number": "22.1",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2010-main-f2005-basic-22-2",
+      "official": {
+        "number": "22.2",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": null,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrostatics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": "W oficjalnym kluczu punktowania to zadanie ma błędny numer 22.1 (strona 9)."
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

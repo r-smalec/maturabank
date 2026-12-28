@@ -3,6 +3,7 @@
 {% block main %}
 <h1>Wyszukiwarka zadań</h1>
 {{ m.filters(subjects) }}
+<p class="note">Wyszukiwarka sprawdza nazwy zagadnień i wymagania egzaminacyjne. Zadania do 2014 roku nie mają w bazie wymagań, więc szukaj ich po nazwie zagadnienia albo wybierz dział z listy.</p>
 <noscript><p class="note">Filtry wymagają JavaScriptu. Poniżej jest pełna lista, a zadania według tematów znajdziesz na stronie <a href="{{ url('/fizyka/') }}">Fizyka</a>.</p></noscript>
 <table class="tasks" data-list>
 {{ m.head() }}

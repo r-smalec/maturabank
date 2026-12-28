@@ -1,0 +1,649 @@
+{
+  "id": "physics-2009-main-f2005-ext",
+  "subject": "physics",
+  "year": 2009,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MFA-R1_1P-092",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MFA-R1_1P-092.pdf",
+      "sha256": "24f1352777ead252d680caa307452dbe5913c81af0b194aebc0744db9e5ee12a",
+      "pages": 14
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MFA-092_PKPO.pdf",
+      "sha256": "70f39465f8cc591855a4e2e1649e7f700ac75527c6587ef056e8a8a6bfdb7846",
+      "pages": 19
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2009-main-f2005-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-4",
+      "official": {
+        "number": "1.4",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion",
+          "work-energy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-5",
+      "official": {
+        "number": "1.5",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-6",
+      "official": {
+        "number": "1.6",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "projectile-motion"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-1-7",
+      "official": {
+        "number": "1.7",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-3",
+      "official": {
+        "number": "2.3",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-4",
+      "official": {
+        "number": "2.4",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-5",
+      "official": {
+        "number": "2.5",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits",
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-2-6",
+      "official": {
+        "number": "2.6",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-4",
+      "official": {
+        "number": "3.4",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-5",
+      "official": {
+        "number": "3.5",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-3-6",
+      "official": {
+        "number": "3.6",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-optics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-4-3",
+      "official": {
+        "number": "4.3",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-4-4",
+      "official": {
+        "number": "4.4",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-4-5",
+      "official": {
+        "number": "4.5",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electric-circuits"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-3",
+      "official": {
+        "number": "5.3",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-4",
+      "official": {
+        "number": "5.4",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-5",
+      "official": {
+        "number": "5.5",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-6",
+      "official": {
+        "number": "5.6",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2009-main-f2005-ext-5-7",
+      "official": {
+        "number": "5.7",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

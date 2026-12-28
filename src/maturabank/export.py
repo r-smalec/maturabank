@@ -11,10 +11,22 @@ def points_label(points: int) -> str:
     return f"{points} pkt"
 
 
+LEVELS = {"extended": "poziom rozszerzony", "basic": "poziom podstawowy"}
+ANSWERS = {"scoring_guide": "Zasady oceniania", "solutions": "Rozwiązania"}
+
+
 def page_link(exam: Exam, task: Task, kind: str) -> str:
-    document = next(d for d in exam.documents if d.kind == kind)
-    page = task.official.paper_page if kind == "paper" else task.official.scoring_page
-    return f"{document.url}#page={page}"
+    """Link to the page with the task; kind is "paper" or "answers"."""
+    paper = kind == "paper"
+    document = exam.paper if paper else exam.answers
+    page = task.official.paper_page if paper else task.official.scoring_page
+    return f"{document.url}#page={page}" if page else str(document.url)
+
+
+def answers_label(exam: Exam, task: Task | None = None, unit: str = "s.") -> str:
+    label = ANSWERS[exam.answers.kind]
+    page = task.official.scoring_page if task else None
+    return f"{label}, {unit} {page}" if page else label
 
 
 def to_markdown(rows: Iterable[tuple[Exam, Task]], topic_names: dict[str, str]) -> str:
@@ -25,10 +37,11 @@ def to_markdown(rows: Iterable[tuple[Exam, Task]], topic_names: dict[str, str]) 
         o = task.official
         topics = ", ".join(topic_names[t] for t in task.community.topics) or "bez klasyfikacji"
         lines.append(
-            f"{index}. **Matura {exam.year}, formuła {exam.formula}, zadanie {o.number}** "
+            f"{index}. **Matura {exam.year}, formuła {exam.formula}, {LEVELS[exam.level]}, "
+            f"zadanie {o.number}** "
             f"({points_label(o.points)}) – {topics}. "
             f"[Arkusz, s. {o.paper_page}]({page_link(exam, task, 'paper')}), "
-            f"[zasady oceniania, s. {o.scoring_page}]({page_link(exam, task, 'scoring_guide')})"
+            f"[{answers_label(exam, task)}]({page_link(exam, task, 'answers')})"
         )
     lines += ["", "Treść zadań znajduje się w oficjalnych arkuszach CKE."]
     return "\n".join(lines) + "\n"

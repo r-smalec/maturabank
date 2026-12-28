@@ -78,7 +78,7 @@
   if (form && list) {
     const body = $("tbody", list);
     const rows = $$("tr", body).map((node, order) => ({
-      node, order, year: +node.dataset.year, points: +node.dataset.points, formula: node.dataset.formula,
+      node, order, year: +node.dataset.year, points: +node.dataset.points, formula: node.dataset.formula, level: node.dataset.level,
       topics: node.dataset.topics.split(" "),
       words: fold(`${node.dataset.text} ${$(".topics", node).textContent}`).split(/[^\p{L}\p{N}.]+/u),
     }));
@@ -96,7 +96,7 @@
       const ordered = [...rows].sort(sorts[f.sort] || ((a, b) => a.order - b.order));
       ordered.forEach((r) => {
         const ok = (!f.from || r.year >= +f.from) && (!f.to || r.year <= +f.to)
-          && (!f.formula || r.formula === f.formula) && (!f.points || r.points === +f.points)
+          && (!f.formula || r.formula === f.formula) && (!f.level || r.level === f.level) && (!f.points || r.points === +f.points)
           && (!f.topic || r.topics.includes(f.topic))
           && query.every((q) => r.words.some((w) => w.startsWith(q)));
         r.node.hidden = !ok;
@@ -121,10 +121,11 @@
   const page = $("[data-set-page]");
   if (!page) return;
   const shared = new URLSearchParams(location.search).get("z");
-  const name = (t) => `Matura ${t.year}, formuła ${t.formula}, zadanie ${t.number}`;
+  const name = (t) => `Matura ${t.year}, formuła ${t.formula}, ${t.level === "basic" ? "poziom podstawowy, " : ""}zadanie ${t.number}`;
+  const answers = (t) => t.answers_kind === "solutions" ? "Rozwiązania" : "Zasady oceniania";
   const markdown = (tasks, total) => [
     "# Zestaw zadań – MaturaBank", "", `Zadań: ${tasks.length}. Razem: ${total} pkt.`, "",
-    ...tasks.map((t, i) => `${i + 1}. **${name(t)}** (${t.points} pkt) – ${t.topic_names.join(", ")}. [Arkusz](${t.paper_url}), [zasady oceniania](${t.scoring_guide_url})`),
+    ...tasks.map((t, i) => `${i + 1}. **${name(t)}** (${t.points} pkt) – ${t.topic_names.join(", ")}. [Arkusz](${t.paper_url}), [${answers(t)}](${t.scoring_guide_url})`),
     "", "Treść zadań znajduje się w oficjalnych arkuszach CKE.", "",
   ].join("\n");
   const download = (file, type, text) => {
@@ -165,7 +166,7 @@
       const li = el("li", {}, el("div", {},
         el("b", {}, `${i + 1}. `, el("a", { href: `${base}/zadania/${t.id}/`, textContent: name(t) })), ` (0–${t.points})`,
         el("br"), el("small", { textContent: t.topic_names.join(", ") }),
-        el("div", { className: "src" }, el("a", { href: t.paper_url, textContent: "Arkusz" }), el("a", { href: t.scoring_guide_url, textContent: "Zasady oceniania" }))));
+        el("div", { className: "src" }, el("a", { href: t.paper_url, textContent: "Arkusz" }), el("a", { href: t.scoring_guide_url, textContent: answers(t) }))));
       if (!foreign) {
         const up = button("↑", () => move(i, -1), `Przesuń wyżej: ${name(t)}`);
         const down = button("↓", () => move(i, 1), `Przesuń niżej: ${name(t)}`);

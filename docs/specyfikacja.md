@@ -51,7 +51,7 @@ Statyczne pliki JSON na GitHub Pages: wszystkie zadania, podział na działy i a
 | 2 | Publikacja na GitHub Pages | gotowe: https://r-smalec.github.io/maturabank/ |
 | 3 | Data w JSON, typ, trudność, filtry | każda trudność ma źródło, a typ sprawdzono na próbce 50 zadań |
 | 4 | Serwer MCP | asystent wyszukuje zadania i podaje poprawne odnośniki |
-| 5 | Fizyka 2005–2014 i terminy dodatkowe | punkty w każdym arkuszu się sumują, braki są wypisane |
+| 5 | Fizyka 2005–2014 (gotowe bez 2006) i terminy dodatkowe | punkty w każdym arkuszu się sumują, braki są wypisane |
 | 6 | Matematyka | działa bez zmian w kodzie zależnych od przedmiotu |
 
 ## 7. Poza zakresem

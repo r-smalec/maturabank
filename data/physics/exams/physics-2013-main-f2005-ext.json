@@ -1,0 +1,693 @@
+{
+  "id": "physics-2013-main-f2005-ext",
+  "subject": "physics",
+  "year": 2013,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MFA-R1_1P-132",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19814/96e390dce644d8e0c0aadec8e9cd2615635f6e283832e66281f3002a4fdecf22",
+      "sha256": "37d0517fce7c7929560321101c6b89ed9d19a027596dccdb96f4ff385cbee372",
+      "pages": 14
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19815/449bb774d69fb3e8b98d9d8e869e114f67b4f31e4a12cad56e2cb1f1a707d5df",
+      "sha256": "5bdfcb9896c5f6635740684a601c5b2d563feee862d8d1a582eee2f065ba9279",
+      "pages": 10
+    }
+  ],
+  "tasks": [
+    {
+      "id": "physics-2013-main-f2005-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 3,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-1-4",
+      "official": {
+        "number": "1.4",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "kinematics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 3,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "rigid-body"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-2-3",
+      "official": {
+        "number": "2.3",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "rigid-body"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-2-4",
+      "official": {
+        "number": "2.4",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "rigid-body"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-2-5",
+      "official": {
+        "number": "2.5",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "dynamics",
+          "rigid-body"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-4",
+      "official": {
+        "number": "3.4",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-5",
+      "official": {
+        "number": "3.5",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-3-6",
+      "official": {
+        "number": "3.6",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ideal-gas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-4-3",
+      "official": {
+        "number": "4.3",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-4-4",
+      "official": {
+        "number": "4.4",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-4-5",
+      "official": {
+        "number": "4.5",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-transfer"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-3",
+      "official": {
+        "number": "5.3",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "work-energy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-4",
+      "official": {
+        "number": "5.4",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-5",
+      "official": {
+        "number": "5.5",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-6",
+      "official": {
+        "number": "5.6",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-engines",
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-7",
+      "official": {
+        "number": "5.7",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "heat-engines",
+          "electromagnetic-induction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-5-8",
+      "official": {
+        "number": "5.8",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mechanical-waves"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "astronomy"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-6-3",
+      "official": {
+        "number": "6.3",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-6-4",
+      "official": {
+        "number": "6.4",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nuclear-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "physics-2013-main-f2005-ext-6-5",
+      "official": {
+        "number": "6.5",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mass-energy",
+          "nuclear-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

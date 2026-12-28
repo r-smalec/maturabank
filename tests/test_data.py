@@ -34,6 +34,9 @@ def test_requirement_texts_are_clean(physics):
 
 def test_stored_topics_match_the_rules(physics):
     for exam in physics.exams:
+        if exam.formula == "2005":
+            assert {t.community.basis for t in exam.tasks} <= {"content", "manual"}, exam.id
+            continue
         rules = classify(
             {
                 t.official.number: [
@@ -48,9 +51,18 @@ def test_stored_topics_match_the_rules(physics):
                 assert (task.community.topics, task.community.basis) == rules[task.official.number]
 
 
-def test_disagreeing_sources_are_explained(physics):
-    for _, task in physics.tasks():
-        assert (task.verification == "extracted") == bool(task.community.note), task.id
+def test_unconfirmed_points_are_explained(physics):
+    """Either a note says what is wrong, or no points could be read from the whole document."""
+    for exam, task in physics.tasks():
+        whole_exam = all(t.verification == "extracted" for t in exam.tasks)
+        unconfirmed = task.verification == "extracted"
+        assert unconfirmed == (whole_exam or bool(task.community.note)), task.id
+
+
+def test_solutions_never_confirm_points(physics):
+    for exam, task in physics.tasks():
+        if exam.answers.kind == "solutions":
+            assert task.verification != "cross_checked", task.id
 
 
 @pytest.mark.parametrize(

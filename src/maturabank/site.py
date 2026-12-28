@@ -12,14 +12,14 @@ from urllib.parse import quote, urlsplit
 from jinja2 import Environment, PackageLoader, StrictUndefined
 from markupsafe import Markup
 
-from .export import page_link
+from .export import LEVELS, answers_label, page_link
 from .models import Exam, Task, Topic
 from .store import Subject, write_json
 
 PACKAGE = Path(__file__).parent
 MIN_TASKS_TO_INDEX = 3
 STATUS = {
-    "extracted": "odczytane automatycznie, źródła niezgodne",
+    "extracted": "odczytane automatycznie, bez potwierdzenia punktacji w drugim dokumencie",
     "cross_checked": "uzgodnione automatycznie z arkuszem i zasadami oceniania",
     "human_verified": "sprawdzone przez człowieka",
 }
@@ -81,6 +81,9 @@ class Site:
             url=lambda path: config.base + path,
             repo_url=config.repo_url,
             page_link=page_link,
+            answers_label=answers_label,
+            host=lambda url: urlsplit(str(url)).netloc,
+            LEVELS=LEVELS,
             plural=plural,
             tasks_label=lambda n: plural(n, "zadanie", "zadania", "zadań"),
             points_label=lambda n: plural(n, "punkt", "punkty", "punktów"),
@@ -184,7 +187,8 @@ class Site:
             "requirements": [r.model_dump(mode="json") for r in task.official.requirements],
             "url": self.config.site_url + self.task_path(task),
             "paper_url": page_link(exam, task, "paper"),
-            "scoring_guide_url": page_link(exam, task, "scoring_guide"),
+            "scoring_guide_url": page_link(exam, task, "answers"),
+            "answers_kind": exam.answers.kind,
             "verification": str(task.verification),
             "content_policy": task.content_policy,
         }
@@ -195,6 +199,7 @@ class Site:
             "tasks": sum(s["tasks"] for s in stats),
             "exams": sum(s["exams"] for s in stats),
             "subjects": len(stats),
+            "max_points": max(t.official.points for s in self.subjects for _, t in s.tasks()),
             "year_from": min(s["year_from"] for s in stats),
             "year_to": max(s["year_to"] for s in stats),
             "cross_checked": sum(s["cross_checked"] for s in stats),
@@ -282,6 +287,8 @@ class Site:
             area = subject.parents[topics[0].id]
             crumbs += [(t.name, self.topic_path(subject, t)) for t in (area, topics[0])]
         name = f"Zadanie {task.official.number}, matura {exam.year}"
+        if exam.level == "basic":
+            name += ", poziom podstawowy"
         crumbs.append((name, self.task_path(task)))
         related = []
         if topics:
@@ -292,8 +299,8 @@ class Site:
             ][:5]
         description = (
             f"Matura z {subject.taxonomy.name_genitive} {exam.year}, formuła {exam.formula}, "
-            f"zadanie {task.official.number}: zagadnienia, punktacja i wymagania. "
-            "Odnośniki do arkusza CKE i zasad oceniania."
+            f"{LEVELS[exam.level]}, zadanie {task.official.number}: zagadnienia i punktacja. "
+            "Odnośniki do arkusza CKE i odpowiedzi."
         )
         self.page(
             self.task_path(task),
@@ -306,9 +313,7 @@ class Site:
             schema={
                 "@type": "LearningResource",
                 "name": name,
-                "educationalLevel": "matura, poziom rozszerzony"
-                if exam.level == "extended"
-                else "matura, poziom podstawowy",
+                "educationalLevel": f"matura, {LEVELS[exam.level]}",
                 "learningResourceType": "zadanie egzaminacyjne",
                 "about": [t.name for t in topics],
                 "isBasedOn": str(exam.documents[0].url),
@@ -325,6 +330,7 @@ class Site:
     def exam_pages(self) -> None:
         exams = [(s, e) for s in self.subjects for e in s.exams]
         years = sorted({e.year for _, e in exams}, reverse=True)
+        missing = sorted(set(range(years[-1], years[0])) - set(years))
         root = [("MaturaBank", "/"), ("Arkusze", "/arkusze/")]
         self.page(
             "/arkusze/",
@@ -335,6 +341,7 @@ class Site:
             crumbs=root,
             schema={"@type": "CollectionPage", "name": "Arkusze maturalne"},
             exams=exams,
+            missing=missing,
         )
         for year in years:
             self.page(

@@ -18,7 +18,7 @@ class Model(BaseModel):
 
 
 class VerificationStatus(StrEnum):
-    EXTRACTED = "extracted"  # read automatically, sources not reconciled
+    EXTRACTED = "extracted"  # read automatically, points not confirmed by a second source
     CROSS_CHECKED = "cross_checked"  # paper and scoring guide agree
     HUMAN_VERIFIED = "human_verified"  # confirmed by a person against the PDF
 
@@ -33,7 +33,8 @@ class Official(Model):
     number: Annotated[str, Field(pattern=r"^\d+(\.\d+)*$")]
     points: Annotated[int, Field(ge=1, le=10)]
     paper_page: Annotated[int, Field(ge=1)]
-    scoring_page: Annotated[int, Field(ge=1)]
+    # None: the official guide does not show where this task is.
+    scoring_page: Annotated[int, Field(ge=1)] | None
     requirements: list[Requirement]
 
 
@@ -41,7 +42,8 @@ class Community(Model):
     """Not official CKE data."""
 
     topics: list[str]  # leaf topic ids, primary first
-    basis: Literal["requirements", "sibling_tasks", "manual"] | None = None
+    # "content": assigned by reading the task, for papers whose guides list no requirements.
+    basis: Literal["requirements", "sibling_tasks", "content", "manual"] | None = None
     difficulty: Literal["easy", "medium", "hard"] | None = None
     note: str | None = None
 
@@ -56,7 +58,8 @@ class Task(Model):
 
 
 class Document(Model):
-    kind: Literal["paper", "scoring_guide"]
+    # "solutions": the paper with answers filled in, published instead of a scoring guide.
+    kind: Literal["paper", "scoring_guide", "solutions"]
     url: HttpUrl
     sha256: Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
     pages: Annotated[int, Field(ge=1)]
@@ -68,7 +71,8 @@ class Exam(Model):
     year: Annotated[int, Field(ge=2005)]
     session: Literal["main"]
     # As printed on the paper. In 2020 the exams were postponed, so it may not be the actual day.
-    cover_date: date
+    # None: covers printed until 2014 give only the month and year.
+    cover_date: date | None
     formula: Literal["2005", "2015", "2023"]
     level: Literal["basic", "extended"]
     paper_code: str
@@ -76,20 +80,31 @@ class Exam(Model):
     documents: list[Document]
     tasks: list[Task]
 
+    @property
+    def paper(self) -> Document:
+        return self.documents[0]
+
+    @property
+    def answers(self) -> Document:
+        return self.documents[1]
+
     @model_validator(mode="after")
     def _consistent(self) -> Exam:
         total = sum(t.official.points for t in self.tasks)
         if total != self.total_points:
             raise ValueError(f"{self.id}: points add up to {total}, expected {self.total_points}")
-        if {d.kind for d in self.documents} != {"paper", "scoring_guide"}:
-            raise ValueError(f"{self.id}: needs exactly one paper and one scoring guide")
-        pages = {d.kind: d.pages for d in self.documents}
+        if len(self.documents) != 2 or self.documents[0].kind != "paper":
+            raise ValueError(f"{self.id}: needs one paper followed by one answer document")
+        if self.answers.kind == "paper":
+            raise ValueError(f"{self.id}: needs an answer document")
+        if self.cover_date and self.cover_date.year != self.year:
+            raise ValueError(f"{self.id}: cover date outside {self.year}")
         for t in self.tasks:
             if t.id != f"{self.id}-{t.official.number.replace('.', '-')}":
                 raise ValueError(f"unexpected task id {t.id}")
-            if t.official.paper_page > pages["paper"]:
+            if t.official.paper_page > self.paper.pages:
                 raise ValueError(f"{t.id}: page outside the paper")
-            if t.official.scoring_page > pages["scoring_guide"]:
+            if (t.official.scoring_page or 1) > self.answers.pages:
                 raise ValueError(f"{t.id}: page outside the scoring guide")
         return self
 
@@ -117,10 +132,14 @@ class Taxonomy(Model):
 
 
 class Source(Model):
-    cover_date: date
+    year: Annotated[int, Field(ge=2005)]
+    cover_date: date | None = None
     formula: Literal["2005", "2015", "2023"]
     level: Literal["basic", "extended"]
     paper_code: str
     total_points: int
     paper_url: HttpUrl
-    scoring_guide_url: HttpUrl
+    answers_url: HttpUrl
+    answers_kind: Literal["scoring_guide", "solutions"] = "scoring_guide"
+    # Inclusive page range, when one document covers both levels.
+    answers_pages: tuple[int, int] | None = None

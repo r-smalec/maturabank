@@ -17,6 +17,7 @@
               "enum": [
                 "requirements",
                 "sibling_tasks",
+                "content",
                 "manual"
               ],
               "type": "string"
@@ -70,7 +71,8 @@
         "kind": {
           "enum": [
             "paper",
-            "scoring_guide"
+            "scoring_guide",
+            "solutions"
           ],
           "title": "Kind",
           "type": "string"
@@ -122,9 +124,16 @@
           "type": "integer"
         },
         "scoring_page": {
-          "minimum": 1,
-          "title": "Scoring Page",
-          "type": "integer"
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Scoring Page"
         },
         "requirements": {
           "items": {
@@ -237,9 +246,16 @@
       "type": "string"
     },
     "cover_date": {
-      "format": "date",
-      "title": "Cover Date",
-      "type": "string"
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Cover Date"
     },
     "formula": {
       "enum": [

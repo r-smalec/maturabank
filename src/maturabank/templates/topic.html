@@ -19,7 +19,7 @@
 <tbody>
 {% for exam, task in rows %}{{ m.row(subject, exam, task) }}{% endfor %}
 </tbody></table>
-<p class="note">Treść zadań znajduje się w oryginalnych arkuszach. Przypisanie do zagadnień jest opracowaniem MaturaBank na podstawie oficjalnych wymagań egzaminacyjnych, a nie klasyfikacją CKE.</p>
+<p class="note">Treść zadań znajduje się w oryginalnych arkuszach. Przypisanie do zagadnień jest opracowaniem MaturaBank na podstawie oficjalnych wymagań egzaminacyjnych (do 2014 roku: treści zadań), a nie klasyfikacją CKE.</p>
 {% if related %}
 <h2>Powiązane zagadnienia</h2>
 <ul class="areas">{% for r in related %}<li><a href="{{ url(topic_path(subject, r)) }}">{{ r.name }}</a></li>{% endfor %}</ul>

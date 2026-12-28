@@ -26,3 +26,10 @@ Identyfikator ma postać `physics-2024-main-f2023-ext-1-2`: przedmiot, rok, term
 
 ## 9. Licencja MIT (2026-12-28)
 Obejmuje kod i opracowanie danych MaturaBank. Nie obejmuje dokumentów CKE.
+
+## 10. Arkusze formuły 2005 mają osobny import (2026-12-28)
+`extract_legacy.py` czyta arkusze z lat 2005–2014, a `extract.py` pozostał bez zmian dla nowszych. Lata 2007 i 2009–2012 pochodzą z oke.wroc.pl, bo egzaminy.gov.pl ich nie ma (dla brakującego roku serwis bez ostrzeżenia pokazuje arkusze z 2020).
+- Zagadnienia przypisał model AI na podstawie treści zadania (`basis: content`). Ówczesne klucze nie podają wymagań z podstawy programowej. Ponowny import zachowuje te przypisania. Zadanie spoza listy zagadnień ma pustą listę.
+- W latach 2007 i 2008 zamiast klucza opublikowano arkusz z rozwiązaniami (`kind: solutions`). To kopia arkusza, więc nie potwierdza punktacji. Klucz z 2005 roku podaje punkty w tabeli, której import nie odczytuje jednoznacznie (sprawdza tylko stronę). Zadania z tych lat mają status `extracted`.
+- Okładki podają tylko miesiąc i rok, więc `cover_date` ma wartość `null`.
+- `scoring_page: null` oznacza, że klucz nie wskazuje miejsca zadania.

@@ -35,7 +35,7 @@ class Requirement:
 @dataclass
 class ExtractedTask:
     number: str
-    points: int
+    points: int | None
     page: int
     requirements: list[Requirement] = field(default_factory=list)
 

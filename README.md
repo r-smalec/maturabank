@@ -11,14 +11,14 @@ Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
 <!-- Liczby sprawdza test tests/test_docs.py -->
 | | |
 |---|---|
-| Przedmioty | fizyka, poziom rozszerzony |
-| Zadania | 417 |
-| Arkusze | 14 (termin główny, formuły 2015 i 2023) |
-| Lata | 2015–2026 |
-| Uzgodnione automatycznie w dwóch dokumentach | 416 |
+| Przedmioty | fizyka (poziom rozszerzony, do 2014 roku także podstawowy) |
+| Zadania | 955 |
+| Arkusze | 32 (termin główny, formuły 2005, 2015 i 2023) |
+| Lata | 2005–2026 |
+| Uzgodnione automatycznie w dwóch dokumentach | 799 |
 | Sprawdzone przez człowieka | 0 |
 
-Nie ma jeszcze arkuszy sprzed 2015 roku, terminów dodatkowych, poziomu podstawowego ani innych przedmiotów. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
+Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych stronach, które pozwalają na pobieranie. Nie ma jeszcze terminów dodatkowych ani innych przedmiotów. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
 
 ## Do czego się przydaje
 
@@ -29,12 +29,12 @@ Nie ma jeszcze arkuszy sprzed 2015 roku, terminów dodatkowych, poziomu podstawo
 ## Jak szukać zadań
 
 1. Wejdź w dział na stronie głównej albo wpisz w wyszukiwarce słowo, na przykład „soczewka”.
-2. Zawęź wyniki według roku, formuły i liczby punktów.
+2. Zawęź wyniki według roku, formuły, poziomu i liczby punktów.
 3. Zaznacz zadania, a potem otwórz „Zestaw”, żeby ustalić kolejność, wydrukować lub udostępnić listę.
 
 ## Skąd są dane
 
-Arkusze i zasady oceniania pochodzą z serwisu [egzaminy.gov.pl](https://egzaminy.gov.pl/cke). Numery, punktację i wymagania egzaminacyjne odczytujemy z tych dokumentów. Podział na zagadnienia jest opracowaniem MaturaBank, a nie CKE, i może zawierać błędy.
+Arkusze i zasady oceniania pochodzą z serwisu [egzaminy.gov.pl](https://egzaminy.gov.pl/cke), a dla lat 2007 i 2009–2012 ze strony [OKE we Wrocławiu](https://oke.wroc.pl/). Numery, punktację i wymagania egzaminacyjne odczytujemy z tych dokumentów. Podział na zagadnienia jest opracowaniem MaturaBank, a nie CKE, i może zawierać błędy. Zadaniom do 2014 roku zagadnienia przypisał model AI na podstawie treści, bo ówczesne klucze nie podają wymagań z podstawy programowej.
 
 MaturaBank jest niezależnym projektem open source. Nie jest oficjalnym serwisem Centralnej Komisji Egzaminacyjnej ani Okręgowych Komisji Egzaminacyjnych. Materiały źródłowe pochodzą z oficjalnych publikacji odpowiednich instytucji.
 

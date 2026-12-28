@@ -70,7 +70,7 @@ def load_subject(subject: str, data: Path = DATA) -> Subject:
     base = data / subject
     taxonomy = Taxonomy.model_validate_json((base / "taxonomy.json").read_bytes())
     exams = [Exam.model_validate_json(p.read_bytes()) for p in (base / "exams").glob("*.json")]
-    exams.sort(key=lambda e: (e.year, e.formula), reverse=True)
+    exams.sort(key=lambda e: (e.year, e.formula, e.level == "extended"), reverse=True)
     loaded = Subject(taxonomy, exams)
     check_references(loaded)
     return loaded

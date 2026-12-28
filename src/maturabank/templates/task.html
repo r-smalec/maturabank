@@ -3,27 +3,27 @@
 {% block main %}
 <article data-task-page="{{ task.id }}">
 <h1>Zadanie {{ task.official.number }} <span class="pts">0–{{ task.official.points }}</span></h1>
-<p class="lead">Matura z {{ subject.taxonomy.name_genitive }} {{ exam.year }}, formuła {{ exam.formula }}, poziom {{ 'rozszerzony' if exam.level == 'extended' else 'podstawowy' }}</p>
+<p class="lead">Matura z {{ subject.taxonomy.name_genitive }} {{ exam.year }}, formuła {{ exam.formula }}, {{ LEVELS[exam.level] }}</p>
 <p>Treść tego zadania znajduje się w oryginalnym arkuszu.</p>
 <p class="actions">
   <a class="button" href="{{ page_link(exam, task, 'paper') }}">Otwórz arkusz, strona {{ task.official.paper_page }}</a>
-  <a class="button second" href="{{ page_link(exam, task, 'scoring_guide') }}">Zasady oceniania, strona {{ task.official.scoring_page }}</a>
+  <a class="button second" href="{{ page_link(exam, task, 'answers') }}">{{ answers_label(exam, task, 'strona') }}</a>
   <span class="pick"></span>
 </p>
-<p class="note">Zasady oceniania zawierają rozwiązanie.</p>
+<p class="note">Uwaga: drugi odnośnik prowadzi do rozwiązania.</p>
 <h2>Zagadnienia</h2>
-{% if topics %}<ul class="areas">{% for t in topics %}<li><a href="{{ url(topic_path(subject, t)) }}">{{ t.name }}</a></li>{% endfor %}</ul>{% endif %}
-<p class="note">Klasyfikacja MaturaBank{% if task.community.basis == 'requirements' %}, na podstawie oficjalnych wymagań{% elif task.community.basis == 'sibling_tasks' %}, na podstawie pozostałych części tego samego zadania{% elif task.community.basis == 'manual' %}, poprawiona ręcznie{% endif %}.</p>
+{% if topics %}<ul class="areas">{% for t in topics %}<li><a href="{{ url(topic_path(subject, t)) }}">{{ t.name }}</a></li>{% endfor %}</ul>{% else %}<p>To zadanie nie pasuje do żadnego zagadnienia z naszej listy.</p>{% endif %}
+<p class="note">Klasyfikacja MaturaBank{% if task.community.basis == 'requirements' %}, na podstawie oficjalnych wymagań{% elif task.community.basis == 'sibling_tasks' %}, na podstawie pozostałych części tego samego zadania{% elif task.community.basis == 'content' %}, na podstawie treści zadania{% elif task.community.basis == 'manual' %}, poprawiona ręcznie{% endif %}.</p>
 <h2>Wymagania egzaminacyjne według CKE</h2>
 {% if task.official.requirements %}
 <ul class="reqs">{% for r in task.official.requirements %}<li><b>{{ r.code }}</b> {{ r.text }}{% if STAGES[r.stage] %} <small>({{ STAGES[r.stage] }})</small>{% endif %}</li>{% endfor %}</ul>
-{% else %}<p>Zasady oceniania nie podają wymagań dla tego zadania.</p>{% endif %}
+{% else %}<p>{% if exam.formula == '2005' %}W formule 2005 zadania oceniano według standardów wymagań, a nie podstawy programowej. Tych standardów nie ma jeszcze w bazie.{% else %}Zasady oceniania nie podają wymagań dla tego zadania.{% endif %}</p>{% endif %}
 <h2>Dane</h2>
 <dl class="facts">
   <div><dt>Identyfikator</dt><dd><code>{{ task.id }}</code></dd></div>
   <div><dt>Kod arkusza</dt><dd>{{ exam.paper_code }}</dd></div>
-  <div><dt>Data na arkuszu</dt><dd>{{ exam.cover_date.strftime('%d.%m.%Y') }}</dd></div>
-  <div><dt>Źródło</dt><dd>Centralna Komisja Egzaminacyjna, egzaminy.gov.pl</dd></div>
+  <div><dt>Data na arkuszu</dt><dd>{{ exam.cover_date.strftime('%d.%m.%Y') if exam.cover_date else 'maj ' ~ exam.year }}</dd></div>
+  <div><dt>Źródło</dt><dd>Centralna Komisja Egzaminacyjna, pobrano z {{ host(exam.paper.url) }}</dd></div>
   <div><dt>Status danych</dt><dd>{{ STATUS[task.verification] }}</dd></div>
   {% if task.community.note %}<div><dt>Uwaga</dt><dd>{{ task.community.note }}</dd></div>{% endif %}
 </dl>
