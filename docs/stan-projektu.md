@@ -8,17 +8,17 @@ Aktualizuj ten plik na koniec każdej sesji.
 - Strona: działy, zagadnienia, zadania, arkusze, wyszukiwarka, zestawy, statyczny JSON.
 - CI z publikacją na GitHub Pages i formularze zgłoszeń. CI nie było jeszcze uruchomione na GitHubie.
 
-## Do decyzji właściciela
-- Repozytorium GitHub i domena.
-- Wklejona specyfikacja kończyła się na sekcji 0.16. Zapowiedzianej dalszej części technicznej nie było. Po jej otrzymaniu trzeba porównać z nią model danych.
+## Do zrobienia przez właściciela
+- Utworzyć repozytorium GitHub `maturabank` i włączyć Pages w trybie „GitHub Actions”.
+- Zdecydować o własnej domenie (opcjonalnie).
 
 ## Następne kroki
-1. Arkusze 2005–2014. Serwis egzaminy.gov.pl ich nie pokazuje w wyszukiwarce arkuszy (najstarszy to 2015). Do sprawdzenia: archiwalna.oke.krakow.pl.
-2. Terminy dodatkowe (czerwiec).
-3. Trudność zadań na podstawie wskaźników łatwości ze sprawozdań CKE, a nie zgadywania.
-4. Typ zadania (zamknięte lub otwarte). Brakuje tego filtra w wyszukiwarce.
-5. Weryfikacja przez człowieka, zaczynając od `basis: sibling_tasks`.
-6. Serwer MCP, potem REST API i matematyka.
+Etapy i warunki ukończenia opisuje [specyfikacja.md](specyfikacja.md). Teraz: etap 2 (publikacja), potem etap 3 (data, typ, trudność).
+
+Wskazówki:
+- Trudność: wskaźniki łatwości ze sprawozdań CKE, a nie zgadywanie.
+- Weryfikację przez człowieka zacząć od `basis: sibling_tasks`.
+- Arkusze 2005–2014: wyszukiwarka arkuszy egzaminy.gov.pl ich nie pokazuje (najstarszy to 2015). Do sprawdzenia: archiwalna.oke.krakow.pl.
 
 ## Znane ograniczenia
 - Zagadnienia odpowiadają wymaganiom, które CKE przypisała zadaniu, więc bywają szersze niż jego treść. Zadanie o II prawie Keplera trafia też do bryły sztywnej, jeśli CKE podaje przy nim moment pędu.

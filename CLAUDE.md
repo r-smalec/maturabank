@@ -2,7 +2,7 @@
 
 Bank zadań maturalnych: `data/` (kanoniczny JSON) → `src/maturabank/site.py` → statyczna strona w `dist/`.
 
-Zacznij od `docs/stan-projektu.md`. Przed zmianą architektury przeczytaj `docs/decyzje.md` i dopisz tam nowe decyzje.
+Zacznij od `docs/stan-projektu.md`, a zakres i etapy sprawdzaj w `docs/specyfikacja.md`. Przed zmianą architektury przeczytaj `docs/decyzje.md` i dopisz tam nowe decyzje.
 
 ## Polecenia
 - Środowisko: `.venv`, instalacja `pip install -e ".[dev]"`
