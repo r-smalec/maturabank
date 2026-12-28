@@ -6,14 +6,15 @@ Aktualizuj ten plik na koniec każdej sesji.
 - Model danych, JSON Schema, import z PDF, klasyfikacja, CLI, testy.
 - Fizyka rozszerzona, termin główny 2015–2026: 14 arkuszy.
 - Strona: działy, zagadnienia, zadania, arkusze, wyszukiwarka, zestawy, statyczny JSON.
-- CI z publikacją na GitHub Pages i formularze zgłoszeń. CI nie było jeszcze uruchomione na GitHubie.
+- CI z publikacją na GitHub Pages i formularze zgłoszeń. Strona: https://r-smalec.github.io/maturabank/ (każde wysłanie `main` publikuje nową wersję).
 
 ## Do zrobienia przez właściciela
-- Utworzyć repozytorium GitHub `maturabank` i włączyć Pages w trybie „GitHub Actions”.
+- Zgłosić mapę strony w Google Search Console.
+- Uzupełnić opis i tematy (Topics) repozytorium na GitHubie.
 - Zdecydować o własnej domenie (opcjonalnie).
 
 ## Następne kroki
-Etapy i warunki ukończenia opisuje [specyfikacja.md](specyfikacja.md). Teraz: etap 2 (publikacja), potem etap 3 (data, typ, trudność).
+Etapy i warunki ukończenia opisuje [specyfikacja.md](specyfikacja.md). Etap 2 (publikacja) jest gotowy. Teraz: etap 3 (data, typ, trudność).
 
 Wskazówki:
 - Trudność: wskaźniki łatwości ze sprawozdań CKE, a nie zgadywanie.

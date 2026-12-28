@@ -48,7 +48,7 @@ Statyczne pliki JSON na GitHub Pages: wszystkie zadania, podział na działy i a
 | Etap | Zakres | Ukończony, gdy |
 |---|---|---|
 | 1 | Baza i portal, fizyka 2015–2026 | gotowe lokalnie |
-| 2 | Publikacja na GitHub Pages | strona działa pod publicznym adresem, CI przechodzi |
+| 2 | Publikacja na GitHub Pages | gotowe: https://r-smalec.github.io/maturabank/ |
 | 3 | Data w JSON, typ, trudność, filtry | każda trudność ma źródło, a typ sprawdzono na próbce 50 zadań |
 | 4 | Serwer MCP | asystent wyszukuje zadania i podaje poprawne odnośniki |
 | 5 | Fizyka 2005–2014 i terminy dodatkowe | punkty w każdym arkuszu się sumują, braki są wypisane |

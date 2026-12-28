@@ -2,7 +2,9 @@
 
 MaturaBank porządkuje zadania z oficjalnych arkuszy maturalnych według tematów. Wybierasz zagadnienie, na przykład dynamikę albo optykę geometryczną, i dostajesz listę zadań z odnośnikami do właściwej strony arkusza i zasad oceniania.
 
-Serwis nie wymaga konta, nie ma reklam i nie zbiera danych. Publiczny adres pojawi się tutaj po pierwszej publikacji strony.
+Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
+
+**Strona: https://r-smalec.github.io/maturabank/**
 
 ## Co jest w bazie
 
