@@ -9,7 +9,7 @@ Aktualizuj ten plik na koniec każdej sesji.
 - CI z publikacją na GitHub Pages i formularze zgłoszeń. Strona: https://r-smalec.github.io/maturabank/ (każde wysłanie `main` publikuje nową wersję).
 
 ## Do zrobienia przez właściciela
-- Potwierdzić własność w Google Search Console (plik jest w `src/maturabank/root/`, nie usuwać) i zgłosić mapę strony.
+- Potwierdzić własność w Google Search Console (plik w `src/maturabank/root/` i tag w `home.html`, nie usuwać) i zgłosić mapę strony.
 - Uzupełnić opis i tematy (Topics) repozytorium na GitHubie.
 - Zdecydować o własnej domenie (opcjonalnie).
 

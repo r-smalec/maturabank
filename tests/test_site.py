@@ -92,6 +92,12 @@ def test_root_files_are_published_verbatim(site):
         assert (out / name).read_bytes() == (source / name).read_bytes()
 
 
+def test_home_page_has_search_console_tag(site):
+    out, _ = site
+    head = (out / "index.html").read_text("utf-8").split("</head>")[0]
+    assert 'name="google-site-verification"' in head
+
+
 def test_refuses_to_wipe_a_foreign_directory(tmp_path):
     (tmp_path / "notes.txt").write_text("x")
     with pytest.raises(ValueError, match="not generated"):
