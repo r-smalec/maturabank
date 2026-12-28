@@ -5,10 +5,12 @@ from pathlib import Path
 
 import pytest
 
+import maturabank
 from maturabank.site import Config, build, plural
 from maturabank.store import load_subject
 
 BASE = "/maturabank"
+ROOT_FILES = {p.name for p in (Path(maturabank.__file__).parent / "root").iterdir()}
 SITE = f"https://example.github.io{BASE}"
 
 
@@ -38,7 +40,7 @@ class Page(HTMLParser):
 def site(tmp_path_factory):
     out = tmp_path_factory.mktemp("site")
     build([load_subject("physics")], out, Config(SITE, "https://github.com/example/maturabank"))
-    pages = {p: Page(p.read_text("utf-8")) for p in out.rglob("*.html")}
+    pages = {p: Page(p.read_text("utf-8")) for p in out.rglob("*.html") if p.name not in ROOT_FILES}
     return out, pages
 
 
@@ -81,6 +83,13 @@ def test_api_matches_pages(site):
     assert api["stats"]["tasks"] == len(api["tasks"])
     for task in api["tasks"]:
         assert (out / "zadania" / task["id"] / "index.html").exists()
+
+
+def test_root_files_are_published_verbatim(site):
+    out, _ = site
+    source = Path(maturabank.__file__).parent / "root"
+    for name in ROOT_FILES:
+        assert (out / name).read_bytes() == (source / name).read_bytes()
 
 
 def test_refuses_to_wipe_a_foreign_directory(tmp_path):

@@ -400,6 +400,8 @@ class Site:
 
     def machine_files(self, totals: dict[str, object]) -> None:
         shutil.copytree(PACKAGE / "static", self.out / "static", dirs_exist_ok=True)
+        # Files served verbatim from the site root, e.g. search engine verification.
+        shutil.copytree(PACKAGE / "root", self.out, dirs_exist_ok=True)
         (self.out / ".nojekyll").touch()
         records = [self.task_data(s, e, t) for s in self.subjects for e, t in s.tasks()]
         write_json(self.out / "api/v1/tasks.json", {"stats": totals, "tasks": records})
