@@ -1,11 +1,17 @@
 {% extends "base.html" %}
 {% block main %}
 <h1>Arkusze maturalne</h1>
-<p class="lead">Oficjalne arkusze z fizyki z majowego terminu głównego.</p>
+<p class="lead">Oficjalne arkusze z majowego terminu głównego.</p>
+{% for s in subjects %}
+<section>
+<h2>{{ s.taxonomy.name }}</h2>
 <table class="exams"><thead><tr><th>Rok</th><th>Formuła i poziom</th><th>Zadania</th><th>Dokumenty</th></tr></thead><tbody>
-{% for s, e in exams %}
+{% for e in s.exams %}
 <tr><th scope="row"><a href="{{ url('/arkusze/' ~ e.year ~ '/') }}">{{ e.year }}</a></th><td>{{ e.formula }}<br><small>{{ LEVELS[e.level]|replace('poziom ', '') }}</small></td><td>{{ e.tasks|length }}</td><td class="src">{% for d in e.documents %}<a href="{{ d.url }}">{{ 'Arkusz' if d.kind == 'paper' else answers_label(e) }}</a> {% endfor %}</td></tr>
 {% endfor %}
 </tbody></table>
-<p class="note">{% if missing %}Brakuje arkuszy z: {{ missing|join(', ') }}. {% endif %}Od 2015 roku matura z fizyki jest tylko na poziomie rozszerzonym. Terminów dodatkowych jeszcze nie ma w bazie.</p>
+{% if missing[s.taxonomy.name] %}<p class="note">Brakuje arkuszy z: {{ missing[s.taxonomy.name]|join(', ') }}.</p>{% endif %}
+</section>
+{% endfor %}
+<p class="note">Od 2015 roku matura z fizyki jest tylko na poziomie rozszerzonym. Terminów dodatkowych jeszcze nie ma w bazie.</p>
 {% endblock %}

@@ -63,7 +63,7 @@
   };
   $$("tr[data-task]").forEach((row) => {
     const box = picker(row.dataset.task);
-    box.setAttribute("aria-label", `Dodaj do zestawu: ${$("th", row).innerText.replace(/\s+/g, " ")}`);
+    box.setAttribute("aria-label", `Dodaj do zestawu: ${$("th a", row).textContent} (${$("th small", row)?.textContent ?? "ten arkusz"})`);
     $(".pick", row).append(box);
   });
   const taskPage = $("[data-task-page]");
@@ -78,7 +78,7 @@
   if (form && list) {
     const body = $("tbody", list);
     const rows = $$("tr", body).map((node, order) => ({
-      node, order, year: +node.dataset.year, points: +node.dataset.points, formula: node.dataset.formula, level: node.dataset.level,
+      node, order, year: +node.dataset.year, points: +node.dataset.points, formula: node.dataset.formula, level: node.dataset.level, subject: node.dataset.subject,
       topics: node.dataset.topics.split(" "),
       words: fold(`${node.dataset.text} ${$(".topics", node).textContent}`).split(/[^\p{L}\p{N}.]+/u),
     }));
@@ -89,20 +89,24 @@
     };
     const params = new URLSearchParams(location.search);
     params.forEach((value, name) => { if (form.elements[name]) form.elements[name].value = value; });
+    let shownSort = "";
     const apply = () => {
       const f = Object.fromEntries(new FormData(form));
       const query = fold(f.q || "").split(/\s+/).filter(Boolean).map(stem);
       let count = 0;
-      const ordered = [...rows].sort(sorts[f.sort] || ((a, b) => a.order - b.order));
-      ordered.forEach((r) => {
+      rows.forEach((r) => {
         const ok = (!f.from || r.year >= +f.from) && (!f.to || r.year <= +f.to)
-          && (!f.formula || r.formula === f.formula) && (!f.level || r.level === f.level) && (!f.points || r.points === +f.points)
+          && (!f.formula || r.formula === f.formula) && (!f.level || r.level === f.level) && (!f.subject || r.subject === f.subject) && (!f.points || r.points === +f.points)
           && (!f.topic || r.topics.includes(f.topic))
           && query.every((q) => r.words.some((w) => w.startsWith(q)));
-        r.node.hidden = !ok;
+        if (r.node.hidden === ok) r.node.hidden = !ok;
         count += ok;
       });
-      body.append(...ordered.map((r) => r.node));
+      if (f.sort !== shownSort) { // moving rows is slow, so only when the order changes
+        const ordered = [...rows].sort(sorts[f.sort] || ((a, b) => a.order - b.order));
+        body.append(...ordered.map((r) => r.node));
+        shownSort = f.sort;
+      }
       const found = $("[data-found]");
       found.hidden = false;
       found.textContent = count ? `Znaleziono: ${tasksLabel(count)}`
@@ -121,7 +125,7 @@
   const page = $("[data-set-page]");
   if (!page) return;
   const shared = new URLSearchParams(location.search).get("z");
-  const name = (t) => `Matura ${t.year}, formuła ${t.formula}, ${t.level === "basic" ? "poziom podstawowy, " : ""}zadanie ${t.number}`;
+  const name = (t) => `${t.subject_name}, matura ${t.year}, formuła ${t.formula}, ${t.level === "basic" ? "poziom podstawowy" : "poziom rozszerzony"}, zadanie ${t.number}`;
   const answers = (t) => t.answers_kind === "solutions" ? "Rozwiązania" : "Zasady oceniania";
   const markdown = (tasks, total) => [
     "# Zestaw zadań – MaturaBank", "", `Zadań: ${tasks.length}. Razem: ${total} pkt.`, "",

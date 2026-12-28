@@ -1,0 +1,460 @@
+{
+  "id": "mathematics-2018-main-f2015-ext",
+  "subject": "mathematics",
+  "year": 2018,
+  "session": "main",
+  "cover_date": "2018-05-09",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-182",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7610/5dca05b395d19b8b0f60a79a2d43eea844a80a8078155b6bb21bd37deab906c4",
+      "sha256": "7efd8731c3ddd97f4cfacf7e4d450f7e8c818fde5318c57f4ca320f1280e42dd",
+      "pages": 18
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7611/e54c91f0fc48c8589c51a5ce1d8e2510f90f424a83ab15d0b09ab66cc4aaae65",
+      "sha256": "a8874470fb79681cdb8d39a35d55016d21d7378bb501e7c815cfa21db2c1cd7f",
+      "pages": 34
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2018-main-f2015-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.4",
+            "stage": "basic",
+            "text": "oblicza potęgi o wykładnikach wymiernych i stosuje prawa działań na potęgach o wykładnikach wymiernych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R1.1",
+            "stage": "extended",
+            "text": "wykorzystuje pojęcie wartości bezwzględnej i jej interpretację geometryczną"
+          },
+          {
+            "code": "R3.9",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności z wartością bezwzględną"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R1.2",
+            "stage": "extended",
+            "text": "stosuje w obliczeniach wzór na logarytm potęgi oraz wzór na zamianę podstawy logarytmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R11.1",
+            "stage": "extended",
+            "text": "oblicza granice funkcji (i granice jednostronne), korzystając z twierdzeń o działaniach na granicach i z własności funkcji ciągłych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R11.1",
+            "stage": "extended",
+            "text": "oblicza granice funkcji (i granice jednostronne), korzystając z twierdzeń o działaniach na granicach i z własności funkcji ciągłych"
+          },
+          {
+            "code": "4.2",
+            "stage": "basic",
+            "text": "odczytuje z wykresu własności funkcji (dziedzinę, zbiór wartości)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-limits",
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R11.3",
+            "stage": "extended",
+            "text": "korzysta z geometrycznej i fizycznej interpretacji pochodnej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "R7.1",
+            "stage": "extended",
+            "text": "stosuje twierdzenia charakteryzujące czworokąty wpisane w okrąg i czworokąty opisane na okręgu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "R2.3",
+            "stage": "extended",
+            "text": "rozkłada wielomian na czynniki, stosując wzory skróconego mnożenia lub wyłączając wspólny czynnik przed nawias"
+          },
+          {
+            "code": "SP2.3",
+            "stage": "lower",
+            "text": "rozpoznaje liczby naturalne podzielne przez 2, 3"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polynomials",
+          "divisibility"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 7,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "R10.1",
+            "stage": "extended",
+            "text": "wykorzystuje wzory na liczbę permutacji, kombinacji, wariacji i wariacji z powtórzeniami do zliczania obiektów w bardziej złożonych sytuacjach kombinatorycznych"
+          },
+          {
+            "code": "10.3",
+            "stage": "basic",
+            "text": "oblicza prawdopodobieństwa w prostych sytuacjach, stosując klasyczną definicję prawdopodobieństwa"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "combinatorics",
+          "classical-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 8,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "9.3",
+            "stage": "basic",
+            "text": "rozpoznaje w walcach i w stożkach kąt między odcinkami oraz kąt między odcinkami i płaszczyznami"
+          },
+          {
+            "code": "3.4",
+            "stage": "basic",
+            "text": "rozwiązuje równania kwadratowe z jedną niewiadomą"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-angles",
+          "quadratic-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-11",
+      "official": {
+        "number": "11",
+        "points": 4,
+        "paper_page": 9,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "R6.5",
+            "stage": "extended",
+            "text": "stosuje wzory na sinus i cosinus sumy i różnicy kątów, sumę i różnicę sinusów i cosinusów kątów"
+          },
+          {
+            "code": "R6.6",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności trygonometryczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions",
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-12",
+      "official": {
+        "number": "12",
+        "points": 6,
+        "paper_page": 10,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "R3.1",
+            "stage": "extended",
+            "text": "stosuje wzory Viète’a"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "5.4",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu geometrycznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-14",
+      "official": {
+        "number": "14",
+        "points": 6,
+        "paper_page": 14,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "R8.5, 8.5, 8.3, 8.4, R8.6, R8.4",
+            "stage": "extended",
+            "text": "posługuje się równaniem okręgu (x – a)² + (y – b)² = r² oraz opisuje koła za pomocą nierówności, wyznacza współrzędne środka odcinka, wyznacza równanie prostej, która jest równoległa lub prostopadła do prostej danej w postaci kierunkowej i przechodzi przez dany punkt, oblicza współrzędne punktu przecięcia dwóch prostych, wyznacza punkty wspólne prostej i okręgu oraz oblicza odległość punktu od prostej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "analytic-circles",
+          "segments",
+          "lines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2018-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 7,
+        "paper_page": 16,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "R7.5",
+            "stage": "extended",
+            "text": "znajduje związki miarowe w figurach płaskich z zastosowaniem twierdzenia sinusów i twierdzenia cosinusów"
+          },
+          {
+            "code": "R11.6",
+            "stage": "extended",
+            "text": "stosuje pochodne do rozwiązywania zagadnień optymalizacyjnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sine-cosine-law",
+          "optimization"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

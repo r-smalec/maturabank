@@ -1,0 +1,683 @@
+{
+  "subject": "mathematics",
+  "slug": "matematyka",
+  "name": "Matematyka",
+  "name_genitive": "matematyki",
+  "description": "Zadania z oficjalnych arkuszy maturalnych z matematyki na poziomie podstawowym i rozszerzonym, uporządkowane według działów i zagadnień.",
+  "transversal_patterns": [],
+  "topics": [
+    {
+      "id": "numbers-algebra",
+      "slug": "liczby-i-wyrazenia",
+      "name": "Liczby i wyrażenia algebraiczne",
+      "description": "Potęgi, pierwiastki, logarytmy, procenty, podzielność i przekształcanie wyrażeń.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "percentages",
+          "slug": "procenty",
+          "name": "Procenty",
+          "description": "Obliczenia procentowe, podwyżki i obniżki, podatki, lokaty i procent składany.",
+          "related": [
+            "powers-roots"
+          ],
+          "patterns": [
+            "procent"
+          ]
+        },
+        {
+          "id": "logarithms",
+          "slug": "logarytmy",
+          "name": "Logarytmy",
+          "description": "Definicja logarytmu, logarytm iloczynu, ilorazu i potęgi oraz zamiana podstawy.",
+          "related": [
+            "powers-roots",
+            "exponential-functions"
+          ],
+          "patterns": [
+            "logarytmu\\b",
+            "na logarytm",
+            "logarytmowania z",
+            "^wykonuje działania \\(\\[\\.\\.\\.\\] logarytmowanie"
+          ]
+        },
+        {
+          "id": "powers-roots",
+          "slug": "potegi-i-pierwiastki",
+          "name": "Potęgi i pierwiastki",
+          "description": "Działania na potęgach o wykładnikach wymiernych i na pierwiastkach.",
+          "related": [
+            "logarithms"
+          ],
+          "patterns": [
+            "działań na .{0,30}(potęg|pierwiast)",
+            "własności (pierwiastków|potęg)",
+            "^wykonuje działania \\(dodawanie",
+            "oblicza potęgi"
+          ]
+        },
+        {
+          "id": "absolute-value",
+          "slug": "wartosc-bezwzgledna",
+          "name": "Wartość bezwzględna",
+          "description": "Interpretacja wartości bezwzględnej oraz równania i nierówności, w których występuje.",
+          "related": [
+            "real-numbers"
+          ],
+          "patterns": [
+            "wartoś(ci|cią) bezwzględn"
+          ]
+        },
+        {
+          "id": "real-numbers",
+          "slug": "liczby-rzeczywiste",
+          "name": "Liczby rzeczywiste, przedziały i przybliżenia",
+          "description": "Postacie liczb, przedziały na osi liczbowej, przybliżenia i ich błędy.",
+          "related": [
+            "absolute-value"
+          ],
+          "patterns": [
+            "przedziału liczbowego",
+            "błąd bezwzględny",
+            "przedstawia liczby rzeczywiste",
+            "oblicza wartości liczbowe|wartości nieskomplikowanych"
+          ]
+        },
+        {
+          "id": "divisibility",
+          "slug": "podzielnosc-liczb",
+          "name": "Podzielność liczb całkowitych",
+          "description": "Własności liczb całkowitych, reszty z dzielenia i dowody podzielności.",
+          "related": [
+            "algebraic-expressions"
+          ],
+          "patterns": [
+            "podzielności|naturalne podzielne"
+          ]
+        },
+        {
+          "id": "algebraic-expressions",
+          "slug": "wyrazenia-algebraiczne",
+          "name": "Wyrażenia algebraiczne i wzory skróconego mnożenia",
+          "description": "Przekształcanie wyrażeń, wzory skróconego mnożenia, wyrażenia wymierne i dowody algebraiczne.",
+          "related": [
+            "polynomials",
+            "divisibility"
+          ],
+          "patterns": [
+            "^(używa|stosuje) wzor(y|ów) skróconego",
+            "korzysta ze wzorów na: ",
+            "wyrażenia wymierne",
+            "sumy algebraiczne|jednomian|wyrażenia algebraiczn"
+          ]
+        },
+        {
+          "id": "polynomials",
+          "slug": "wielomiany",
+          "name": "Wielomiany",
+          "description": "Działania na wielomianach, rozkład na czynniki, reszta z dzielenia i pierwiastki wielomianu.",
+          "related": [
+            "algebraic-expressions",
+            "polynomial-rational-equations"
+          ],
+          "patterns": [
+            "wielomianu (przez|o współ)",
+            "wielomian na czynniki",
+            "mnoży wielomiany",
+            "dzieli wielomian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equations",
+      "slug": "rownania-i-nierownosci",
+      "name": "Równania i nierówności",
+      "description": "Równania, nierówności i układy równań, także z parametrem.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "parametric-equations",
+          "slug": "rownania-z-parametrem",
+          "name": "Równania i nierówności z parametrem",
+          "description": "Liczba i własności rozwiązań w zależności od parametru.",
+          "related": [
+            "quadratic-equations"
+          ],
+          "patterns": [
+            "z parametr"
+          ]
+        },
+        {
+          "id": "equation-systems",
+          "slug": "uklady-rownan",
+          "name": "Układy równań",
+          "description": "Rozwiązywanie układów równań, ich interpretacja geometryczna i zadania tekstowe.",
+          "related": [
+            "linear-equations",
+            "lines"
+          ],
+          "patterns": [
+            "układ(y|ów|u|ami)? równań"
+          ]
+        },
+        {
+          "id": "quadratic-equations",
+          "slug": "rownania-kwadratowe",
+          "name": "Równania i nierówności kwadratowe",
+          "description": "Równania i nierówności kwadratowe oraz wzory Viète’a.",
+          "related": [
+            "quadratic-functions",
+            "parametric-equations"
+          ],
+          "patterns": [
+            "równania kwadratowe",
+            "nierówności kwadratow",
+            "Viète"
+          ]
+        },
+        {
+          "id": "polynomial-rational-equations",
+          "slug": "rownania-wielomianowe-i-wymierne",
+          "name": "Równania i nierówności wielomianowe i wymierne",
+          "description": "Równania i nierówności wyższych stopni oraz z niewiadomą w mianowniku.",
+          "related": [
+            "polynomials"
+          ],
+          "patterns": [
+            "(równania|nierówności) (wielomianowe|wymierne)",
+            "iloczynu przy rozwiązywaniu"
+          ]
+        },
+        {
+          "id": "linear-equations",
+          "slug": "rownania-liniowe",
+          "name": "Równania i nierówności liniowe",
+          "description": "Równania i nierówności z jedną niewiadomą oraz zadania tekstowe, które do nich prowadzą.",
+          "related": [
+            "linear-functions",
+            "equation-systems"
+          ],
+          "patterns": [
+            "nierówności (liniowe|pierwszego|stopnia pierwszego)",
+            "czy dana liczba rzeczywista",
+            "przekształca równania",
+            "równania stopnia pierwszego",
+            "za pomocą równań"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "slug": "funkcje",
+      "name": "Funkcje",
+      "description": "Własności i wykresy funkcji, funkcja liniowa, kwadratowa, wykładnicza i logarytmiczna.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "quadratic-functions",
+          "slug": "funkcja-kwadratowa",
+          "name": "Funkcja kwadratowa",
+          "description": "Wykres, wierzchołek, postacie wzoru oraz wartość największa i najmniejsza funkcji kwadratowej.",
+          "related": [
+            "quadratic-equations",
+            "optimization"
+          ],
+          "patterns": [
+            "^(?!.*okręgu).*funkcji .{0,14}kwadratowej"
+          ]
+        },
+        {
+          "id": "linear-functions",
+          "slug": "funkcja-liniowa",
+          "name": "Funkcja liniowa",
+          "description": "Wzór, współczynniki i wykres funkcji liniowej.",
+          "related": [
+            "linear-equations",
+            "lines"
+          ],
+          "patterns": [
+            "funkcji liniowej"
+          ]
+        },
+        {
+          "id": "exponential-functions",
+          "slug": "funkcja-wykladnicza-i-logarytmiczna",
+          "name": "Funkcja wykładnicza i logarytmiczna",
+          "description": "Wykresy i własności funkcji wykładniczych i logarytmicznych oraz ich zastosowania.",
+          "related": [
+            "logarithms"
+          ],
+          "patterns": [
+            "wykładnicz(ą|ych|ej)"
+          ]
+        },
+        {
+          "id": "function-properties",
+          "slug": "wlasnosci-funkcji",
+          "name": "Własności i wykresy funkcji",
+          "description": "Odczytywanie własności z wykresu, wartości i argumenty funkcji oraz przekształcenia wykresów.",
+          "related": [
+            "linear-functions",
+            "quadratic-functions"
+          ],
+          "patterns": [
+            "^(?!.*(trygonometr|sinus|tangens|prostej)).*(wykres|wartoś(ć|ci) funkcji)",
+            "dla jakiego argumentu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequences",
+      "slug": "ciagi",
+      "name": "Ciągi",
+      "description": "Ciągi arytmetyczne i geometryczne, granice oraz szereg geometryczny.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "sequence-limits",
+          "slug": "granice-ciagow-i-szeregi",
+          "name": "Granice ciągów i szereg geometryczny",
+          "description": "Granice ciągów oraz suma nieskończonego szeregu geometrycznego.",
+          "related": [
+            "geometric-sequences"
+          ],
+          "patterns": [
+            "granice ciągów",
+            "szeregi geometryczne"
+          ]
+        },
+        {
+          "id": "sequence-properties",
+          "slug": "wlasnosci-ciagow",
+          "name": "Własności i wyrazy ciągów",
+          "description": "Ciągi określone wzorem ogólnym lub rekurencyjnie, monotoniczność i rozpoznawanie rodzaju ciągu.",
+          "related": [
+            "arithmetic-sequences",
+            "geometric-sequences"
+          ],
+          "patterns": [
+            "arytmetyczny(ch)? (lub|i) geom",
+            "wyrazy ciąg",
+            "ciąg jest rosnący"
+          ]
+        },
+        {
+          "id": "arithmetic-sequences",
+          "slug": "ciag-arytmetyczny",
+          "name": "Ciąg arytmetyczny",
+          "description": "Wzór na n-ty wyraz i suma początkowych wyrazów ciągu arytmetycznego.",
+          "related": [
+            "geometric-sequences",
+            "sequence-properties"
+          ],
+          "patterns": [
+            "arytmetyczn(ego|ych)"
+          ]
+        },
+        {
+          "id": "geometric-sequences",
+          "slug": "ciag-geometryczny",
+          "name": "Ciąg geometryczny",
+          "description": "Wzór na n-ty wyraz i suma początkowych wyrazów ciągu geometrycznego.",
+          "related": [
+            "arithmetic-sequences",
+            "sequence-limits"
+          ],
+          "patterns": [
+            "ciąg(u|ów),? (.{0,20} )?geometryczn(ego|ych)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "slug": "trygonometria",
+      "name": "Trygonometria",
+      "description": "Funkcje trygonometryczne, tożsamości i równania.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "trigonometric-equations",
+          "slug": "rownania-trygonometryczne",
+          "name": "Równania trygonometryczne i wykresy",
+          "description": "Równania i nierówności trygonometryczne oraz wykresy funkcji trygonometrycznych.",
+          "related": [
+            "trigonometric-functions"
+          ],
+          "patterns": [
+            "równania (i nierówności )?trygonometryczne",
+            "wykresami funkcji trygonometrycznych"
+          ]
+        },
+        {
+          "id": "trigonometric-functions",
+          "slug": "funkcje-trygonometryczne",
+          "name": "Funkcje trygonometryczne i tożsamości",
+          "description": "Wartości funkcji sinus, cosinus i tangens, zależności między nimi oraz wzory na sumę i różnicę kątów.",
+          "related": [
+            "trigonometric-equations",
+            "sine-cosine-law"
+          ],
+          "patterns": [
+            "^(?!.*(twierdzeni|obliczeniach geometrycznych|w figurach|pole trójkąta|związki miarowe)).*(sinus|tangens|trygonometryczny)",
+            "sin²"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plane-geometry",
+      "slug": "planimetria",
+      "name": "Planimetria",
+      "description": "Trójkąty, czworokąty, okręgi i dowody geometryczne.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "sine-cosine-law",
+          "slug": "twierdzenie-sinusow-i-cosinusow",
+          "name": "Twierdzenie sinusów i cosinusów",
+          "description": "Obliczanie boków i kątów trójkąta oraz związki miarowe w figurach płaskich.",
+          "related": [
+            "triangles",
+            "trigonometric-functions"
+          ],
+          "patterns": [
+            "(sinusów|cosinusów)",
+            "rozwiązuje trójkąty",
+            "związki miarowe"
+          ]
+        },
+        {
+          "id": "geometry-proofs",
+          "slug": "dowody-geometryczne",
+          "name": "Dowody geometryczne",
+          "description": "Uzasadnianie własności figur płaskich.",
+          "related": [
+            "triangles",
+            "polygons"
+          ],
+          "patterns": [
+            "dowody geometryczne"
+          ]
+        },
+        {
+          "id": "circles",
+          "slug": "okregi-i-katy",
+          "name": "Okręgi, koła i kąty w okręgu",
+          "description": "Kąty środkowe i wpisane, styczne, czworokąty wpisane w okrąg i opisane na okręgu oraz pole koła.",
+          "related": [
+            "triangles",
+            "analytic-circles"
+          ],
+          "patterns": [
+            "kątem środkowym|kątów (wpisanych|środkowych)",
+            "własności stycznej|styczna do okręgu jest",
+            "wpisan(e|ych) w okrąg",
+            "pole koła|kół|okręgów stycznych"
+          ]
+        },
+        {
+          "id": "triangles",
+          "slug": "trojkaty-i-podobienstwo",
+          "name": "Trójkąty i podobieństwo",
+          "description": "Podobieństwo, twierdzenia Pitagorasa i Talesa, pole trójkąta oraz trójkąty prostokątne.",
+          "related": [
+            "sine-cosine-law",
+            "geometry-proofs"
+          ],
+          "patterns": [
+            "\\bpodobieństwa",
+            "trójkąty podobne|figury podobne",
+            "Pitagorasa|Talesa|dwusiecznej",
+            "k[ąa]tów trójkąta|nazywa trójkąty|obwody trójkątów \\[|zbudowania trójkąta|szczególne w trójkącie|przystawania",
+            "obliczeniach geometrycznych|pole trójkąta",
+            "odcinków w figurach"
+          ]
+        },
+        {
+          "id": "polygons",
+          "slug": "czworokaty-i-wielokaty",
+          "name": "Czworokąty i wielokąty",
+          "description": "Własności, pola i obwody czworokątów i wielokątów.",
+          "related": [
+            "triangles",
+            "circles"
+          ],
+          "patterns": [
+            "rombach|równoległobok|trapez",
+            "wielokąty",
+            "czworokątów"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytic-geometry",
+      "slug": "geometria-analityczna",
+      "name": "Geometria analityczna",
+      "description": "Proste, odcinki, okręgi i wektory w układzie współrzędnych.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "analytic-circles",
+          "slug": "okrag-w-ukladzie-wspolrzednych",
+          "name": "Okrąg w układzie współrzędnych",
+          "description": "Równanie okręgu, styczne oraz punkty wspólne prostych i okręgów.",
+          "related": [
+            "lines",
+            "circles"
+          ],
+          "patterns": [
+            "równaniem okręgu",
+            "wspólne (dwóch okręgów|prostej i okręgu)",
+            "stycznej do zadanego okręgu"
+          ]
+        },
+        {
+          "id": "lines",
+          "slug": "rownanie-prostej",
+          "name": "Równanie prostej",
+          "description": "Równanie prostej, równoległość i prostopadłość, punkt przecięcia oraz odległość punktu od prostej.",
+          "related": [
+            "linear-functions",
+            "segments"
+          ],
+          "patterns": [
+            "równani(e|a|em|ami) prost",
+            "prostopadłość prostych",
+            "przecięcia dwóch prostych|wspólny punkt dwóch",
+            "odległość punktu od prostej"
+          ]
+        },
+        {
+          "id": "segments",
+          "slug": "odcinki-w-ukladzie-wspolrzednych",
+          "name": "Odcinki w układzie współrzędnych",
+          "description": "Długość i środek odcinka oraz odległość punktów.",
+          "related": [
+            "lines"
+          ],
+          "patterns": [
+            "odległość dwóch punktów",
+            "środka odcinka"
+          ]
+        },
+        {
+          "id": "vectors-transformations",
+          "slug": "wektory-i-przeksztalcenia",
+          "name": "Wektory i przekształcenia",
+          "description": "Wektory, symetrie i jednokładność w układzie współrzędnych.",
+          "related": [
+            "segments"
+          ],
+          "patterns": [
+            "wektor",
+            "symetrii",
+            "obrazy niektórych"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solid-geometry",
+      "slug": "stereometria",
+      "name": "Stereometria",
+      "description": "Kąty, przekroje, pola powierzchni i objętości brył.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "solid-angles",
+          "slug": "katy-i-przekroje-bryl",
+          "name": "Kąty i przekroje brył",
+          "description": "Kąty między odcinkami i płaszczyznami oraz przekroje graniastosłupów i ostrosłupów.",
+          "related": [
+            "solid-measures"
+          ],
+          "patterns": [
+            "kąt.{0,45}(odcinkami|ścianami|płaszczyzn)",
+            "przekr(ój|oje)",
+            "prostych w przestrzeni"
+          ]
+        },
+        {
+          "id": "solid-measures",
+          "slug": "pola-i-objetosci-bryl",
+          "name": "Pola powierzchni i objętości brył",
+          "description": "Graniastosłupy, ostrosłupy, walce, stożki i kule: pole powierzchni i objętość.",
+          "related": [
+            "solid-angles"
+          ],
+          "patterns": [
+            "objętoś",
+            "pola powierzchni|pole powierzchni",
+            "stosuje trygonometrię do obliczeń",
+            "graniastosłup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "slug": "prawdopodobienstwo-i-statystyka",
+      "name": "Kombinatoryka, prawdopodobieństwo i statystyka",
+      "description": "Zliczanie obiektów, prawdopodobieństwo i opis danych.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "conditional-probability",
+          "slug": "prawdopodobienstwo-warunkowe",
+          "name": "Prawdopodobieństwo warunkowe i całkowite",
+          "description": "Prawdopodobieństwo warunkowe i całkowite oraz schemat Bernoullego.",
+          "related": [
+            "classical-probability"
+          ],
+          "patterns": [
+            "warunkowe",
+            "całkowitym",
+            "Bernoullego"
+          ]
+        },
+        {
+          "id": "classical-probability",
+          "slug": "prawdopodobienstwo-klasyczne",
+          "name": "Prawdopodobieństwo klasyczne",
+          "description": "Klasyczna definicja prawdopodobieństwa i własności zdarzeń.",
+          "related": [
+            "combinatorics",
+            "conditional-probability"
+          ],
+          "patterns": [
+            "prawdopodobieństw"
+          ]
+        },
+        {
+          "id": "combinatorics",
+          "slug": "kombinatoryka",
+          "name": "Kombinatoryka",
+          "description": "Zliczanie obiektów, reguła mnożenia i dodawania, permutacje, kombinacje i wariacje.",
+          "related": [
+            "classical-probability"
+          ],
+          "patterns": [
+            "zlicza",
+            "permutacji|\\[\\.\\.\\.\\] kombinacji",
+            "możliwych sytuacji",
+            "dwumianowy"
+          ]
+        },
+        {
+          "id": "statistics",
+          "slug": "statystyka",
+          "name": "Statystyka",
+          "description": "Średnia arytmetyczna i ważona, mediana, dominanta i odchylenie standardowe.",
+          "related": [
+            "classical-probability"
+          ],
+          "patterns": [
+            "średnią|median|odchylenie|dominant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculus",
+      "slug": "rachunek-rozniczkowy",
+      "name": "Rachunek różniczkowy i optymalizacja",
+      "description": "Granice, pochodna i zadania optymalizacyjne.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "optimization",
+          "slug": "optymalizacja",
+          "name": "Zadania optymalizacyjne",
+          "description": "Szukanie wartości największej lub najmniejszej wielkości opisanej funkcją.",
+          "related": [
+            "derivatives",
+            "quadratic-functions"
+          ],
+          "patterns": [
+            "optymalizacyjn"
+          ]
+        },
+        {
+          "id": "function-limits",
+          "slug": "granice-funkcji",
+          "name": "Granice i ciągłość funkcji",
+          "description": "Granice funkcji, także jednostronne, oraz ciągłość.",
+          "related": [
+            "derivatives"
+          ],
+          "patterns": [
+            "granice funkcji"
+          ]
+        },
+        {
+          "id": "derivatives",
+          "slug": "pochodna-funkcji",
+          "name": "Pochodna funkcji",
+          "description": "Obliczanie pochodnej, styczna do wykresu, monotoniczność i ekstrema.",
+          "related": [
+            "optimization",
+            "function-limits"
+          ],
+          "patterns": [
+            "pochodn"
+          ]
+        }
+      ]
+    }
+  ]
+}

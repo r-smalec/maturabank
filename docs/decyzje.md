@@ -33,3 +33,11 @@ Obejmuje kod i opracowanie danych MaturaBank. Nie obejmuje dokumentów CKE.
 - W latach 2007 i 2008 zamiast klucza opublikowano arkusz z rozwiązaniami (`kind: solutions`). To kopia arkusza, więc nie potwierdza punktacji. Klucz z 2005 roku podaje punkty w tabeli, której import nie odczytuje jednoznacznie (sprawdza tylko stronę). Zadania z tych lat mają status `extracted`.
 - Okładki podają tylko miesiąc i rok, więc `cover_date` ma wartość `null`.
 - `scoring_page: null` oznacza, że klucz nie wskazuje miejsca zadania.
+
+## 11. Matematyka ma osobny odczyt wymagań (2026-12-28)
+Numery, punkty i strony czyta ten sam kod co w fizyce, ale wymagania są zapisane inaczej, więc odczytuje je `requirements_math.py`.
+- Kody zostają w postaci z zasad oceniania: `R` oznacza poziom rozszerzony, `G` gimnazjum, `SP` szkołę podstawową. Do 2020 roku jeden wpis może łączyć kilka wymagań (kody po przecinku) i wtedy zadanie dostaje wszystkie pasujące zagadnienia.
+- Wzory w warstwie tekstowej PDF-ów bywają rozbite. Lista `REPAIRS` przywraca ich zapis znany z innych roczników. Nie zmienia sensu wymagań.
+- Zadania z lat 2005–2014 oraz dwa nowsze bez podanych wymagań (2016, poziom rozszerzony, zadanie 8 i 2022, poziom rozszerzony, zadanie 5) sklasyfikował model AI na podstawie treści (`basis: content`).
+- Identyfikatory zagadnień muszą być różne we wszystkich przedmiotach, bo wspólna wyszukiwarka filtruje po nich.
+- `maturabank site`, `validate`, `stats`, `search` i `ingest` domyślnie obejmują wszystkie przedmioty.

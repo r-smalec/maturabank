@@ -29,7 +29,9 @@ def answers_label(exam: Exam, task: Task | None = None, unit: str = "s.") -> str
     return f"{label}, {unit} {page}" if page else label
 
 
-def to_markdown(rows: Iterable[tuple[Exam, Task]], topic_names: dict[str, str]) -> str:
+def to_markdown(
+    rows: Iterable[tuple[Exam, Task]], topic_names: dict[str, str], subject_names: dict[str, str]
+) -> str:
     rows = list(rows)
     total = sum(t.official.points for _, t in rows)
     lines = ["# Zestaw zadań – MaturaBank", "", f"Zadań: {len(rows)}. Razem: {total} pkt.", ""]
@@ -37,8 +39,8 @@ def to_markdown(rows: Iterable[tuple[Exam, Task]], topic_names: dict[str, str]) 
         o = task.official
         topics = ", ".join(topic_names[t] for t in task.community.topics) or "bez klasyfikacji"
         lines.append(
-            f"{index}. **Matura {exam.year}, formuła {exam.formula}, {LEVELS[exam.level]}, "
-            f"zadanie {o.number}** "
+            f"{index}. **{subject_names[exam.subject]}, matura {exam.year}, "
+            f"formuła {exam.formula}, {LEVELS[exam.level]}, zadanie {o.number}** "
             f"({points_label(o.points)}) – {topics}. "
             f"[Arkusz, s. {o.paper_page}]({page_link(exam, task, 'paper')}), "
             f"[{answers_label(exam, task)}]({page_link(exam, task, 'answers')})"

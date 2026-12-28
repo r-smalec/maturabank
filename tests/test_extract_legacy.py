@@ -38,3 +38,21 @@ def test_guide_table_gives_pages_but_no_points():
 def test_paper_code_split_by_a_broken_text_layer():
     assert on_cover("MFA-P1_1P-142", "MFA-P1_1P\n014\nP-142")
     assert not on_cover("MFA-P1_1P-142", "MFA-P1_1P-132")
+    assert on_cover("MMA-P1_1P-142", "MA-P1_1P-1\ny:\n42")
+    assert not on_cover("MMA-P1_1P-142", "MA-R1_1P-1\ny:\n42")
+
+
+def test_points_of_lettered_parts_add_up():
+    guide = ["Zadanie 1.\na)\n0–2\nb)\n0–1\nZadanie 2.\n0–3\n"]
+    assert [e.points for e in extract_guide(guide, ["1", "2"]).values()] == [3, 3]
+
+
+def test_points_from_a_table_header_cover_the_whole_table():
+    guide = ["Zadanie 1.\nodpowiedź\n(1 p.)\nC\nZadanie 2.\nB\nZadanie 26. (0–2)\nZadanie 27.\n"]
+    entries = extract_guide(guide, ["1", "2", "26", "27"])
+    assert [e.points for e in entries.values()] == [1, 1, 2, None]
+
+
+def test_table_with_numbered_steps():
+    guide = ["Nr\n1.1\n2\n1.2\n2.1\n", "2.2\n"]
+    assert [e.page for e in extract_guide(guide, ["1", "2"]).values()] == [1, 1]

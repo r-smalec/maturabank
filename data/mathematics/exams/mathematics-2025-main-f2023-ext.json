@@ -1,0 +1,394 @@
+{
+  "id": "mathematics-2025-main-f2023-ext",
+  "subject": "mathematics",
+  "year": 2025,
+  "session": "main",
+  "cover_date": "2025-05-12",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MMAP-R0-100-2505",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/6304/422e78a2fbbbda5cd6246c193b6420ecfebc3b88ac5e586b2d9753ba0f982468",
+      "sha256": "457b057602d81cf93a9688e7f4cb74103f4579b37c2b1a2a9aace28c891cd4ad",
+      "pages": 32
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/6306/473e5ad944f79be43dd981a62b63ce072d832a98d28860d0cafe7d2efd8bc341",
+      "sha256": "b196084f2b9505d14c66e3cbe0064bba7e4ba0f3ffa613500ed701a97724e523",
+      "pages": 50
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2025-main-f2023-ext-1",
+      "official": {
+        "number": "1",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "V.14",
+            "stage": "basic",
+            "text": "posługuje się funkcjami wykładniczą i logarytmiczną [...] do opisu i interpretacji zagadnień związanych z zastosowaniami praktycznymi"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "exponential-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-2",
+      "official": {
+        "number": "2",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "II.R5",
+            "stage": "extended",
+            "text": "korzysta ze wzorów na: [...] (a+ b)n [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-3",
+      "official": {
+        "number": "3",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "VII.R8",
+            "stage": "extended",
+            "text": "oblicza kąty trójkąta i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sine-cosine-law"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "XII.R1",
+            "stage": "extended",
+            "text": "oblicza prawdopodobieństwo warunkowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "conditional-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-5",
+      "official": {
+        "number": "5",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "III.R4",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności z wartością bezwzględną"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-6",
+      "official": {
+        "number": "6",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "VI.R2",
+            "stage": "extended",
+            "text": "rozpoznaje zbieżne szeregi geometryczne i oblicza ich sumę"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-7",
+      "official": {
+        "number": "7",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "VIII.11",
+            "stage": "basic",
+            "text": "przeprowadza dowody geometryczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometry-proofs"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-8",
+      "official": {
+        "number": "8",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "IX.R2",
+            "stage": "extended",
+            "text": "znajduje punkty wspólne dwóch okręgów"
+          },
+          {
+            "code": "IX.R3",
+            "stage": "extended",
+            "text": "zna pojęcie wektora i oblicza jego współrzędne oraz długość, dodaje wektory i mnoży wektor przez liczbę, oba te działania wykonuje zarówno analitycznie, jak i geometrycznie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "analytic-circles",
+          "vectors-transformations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-9",
+      "official": {
+        "number": "9",
+        "points": 5,
+        "paper_page": 18,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "VII.R6",
+            "stage": "extended",
+            "text": "rozwiązuje równania trygonometryczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-10",
+      "official": {
+        "number": "10",
+        "points": 5,
+        "paper_page": 20,
+        "scoring_page": 37,
+        "requirements": [
+          {
+            "code": "X.3",
+            "stage": "basic",
+            "text": "rozpoznaje w [...] ostrosłupach kąty między odcinkami [...] oraz kąty między ścianami, oblicza miary tych kątów"
+          },
+          {
+            "code": "X.5",
+            "stage": "basic",
+            "text": "oblicza [...] pola powierzchni [...] ostrosłupów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-angles",
+          "solid-measures"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-11",
+      "official": {
+        "number": "11",
+        "points": 6,
+        "paper_page": 22,
+        "scoring_page": 43,
+        "requirements": [
+          {
+            "code": "III.R3",
+            "stage": "extended",
+            "text": "stosuje wzory Viète’a dla równań kwadratowych"
+          },
+          {
+            "code": "III.R5",
+            "stage": "extended",
+            "text": "analizuje równania i nierówności liniowe z parametrami oraz równania i nierówności kwadratowe z parametrami [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations",
+          "parametric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 2,
+        "paper_page": 25,
+        "scoring_page": 47,
+        "requirements": [
+          {
+            "code": "X.5",
+            "stage": "basic",
+            "text": "oblicza objętości [...] stożka [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2025-main-f2023-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 4,
+        "paper_page": 26,
+        "scoring_page": 48,
+        "requirements": [
+          {
+            "code": "XIII.R4",
+            "stage": "extended",
+            "text": "oblicza pochodną funkcji potęgowej o wykładniku rzeczywistym oraz oblicza pochodną, korzystając z twierdzeń o pochodnej sumy, różnicy, iloczynu, ilorazu [...]"
+          },
+          {
+            "code": "XIII.R5",
+            "stage": "extended",
+            "text": "stosuje pochodną do badania monotoniczności funkcji"
+          },
+          {
+            "code": "XIII.R6",
+            "stage": "extended",
+            "text": "rozwiązuje zadania optymalizacyjne z zastosowaniem pochodnej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives",
+          "optimization"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

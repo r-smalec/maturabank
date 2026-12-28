@@ -1,8 +1,9 @@
-from maturabank.store import ROOT, load_subject
+from maturabank.site import summary
+from maturabank.store import ROOT, load_all
 
 
 def test_readme_statistics_are_current():
-    stats = load_subject("physics").stats()
+    stats = summary(load_all())
     readme = (ROOT / "README.md").read_text("utf-8")
     assert f"| Zadania | {stats['tasks']} |" in readme
     assert f"| Arkusze | {stats['exams']} (" in readme

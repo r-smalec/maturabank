@@ -66,6 +66,15 @@ class Subject:
         }
 
 
+def load_all(data: Path = DATA) -> list[Subject]:
+    """Every subject in data/, by name. Topic ids must be unique across subjects."""
+    subjects = [load_subject(p.parent.name, data) for p in data.glob("*/taxonomy.json")]
+    ids = [topic for s in subjects for topic in s.topics]
+    if repeated := {i for i in ids if ids.count(i) > 1}:
+        raise ValueError(f"topic ids used by two subjects: {sorted(repeated)}")
+    return sorted(subjects, key=lambda s: s.taxonomy.name)
+
+
 def load_subject(subject: str, data: Path = DATA) -> Subject:
     base = data / subject
     taxonomy = Taxonomy.model_validate_json((base / "taxonomy.json").read_bytes())

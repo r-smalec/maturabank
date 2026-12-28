@@ -1,0 +1,711 @@
+{
+  "id": "mathematics-2012-main-f2005-basic",
+  "subject": "mathematics",
+  "year": 2012,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MMA-P1_1P-122",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-P1-1P-122.pdf",
+      "sha256": "b7bd028810f5c025e0dfa74b58baf8c688b470673ce4f40829836668c0a8a809",
+      "pages": 18
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-P1-1P-122ko.pdf",
+      "sha256": "91b30b10763fddba02fee6d15ca8be6c10174c5cce5db976792ebdbc14b3a354",
+      "pages": 20
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2012-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "percentages"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "linear-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-15",
+      "official": {
+        "number": "15",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polygons"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-17",
+      "official": {
+        "number": "17",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-18",
+      "official": {
+        "number": "18",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sequence-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-19",
+      "official": {
+        "number": "19",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-20",
+      "official": {
+        "number": "20",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-21",
+      "official": {
+        "number": "21",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "vectors-transformations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-23",
+      "official": {
+        "number": "23",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "combinatorics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-25",
+      "official": {
+        "number": "25",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "statistics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-26",
+      "official": {
+        "number": "26",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-27",
+      "official": {
+        "number": "27",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-28",
+      "official": {
+        "number": "28",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-29",
+      "official": {
+        "number": "29",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines",
+          "segments"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-30",
+      "official": {
+        "number": "30",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometry-proofs"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-31",
+      "official": {
+        "number": "31",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-32",
+      "official": {
+        "number": "32",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-33",
+      "official": {
+        "number": "33",
+        "points": 4,
+        "paper_page": 15,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2012-main-f2005-basic-34",
+      "official": {
+        "number": "34",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations",
+          "equation-systems"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

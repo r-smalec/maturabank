@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padd
  .stats{grid-template-columns:repeat(2,1fr)}
  .tasks thead{position:absolute;left:-999rem}
  .tasks tr{display:grid;grid-template-columns:2.25rem 1fr auto;padding:.7rem 0;border-bottom:1px solid var(--line)}
- .tasks td,.tasks th{border:0;padding:.1rem 0}
+ .tasks td,.tasks th{border:0;padding:.1rem 0}.tasks th small{white-space:normal}
  .tasks .pick{grid-row:1/4}.tasks .pts{grid-column:3;grid-row:1}
  .tasks .topics,.tasks .src{grid-column:2/4}.tasks .src a{display:inline-block;margin-right:1rem}
  .facts div{grid-template-columns:1fr}

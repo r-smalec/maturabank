@@ -1,0 +1,456 @@
+{
+  "id": "mathematics-2015-main-f2015-ext",
+  "subject": "mathematics",
+  "year": 2015,
+  "session": "main",
+  "cover_date": "2015-05-08",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-152",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7967/dfdb20709c8090118f1190a12c3f50cc1bc47f23563710b2e5194e4829676c36",
+      "sha256": "87d52cfe7f56d7d0cac3cd4bf952aac33a2f6eb19b275483be45333f8b706791",
+      "pages": 22
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7968/f6d45cd06c266f58d18e2a9200cfb7a541929da94b0f3fc7feafdb0270168366",
+      "sha256": "7f5260f5f2628cd781697de057cabaf145ba1223836148c70d40aefa2d90a7e4",
+      "pages": 36
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2015-main-f2015-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R1.1",
+            "stage": "extended",
+            "text": "wykorzystuje pojęcie wartości bezwzględnej i jej interpretację geometryczną, zaznacza na osi liczbowej zbiory opisane za pomocą równań i nierówności typu: |x – a| = b, |x – a| > b, |x – a| < b"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R3.9",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności z wartością bezwzględną"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R2.1",
+            "stage": "extended",
+            "text": "używa wzorów skróconego mnożenia na (a ± b)³ oraz a³ ± b³"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R6.6",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności trygonometryczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R8.4",
+            "stage": "extended",
+            "text": "oblicza odległość punktu od prostej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-6",
+      "official": {
+        "number": "6",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R5.2",
+            "stage": "extended",
+            "text": "oblicza granice ciągów, korzystając z granic ciągów typu 1/n, 1/n² oraz z twierdzeń o działaniach na granicach ciągów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "4.10",
+            "stage": "basic",
+            "text": "interpretuje współczynników występujących we wzorze funkcji kwadratowej w postaci kanonicznej, w postaci ogólnej i w postaci iloczynowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "R2.6, 2.1",
+            "stage": "extended",
+            "text": "dodaje, odejmuje, mnoży i dzieli wyrażenia wymierne; rozszerza i (w łatwych przykładach) skraca wyrażenia wymierne; używa wzory skróconego mnożenia na (a ± b)² oraz a² – b²"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-9",
+      "official": {
+        "number": "9",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "R7.1",
+            "stage": "extended",
+            "text": "stosuje twierdzenia charakteryzujące czworokąty wpisane w okrąg i czworokąty opisane na okręgu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "R7.1, R7.5",
+            "stage": "extended",
+            "text": "stosuje twierdzenia charakteryzujące czworokąty wpisane w okrąg i czworokąty opisane na okręgu; znajduje związki miarowe w figurach płaskich z zastosowaniem twierdzenia sinusów i twierdzenia cosinusów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles",
+          "sine-cosine-law"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-11",
+      "official": {
+        "number": "11",
+        "points": 4,
+        "paper_page": 11,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "R10.3",
+            "stage": "extended",
+            "text": "korzysta z twierdzenia o prawdopodobieństwie całkowitym"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "conditional-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-12",
+      "official": {
+        "number": "12",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "R11.3",
+            "stage": "extended",
+            "text": "korzysta z geometrycznej i fizycznej interpretacji pochodnej"
+          },
+          {
+            "code": "8.3",
+            "stage": "basic",
+            "text": "wyznacza równania prostej, która jest równoległa lub prostopadła do prostej danej w postaci kierunkowej i przechodzi przez dany punkt"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives",
+          "lines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 5,
+        "paper_page": 14,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "R3.1",
+            "stage": "extended",
+            "text": "stosuje wzory Viète’a"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-14",
+      "official": {
+        "number": "14",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "9.6",
+            "stage": "basic",
+            "text": "stosuje trygonometrię do obliczeń długości odcinków, miar kątów, pól powierzchni i objętości"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 6,
+        "paper_page": 18,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "5.3",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego"
+          },
+          {
+            "code": "3.7",
+            "stage": "basic",
+            "text": "korzysta z własności iloczynu przy rozwiązywaniu równań typu x(x + 1)(x – 7) = 0"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2015-main-f2015-ext-16",
+      "official": {
+        "number": "16",
+        "points": 7,
+        "paper_page": 20,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "R11.6",
+            "stage": "extended",
+            "text": "stosuje pochodne do rozwiązywania zagadnień optymalizacyjnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "optimization"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

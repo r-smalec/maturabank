@@ -1,0 +1,445 @@
+{
+  "id": "mathematics-2021-main-f2015-ext",
+  "subject": "mathematics",
+  "year": 2021,
+  "session": "main",
+  "cover_date": "2021-05-11",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "EMAP-R0-100-2105",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7257/3f59e21e5af7c724c0fecc3a1af2cce1987839880c440f0e1585f6925028f22b",
+      "sha256": "efad08442c8c6a16317d783497630a6fbef86744f5e3766fcbfa59b0e70c1c73",
+      "pages": 28
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7258/032d2213f043f2fee7fc6f28baf55a224885014a73d58a1229c7299c88cc2126",
+      "sha256": "e034e018d5070d6af2bca5d033b595b3c3f0fac0d40c012ac7dd069bfb60d2ca",
+      "pages": 56
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2021-main-f2015-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R6.2",
+            "stage": "extended",
+            "text": "wykorzystuje definicje i wyznacza wartości funkcji sinus, cosinus i tangens dowolnego kąta o mierze wyrażonej w stopniach lub radianach (przez sprowadzenie do przypadku kąta ostrego)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R6.4",
+            "stage": "extended",
+            "text": "posługuje się wykresami funkcji trygonometrycznych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R2.6",
+            "stage": "extended",
+            "text": "dzieli wyrażenia wymierne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R3.8",
+            "stage": "extended",
+            "text": "rozwiązuje równania [...] z wartością bezwzględną, o poziomie trudności nie wyższym niż ||x+ 1| −2| = 3, |x+ 3| + |x−5| > 12"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R5.1",
+            "stage": "extended",
+            "text": "oblicza granice ciągów, korzystając z granic ciągów typu 1/n, 1/n² oraz z twierdzeń o działaniach na granicach ciągów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "R1.2",
+            "stage": "extended",
+            "text": "stosuje w obliczeniach wzór na logarytm potęgi oraz wzór na zamianę podstawy logarytmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "R3.7",
+            "stage": "extended",
+            "text": "rozwiązuje proste nierówności wymierne [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "G10.13",
+            "stage": "lower",
+            "text": "stosuje cechy przystawania trójkątów [...]"
+          },
+          {
+            "code": "R7.3",
+            "stage": "extended",
+            "text": "rozpoznaje figury podobne [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "R10.2",
+            "stage": "extended",
+            "text": "oblicza prawdopodobieństwo warunkowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "conditional-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "P8.1",
+            "stage": "basic",
+            "text": "wyznacza równanie prostej przechodzącej przez dwa dane punkty (w postaci kierunkowej lub ogólnej)"
+          },
+          {
+            "code": "R8.1",
+            "stage": "extended",
+            "text": "oblicza odległość punktu od prostej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 14,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "R3.1",
+            "stage": "extended",
+            "text": "stosuje wzory Viète’a"
+          },
+          {
+            "code": "R3.2",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności liniowe i kwadratowe z parametrem"
+          },
+          {
+            "code": "R3.7",
+            "stage": "extended",
+            "text": "rozwiązuje proste nierówności wymierne [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations",
+          "parametric-equations",
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-12",
+      "official": {
+        "number": "12",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "R6.6",
+            "stage": "extended",
+            "text": "rozwiązuje równania trygonometryczne [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 4,
+        "paper_page": 18,
+        "scoring_page": 37,
+        "requirements": [
+          {
+            "code": "R7.4",
+            "stage": "extended",
+            "text": "znajduje związki miarowe w figurach płaskich [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sine-cosine-law"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-14",
+      "official": {
+        "number": "14",
+        "points": 6,
+        "paper_page": 20,
+        "scoring_page": 46,
+        "requirements": [
+          {
+            "code": "P4.9",
+            "stage": "basic",
+            "text": "wyznacza wzór funkcji kwadratowej na podstawie pewnych informacji o tej funkcji lub o jej wykresie"
+          },
+          {
+            "code": "R7.4",
+            "stage": "extended",
+            "text": "znajduje związki miarowe w figurach płaskich [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions",
+          "sine-cosine-law"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2021-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 7,
+        "paper_page": 24,
+        "scoring_page": 52,
+        "requirements": [
+          {
+            "code": "R11.6",
+            "stage": "extended",
+            "text": "stosuje pochodne do rozwiązywania zagadnień optymalizacyjnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "optimization"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

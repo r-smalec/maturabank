@@ -1,0 +1,251 @@
+{
+  "id": "mathematics-2009-main-f2005-basic",
+  "subject": "mathematics",
+  "year": 2009,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MMA-P1_1P-092",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-P1_1P-092.pdf",
+      "sha256": "b9f9d4558a1f3dc768d28b2ad81f2ad9e7382370d358e623638a8d7183683dd3",
+      "pages": 16
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-092-PKPO.pdf",
+      "sha256": "0262143e8fbe8e047ef8bc3b99f15fa4a92cc4efca0695889996f901b3eb13d1",
+      "pages": 21
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2009-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 5,
+        "paper_page": 2,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 3,
+        "paper_page": 3,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "equation-systems"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 5,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions",
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 7,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 6,
+        "paper_page": 9,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polygons",
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 5,
+        "paper_page": 13,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "statistics",
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 14,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

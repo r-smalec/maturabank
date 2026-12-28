@@ -4,7 +4,9 @@
 <p class="lead">Cała baza jest dostępna jako statyczne pliki JSON, bez klucza i bez rejestracji.</p>
 <ul>
   <li><a href="{{ url('/api/v1/tasks.json') }}">tasks.json</a>: wszystkie zadania z wymaganiami i odnośnikami do źródeł</li>
-  <li><a href="{{ url('/api/v1/physics/taxonomy.json') }}">physics/taxonomy.json</a>: działy i zagadnienia z fizyki</li>
+{% for s in subjects %}
+  <li><a href="{{ url('/api/v1/' ~ s.taxonomy.subject ~ '/taxonomy.json') }}">{{ s.taxonomy.subject }}/taxonomy.json</a>: działy i zagadnienia z {{ s.taxonomy.name_genitive }}</li>
+{% endfor %}
 </ul>
 <h2>Ważne pola</h2>
 <dl class="facts">

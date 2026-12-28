@@ -30,7 +30,9 @@
   <div class="wrap">
     <a class="brand" href="{{ url('/') }}">MaturaBank</a>
     <nav aria-label="Główna">
-      <a href="{{ url('/fizyka/') }}">Fizyka</a>
+{% for name, path in nav %}
+      <a href="{{ url(path) }}">{{ name }}</a>
+{% endfor %}
       <a href="{{ url('/arkusze/') }}">Arkusze</a>
       <a href="{{ url('/wyszukiwarka/') }}">Wyszukiwarka</a>
       <a href="{{ url('/zestaw/') }}">Zestaw <span class="count" data-set-count hidden></span></a>

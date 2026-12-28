@@ -7,7 +7,7 @@ import pytest
 
 import maturabank
 from maturabank.site import Config, build, plural
-from maturabank.store import load_subject
+from maturabank.store import load_all, load_subject
 
 BASE = "/maturabank"
 ROOT_FILES = {p.name for p in (Path(maturabank.__file__).parent / "root").iterdir()}
@@ -39,7 +39,7 @@ class Page(HTMLParser):
 @pytest.fixture(scope="module")
 def site(tmp_path_factory):
     out = tmp_path_factory.mktemp("site")
-    build([load_subject("physics")], out, Config(SITE, "https://github.com/example/maturabank"))
+    build(load_all(), out, Config(SITE, "https://github.com/example/maturabank"))
     pages = {p: Page(p.read_text("utf-8")) for p in out.rglob("*.html") if p.name not in ROOT_FILES}
     return out, pages
 

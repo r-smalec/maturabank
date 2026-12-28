@@ -1,0 +1,991 @@
+{
+  "id": "mathematics-2023-main-f2015-basic",
+  "subject": "mathematics",
+  "year": 2023,
+  "session": "main",
+  "cover_date": "2023-05-08",
+  "formula": "2015",
+  "level": "basic",
+  "paper_code": "EMAP-P0-100-2305",
+  "total_points": 46,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7042/a13078f16842e632178e7b2cfba61c5efcd9fe6d1aefd345eb3ad067ed0b1bda",
+      "sha256": "287ef39abe5097331fb446fd403e636d65cb198e8627fb142ad4424b2a06b1d6",
+      "pages": 32
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7044/377bb166c6a838fbfe5268dd1d95b390e3b22fdfa44445f2b1ad0c5e0aa65b9b",
+      "sha256": "b29002576c2b6b8948535b7d7c46d6d86b1c23db236b7ff33228aaacb4741322",
+      "pages": 36
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2023-main-f2015-basic-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "basic",
+            "text": "wykorzystuje definicję logarytmu [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "1.3",
+            "stage": "basic",
+            "text": "posługuje się w obliczeniach pierwiastkami dowolnego stopnia i stosuje prawa działań na pierwiastkach"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "1.8",
+            "stage": "basic",
+            "text": "wykonuje obliczenia procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "percentages"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "2",
+            "stage": "basic",
+            "text": "używa wzorów skróconego mnożenia na (a± b)² oraz a² −b²"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "3.2",
+            "stage": "basic",
+            "text": "wykorzystuje interpretację geometryczną układu równań stopnia pierwszego z dwiema niewiadomymi"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "equation-systems"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "3.3",
+            "stage": "basic",
+            "text": "rozwiązuje nierówności stopnia pierwszego z jedną niewiadomą"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "linear-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "3.6",
+            "stage": "basic",
+            "text": "korzysta z własności iloczynu przy rozwiązywaniu równań typu x(x+ 1)(x−7) = 0"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "3.7",
+            "stage": "basic",
+            "text": "rozwiązuje proste równania wymierne, prowadzące do równań liniowych lub kwadratowych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "4.2",
+            "stage": "basic",
+            "text": "[...] posługuje się poznanymi metodami rozwiązywania równań do obliczenia, dla jakiego argumentu funkcja przyjmuje daną wartość"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "4.7",
+            "stage": "basic",
+            "text": "interpretuje współczynniki występujące we wzorze funkcji liniowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "linear-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-11",
+      "official": {
+        "number": "11",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "4.3",
+            "stage": "basic",
+            "text": "odczytuje z wykresu własności funkcji (dziedzinę [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-12",
+      "official": {
+        "number": "12",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "4.3",
+            "stage": "basic",
+            "text": "odczytuje z wykresu własności funkcji ([...] maksymalne przedziały, w których funkcja maleje [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "4.3",
+            "stage": "basic",
+            "text": "odczytuje z wykresu własności funkcji ([...] wartość największą [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "4.11",
+            "stage": "basic",
+            "text": "wykorzystuje własności funkcji [...] kwadratowej do interpretacji zagadnień geometrycznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-15",
+      "official": {
+        "number": "15",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "5.1",
+            "stage": "basic",
+            "text": "wyznacza wyrazy ciągu określonego wzorem ogólnym"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "5.4",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz [...] ciągu geometrycznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-17",
+      "official": {
+        "number": "17",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "6.1",
+            "stage": "basic",
+            "text": "wykorzystuje definicje i wyznacza wartości funkcji [...] tangens kątów o miarach od 0° do 180°"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-18",
+      "official": {
+        "number": "18",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "6.3",
+            "stage": "basic",
+            "text": "stosuje proste zależności między funkcjami trygonometrycznymi: sin² α+ cos² α = 1 [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-19",
+      "official": {
+        "number": "19",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "7.1",
+            "stage": "basic",
+            "text": "stosuje zależności między kątem środkowym i kątem wpisanym"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-20",
+      "official": {
+        "number": "20",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "G10.8",
+            "stage": "lower",
+            "text": "korzysta z własności kątów i przekątnych w [...] rombach [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polygons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-21",
+      "official": {
+        "number": "21",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "7.2",
+            "stage": "basic",
+            "text": "korzysta z własności stycznej do okręgu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "7.4",
+            "stage": "basic",
+            "text": "korzysta z własności funkcji trygonometrycznych w łatwych obliczeniach geometrycznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-23",
+      "official": {
+        "number": "23",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "8.3",
+            "stage": "basic",
+            "text": "wyznacza równanie prostej, która jest równoległa [...] do prostej danej w postaci kierunkowej i przechodzi przez dany punkt"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "8.5",
+            "stage": "basic",
+            "text": "wyznacza współrzędne środka odcinka"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "segments"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-25",
+      "official": {
+        "number": "25",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "8.7",
+            "stage": "basic",
+            "text": "znajduje obrazy niektórych figur geometrycznych ([...] prostej [...]) w [...] symetrii środkowej względem początku układu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "vectors-transformations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "9.1",
+            "stage": "basic",
+            "text": "rozpoznaje w graniastosłupach kąty między odcinkami [...]"
+          },
+          {
+            "code": "9.3",
+            "stage": "basic",
+            "text": "stosuje trygonometrię do obliczeń długości odcinków [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-angles",
+          "solid-measures"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-27",
+      "official": {
+        "number": "27",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "G9.3",
+            "stage": "lower",
+            "text": "wyznacza średnią arytmetyczną [...] zestawu danych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "statistics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-28",
+      "official": {
+        "number": "28",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "10.1",
+            "stage": "basic",
+            "text": "zlicza obiekty w prostych sytuacjach kombinatorycznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "combinatorics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-29",
+      "official": {
+        "number": "29",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "G11.1",
+            "stage": "lower",
+            "text": "rozpoznaje graniastosłupy i ostrosłupy prawidłowe"
+          },
+          {
+            "code": "10.1",
+            "stage": "basic",
+            "text": "zlicza obiekty w prostych sytuacjach kombinatorycznych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "combinatorics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-30",
+      "official": {
+        "number": "30",
+        "points": 2,
+        "paper_page": 20,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "3.5",
+            "stage": "basic",
+            "text": "rozwiązuje nierówności kwadratowe z jedną niewiadomą"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-31",
+      "official": {
+        "number": "31",
+        "points": 2,
+        "paper_page": 21,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "5.3",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-32",
+      "official": {
+        "number": "32",
+        "points": 2,
+        "paper_page": 22,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "2",
+            "stage": "basic",
+            "text": "używa wzorów skróconego mnożenia na (a± b)² oraz a² −b²"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-33",
+      "official": {
+        "number": "33",
+        "points": 2,
+        "paper_page": 23,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "G10.7",
+            "stage": "lower",
+            "text": "stosuje twierdzenie Pitagorasa"
+          },
+          {
+            "code": "7.3",
+            "stage": "basic",
+            "text": "rozpoznaje trójkąty podobne i wykorzystuje cechy podobieństwa trójkątów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-34",
+      "official": {
+        "number": "34",
+        "points": 2,
+        "paper_page": 24,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "8.1",
+            "stage": "basic",
+            "text": "wyznacza równanie prostej przechodzącej przez dwa dane punkty (w postaci kierunkowej lub ogólnej)"
+          },
+          {
+            "code": "8.5",
+            "stage": "basic",
+            "text": "wyznacza współrzędne środka odcinka"
+          },
+          {
+            "code": "8.3",
+            "stage": "basic",
+            "text": "wyznacza równanie prostej, która jest [...] prostopadła do prostej danej w postaci kierunkowej i przechodzi przez dany punkt"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "lines",
+          "segments"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-35",
+      "official": {
+        "number": "35",
+        "points": 2,
+        "paper_page": 25,
+        "scoring_page": 29,
+        "requirements": [
+          {
+            "code": "10.2",
+            "stage": "basic",
+            "text": "oblicza prawdopodobieństwa w prostych sytuacjach, stosując klasyczną definicję prawdopodobieństwa"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2015-basic-36",
+      "official": {
+        "number": "36",
+        "points": 5,
+        "paper_page": 26,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "9.3",
+            "stage": "basic",
+            "text": "stosuje trygonometrię do obliczeń długości odcinków [...], pól powierzchni i objętości graniastosłupów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

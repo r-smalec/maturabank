@@ -1,0 +1,250 @@
+{
+  "id": "mathematics-2007-main-f2005-basic",
+  "subject": "mathematics",
+  "year": 2007,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MMA-P1_1P-072",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/mat_pp.pdf",
+      "sha256": "26d311ef9d9c1023778618ff6362a281c8ff54646f50055d691b85d21f1eedfb",
+      "pages": 15
+    },
+    {
+      "kind": "solutions",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/mat_a_pp_rozw.pdf",
+      "sha256": "9fcdcf4a1c6c64335a23b2e0ee8c2908e85249f1c7271452c4f165463fdfb936",
+      "pages": 14
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2007-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 5,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 3,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "percentages"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 5,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 4,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials",
+          "polynomial-rational-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 6,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polygons",
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 5,
+        "paper_page": 12,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2007-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

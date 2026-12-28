@@ -1,0 +1,429 @@
+{
+  "id": "mathematics-2019-main-f2015-ext",
+  "subject": "mathematics",
+  "year": 2019,
+  "session": "main",
+  "cover_date": "2019-05-09",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-192",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7493/768be7b0159e596417d916085301c7f69ecd83187af8d333f8f20bab23ce05e1",
+      "sha256": "6c1234d94620a6149dd08e8dc4d0ba5d09bb7627c53cf53d926614b0bf409f07",
+      "pages": 22
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7494/4e6ef05969a055168d7f2c0791ad906ac866cb7185634dd4443a0eda03c9a34f",
+      "sha256": "d8f0a3d47971248d4d07e2613243b94a70da3b7a7eb5b5d35fb477e517483af0",
+      "pages": 52
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2019-main-f2015-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R1.2",
+            "stage": "extended",
+            "text": "stosuje w obliczeniach wzór na logarytm potęgi oraz wzór na zamianę podstawy logarytmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R6.5",
+            "stage": "extended",
+            "text": "stosuje wzory na sinus i cosinus sumy i różnicy kątów, sumę i różnicę sinusów i cosinusów kątów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R4.1",
+            "stage": "extended",
+            "text": "na podstawie wykresu funkcji y = f(x) szkicuje wykresy funkcji y = |f(x)|, y = c·f(x), y = f(cx)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R10.2",
+            "stage": "extended",
+            "text": "oblicza prawdopodobieństwo warunkowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "conditional-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "R5.2",
+            "stage": "extended",
+            "text": "oblicza granice ciągów, korzystając z granic ciągów typu 1/n, 1/n² oraz z twierdzeń o działaniach na granicach ciągów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "R10.1",
+            "stage": "extended",
+            "text": "wykorzystuje wzory na liczbę permutacji, kombinacji, wariacji i wariacji z powtórzeniami do zliczania obiektów w bardziej złożonych sytuacjach kombinatorycznych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "combinatorics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "R11.3",
+            "stage": "extended",
+            "text": "korzysta z geometrycznej i fizycznej interpretacji pochodnej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "R2.6",
+            "stage": "extended",
+            "text": "dodaje, odejmuje, mnoży i dzieli wyrażenia wymierne; rozszerza i (w łatwych przykładach) skraca wyrażenia wymierne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-9",
+      "official": {
+        "number": "9",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "7.3",
+            "stage": "basic",
+            "text": "rozpoznaje trójkąty podobne i wykorzystuje (także w kontekstach praktycznych) cechy podobieństwa trójkątów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "triangles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "R7.5",
+            "stage": "extended",
+            "text": "znajduje związki miarowe w figurach płaskich z zastosowaniem twierdzenia sinusów i twierdzenia cosinusów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sine-cosine-law"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-11",
+      "official": {
+        "number": "11",
+        "points": 6,
+        "paper_page": 12,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "R8.5",
+            "stage": "extended",
+            "text": "posługuje się równaniem okręgu (x – a)² + (y – b)² = r² oraz opisuje koła za pomocą nierówności"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "analytic-circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-12",
+      "official": {
+        "number": "12",
+        "points": 6,
+        "paper_page": 14,
+        "scoring_page": 39,
+        "requirements": [
+          {
+            "code": "5.3",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego"
+          },
+          {
+            "code": "5.4",
+            "stage": "basic",
+            "text": "stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu geometrycznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 6,
+        "paper_page": 16,
+        "scoring_page": 43,
+        "requirements": [
+          {
+            "code": "R3.4",
+            "stage": "extended",
+            "text": "stosuje twierdzenie o reszcie z dzielenia wielomianu przez dwumian x – a"
+          },
+          {
+            "code": "R3.7",
+            "stage": "extended",
+            "text": "rozwiązuje łatwe nierówności wielomianowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "polynomials",
+          "polynomial-rational-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-14",
+      "official": {
+        "number": "14",
+        "points": 4,
+        "paper_page": 18,
+        "scoring_page": 46,
+        "requirements": [
+          {
+            "code": "R6.5",
+            "stage": "extended",
+            "text": "stosuje wzory na sinus i cosinus sumy i różnicy kątów, sumę i różnicę sinusów i cosinusów kątów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2019-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 7,
+        "paper_page": 20,
+        "scoring_page": 49,
+        "requirements": [
+          {
+            "code": "11",
+            "stage": "basic",
+            "text": "stosuje pochodne do rozwiązywania zagadnień optymalizacyjnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "optimization"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

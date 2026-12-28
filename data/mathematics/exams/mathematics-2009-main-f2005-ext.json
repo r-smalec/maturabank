@@ -1,0 +1,250 @@
+{
+  "id": "mathematics-2009-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2009,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-092",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-R1_1P-092.pdf",
+      "sha256": "87ed58f3f9e5294ec5706d75ece4bb54dad2f9f1a892e07b8b05ce748fbb2dd6",
+      "pages": 16
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-092-PKPO.pdf",
+      "sha256": "0262143e8fbe8e047ef8bc3b99f15fa4a92cc4efca0695889996f901b3eb13d1",
+      "pages": 21
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2009-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "linear-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 3,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "exponential-functions",
+          "parametric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 5,
+        "paper_page": 6,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "exponential-functions",
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 6,
+        "paper_page": 9,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circles",
+          "geometry-proofs"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 5,
+        "paper_page": 12,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 13,
+        "scoring_page": 20,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2009-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 6,
+        "paper_page": 14,
+        "scoring_page": 20,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

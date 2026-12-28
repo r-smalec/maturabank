@@ -1,0 +1,231 @@
+{
+  "id": "mathematics-2005-main-f2005-basic",
+  "subject": "mathematics",
+  "year": 2005,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MMA-P1A1P-052",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19561/881ac6f76ec602f22e43d33e1558515f73e504db156c3e5deb75415caf2be02d",
+      "sha256": "8dcae62b69d9a1b55117619fd9d7db5c12cd5c58a97a60a8e7714b84a18bef1f",
+      "pages": 13
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19560/9c9ba0e3e8972e1756836b8a5f58d8170bd2e2cf960be5d2ba45d9a9f4e28b78",
+      "sha256": "6aa8e9ccc32a97da5471ee7014b693b7f51fe841c11e178657b573099955565b",
+      "pages": 3
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2005-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 3,
+        "paper_page": 2,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 3,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sequence-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 5,
+        "paper_page": 5,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions",
+          "optimization"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 6,
+        "paper_page": 7,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value",
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "statistics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 6,
+        "paper_page": 9,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circles",
+          "percentages"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 6,
+        "paper_page": 10,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "percentages"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 7,
+        "paper_page": 11,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

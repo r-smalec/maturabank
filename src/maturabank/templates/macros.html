@@ -1,9 +1,9 @@
-{% macro row(subject, exam, task, show_year=true) %}
-<tr data-task="{{ task.id }}" data-year="{{ exam.year }}" data-formula="{{ exam.formula }}" data-level="{{ exam.level }}" data-points="{{ task.official.points }}"
+{% macro row(subject, exam, task, show_year=true, show_subject=false) %}
+<tr data-task="{{ task.id }}" data-year="{{ exam.year }}" data-formula="{{ exam.formula }}" data-level="{{ exam.level }}" data-subject="{{ exam.subject }}" data-points="{{ task.official.points }}"
     data-topics="{% for t in task.community.topics %}{{ t }} {{ subject.parents[t].id }} {% endfor %}"
     data-text="{% for r in task.official.requirements %}{{ r.code }} {{ r.text }} {% endfor %}">
   <td class="pick"></td>
-  <th scope="row"><a href="{{ url(task_path(task)) }}">{% if show_year %}{{ exam.year }}, zad. {{ task.official.number }}{% else %}Zadanie {{ task.official.number }}{% endif %}</a>{% if show_year %}<small>formuła {{ exam.formula }}{% if exam.level == 'basic' %}, poziom podstawowy{% endif %}</small>{% endif %}</th>
+  <th scope="row"><a href="{{ url(task_path(task)) }}">{% if show_year %}{{ exam.year }}, zad. {{ task.official.number }}{% else %}Zadanie {{ task.official.number }}{% endif %}</a>{% if show_year %}<small>{% if show_subject %}{{ subject.taxonomy.name }}, {% endif %}formuła {{ exam.formula }}, {{ LEVELS[exam.level] }}</small>{% endif %}</th>
   <td class="topics">{% for t in task.community.topics %}<a href="{{ url(topic_path(subject, subject.topics[t])) }}">{{ subject.topics[t].name }}</a>{% endfor %}</td>
   <td class="pts" aria-label="{{ points_label(task.official.points) }}">0–{{ task.official.points }}</td>
   <td class="src"><a href="{{ page_link(exam, task, 'paper') }}">Arkusz, s. {{ task.official.paper_page }}</a> <a href="{{ page_link(exam, task, 'answers') }}">{{ answers_label(exam, task)|replace('Zasady oceniania', 'Zasady') }}</a>{% if task.community.note %}<small>zobacz uwagę</small>{% endif %}</td>
@@ -17,12 +17,13 @@
 {% macro filters(subjects=none) %}
 <form class="filters" data-filters hidden>
   {% if subjects %}
-  <label class="wide">Słowa z wymagań egzaminacyjnych<input type="search" name="q" placeholder="np. zasada zachowania energii"></label>
+  <label class="wide">Słowa z wymagań egzaminacyjnych<input type="search" name="q" placeholder="np. logarytm albo zasada zachowania energii"></label>
+  <label>Przedmiot<select name="subject"><option value="">Wszystkie</option>{% for s in subjects %}<option value="{{ s.taxonomy.subject }}">{{ s.taxonomy.name }}</option>{% endfor %}</select></label>
   <label>Dział lub zagadnienie<select name="topic"><option value="">Wszystkie</option>
-  {% for s in subjects %}{% for area in s.taxonomy.topics %}{% if s.tasks_in(area.id) %}
+  {% for s in subjects %}<optgroup label="{{ s.taxonomy.name }}">{% for area in s.taxonomy.topics %}{% if s.tasks_in(area.id) %}
     <option value="{{ area.id }}">{{ area.name }}</option>
     {% for leaf in area.children %}{% if s.tasks_in(leaf.id) %}<option value="{{ leaf.id }}">&nbsp;&nbsp;{{ leaf.name }}</option>{% endif %}{% endfor %}
-  {% endif %}{% endfor %}{% endfor %}
+  {% endif %}{% endfor %}</optgroup>{% endfor %}
   </select></label>
   {% endif %}
   <label>Od roku<select name="from"><option value="">Dowolny</option>{% for y in range(totals.year_to, totals.year_from - 1, -1) %}<option>{{ y }}</option>{% endfor %}</select></label>

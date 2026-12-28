@@ -1,0 +1,273 @@
+{
+  "id": "mathematics-2008-main-f2005-basic",
+  "subject": "mathematics",
+  "year": 2008,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MMA-P1_1P-082",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19690/3f1245b8c00de6a940102bca61f118f54fe0e882344963722b07de64be7f7053",
+      "sha256": "bc0c6c59d02876b5d1071efdbe7e959b2c5d535f80f7d91a3a15120f8886903a",
+      "pages": 19
+    },
+    {
+      "kind": "solutions",
+      "url": "https://egzaminy.gov.pl/pliki/19693/02939d32c441e7ba98280fbbd33e5f897f4052e2a4b5f32e6c3aa9261a7bf2d5",
+      "sha256": "489c328e34c7bc855a3a5af1b0af025b220a9cf694e7625939484e25eced805a",
+      "pages": 15
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2008-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "function-properties",
+          "linear-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations",
+          "polygons"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "powers-roots",
+          "linear-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "percentages"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 7,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sequence-properties",
+          "arithmetic-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polygons",
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 5,
+        "paper_page": 13,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 3,
+        "paper_page": 14,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "function-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-angles",
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 4,
+        "paper_page": 18,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

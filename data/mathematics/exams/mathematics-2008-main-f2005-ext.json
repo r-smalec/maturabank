@@ -1,0 +1,275 @@
+{
+  "id": "mathematics-2008-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2008,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-082",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19691/a3e8af17dc059d513061fd951900de459e57bcce55883af21d9c5bdec5051f77",
+      "sha256": "7b7730068e7e051fc58e0b33fb19dab6c7a4cf544221be7d47ea43203dfd9bec",
+      "pages": 18
+    },
+    {
+      "kind": "solutions",
+      "url": "https://egzaminy.gov.pl/pliki/19692/a74ddb73f1d9dba29b6b0f8dc2f5e0d700d6bf3ccf7b058253d6e43724e6701b",
+      "sha256": "2a4019d9cdb982ce0a7ec7a7e469514ad9fca2636f7881390336256a923fcc76",
+      "pages": 16
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2008-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 5,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 7,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value",
+          "parametric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 4,
+        "paper_page": 9,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions",
+          "segments"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "vectors-transformations",
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "exponential-functions",
+          "quadratic-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 13,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability",
+          "combinatorics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 14,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2008-main-f2005-ext-12",
+      "official": {
+        "number": "12",
+        "points": 4,
+        "paper_page": 16,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "triangles",
+          "sine-cosine-law"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # MaturaBank – Otwarty Bank Zadań Maturalnych
 
-MaturaBank porządkuje zadania z oficjalnych arkuszy maturalnych według tematów. Wybierasz zagadnienie, na przykład dynamikę albo optykę geometryczną, i dostajesz listę zadań z odnośnikami do właściwej strony arkusza i zasad oceniania.
+MaturaBank porządkuje zadania z oficjalnych arkuszy maturalnych według tematów. Wybierasz zagadnienie, na przykład dynamikę albo ciąg arytmetyczny, i dostajesz listę zadań z odnośnikami do właściwej strony arkusza i zasad oceniania.
 
 Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
 
@@ -11,14 +11,14 @@ Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
 <!-- Liczby sprawdza test tests/test_docs.py -->
 | | |
 |---|---|
-| Przedmioty | fizyka (poziom rozszerzony, do 2014 roku także podstawowy) |
-| Zadania | 955 |
-| Arkusze | 32 (termin główny, formuły 2005, 2015 i 2023) |
+| Przedmioty | matematyka (oba poziomy) i fizyka (poziom rozszerzony, do 2014 roku także podstawowy) |
+| Zadania | 1963 |
+| Arkusze | 78 (termin główny, formuły 2005, 2015 i 2023) |
 | Lata | 2005–2026 |
-| Uzgodnione automatycznie w dwóch dokumentach | 799 |
+| Uzgodnione automatycznie w dwóch dokumentach | 1739 |
 | Sprawdzone przez człowieka | 0 |
 
-Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych stronach, które pozwalają na pobieranie. Nie ma jeszcze terminów dodatkowych ani innych przedmiotów. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
+Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych stronach, które pozwalają na pobieranie. Nie ma jeszcze terminów dodatkowych ani innych przedmiotów. W matematyce jest 1008 zadań, a w fizyce 955. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
 
 ## Do czego się przydaje
 
@@ -28,8 +28,8 @@ Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych st
 
 ## Jak szukać zadań
 
-1. Wejdź w dział na stronie głównej albo wpisz w wyszukiwarce słowo, na przykład „soczewka”.
-2. Zawęź wyniki według roku, formuły, poziomu i liczby punktów.
+1. Wejdź w dział na stronie głównej albo wpisz w wyszukiwarce słowo, na przykład „soczewka” albo „logarytm”.
+2. Zawęź wyniki według przedmiotu, roku, formuły, poziomu i liczby punktów.
 3. Zaznacz zadania, a potem otwórz „Zestaw”, żeby ustalić kolejność, wydrukować lub udostępnić listę.
 
 ## Skąd są dane
@@ -55,9 +55,9 @@ pip install -e ".[dev]"
 | Polecenie | Działanie |
 |---|---|
 | `maturabank search --topic dynamika --year-from 2023` | wyszukuje zadania, wynik w Markdown lub JSON (`--format json`) |
-| `maturabank stats` | pokazuje statystyki |
+| `maturabank stats` | pokazuje statystyki każdego przedmiotu |
 | `maturabank validate` | sprawdza dane |
-| `maturabank ingest` | pobiera PDF-y i odtwarza dane, zachowując poprawki ręczne |
+| `maturabank ingest` | pobiera PDF-y i odtwarza dane, zachowując poprawki ręczne (jeden przedmiot: `maturabank --subject mathematics ingest`) |
 | `maturabank schema` | zapisuje JSON Schema w `schemas/` |
 | `maturabank site` | generuje stronę w `dist/` |
 | `pytest` | uruchamia testy |

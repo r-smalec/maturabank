@@ -1,0 +1,252 @@
+{
+  "id": "mathematics-2014-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2014,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-142",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19973/d3486e902f178b2bb372ed490ae6c3b22fc9b78b0b010c6568aa26995b8d5a3c",
+      "sha256": "985e41346192253bccf852851f1911fae2e89ad0fb88deb472ba1b268fc27c85",
+      "pages": 19
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19974/42a65ec291baada8c20ca357a4f807f92f9560e3dcfe73c53400790b63b7b960",
+      "sha256": "f57b68f868655372d7a4f4bb342b93c1180706cd4f7d5a48b820729f1009d7ff",
+      "pages": 38
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2014-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value",
+          "function-properties"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 6,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "parametric-equations",
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": "Arkusz podaje maksymalnie 4 pkt, a nagłówek zadania w zasadach oceniania 1 pkt. Przyjęto punktację z arkusza."
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circles",
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 21,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometry-proofs",
+          "circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 6,
+        "paper_page": 12,
+        "scoring_page": 22,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 13,
+        "scoring_page": 24,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 6,
+        "paper_page": 14,
+        "scoring_page": 26,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 32,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "parametric-equations",
+          "polynomial-rational-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2014-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 4,
+        "paper_page": 18,
+        "scoring_page": 35,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

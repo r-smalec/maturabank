@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 from pathlib import Path
 
 from .classify import classify
@@ -20,6 +21,7 @@ from .models import (
     Taxonomy,
     VerificationStatus,
 )
+from .requirements_math import extract_requirements
 from .store import DATA, ROOT, load_sources, write_json
 
 CACHE = ROOT / ".cache" / "pdf"
@@ -38,13 +40,15 @@ def pdf_paths(subject: str, source: Source) -> tuple[Path, Path]:
 
 
 def on_cover(code: str, cover: str) -> bool:
-    """The 2014 covers have a broken text layer that splits the code before the last hyphen."""
+    """The 2014 covers have a broken text layer that splits the code or drops its first letter."""
     stem, _, session = code.rpartition("-")
-    return code in cover or (stem in cover and f"-{session}" in cover)
+    # Mathematics: "MA-P1_1P-1", with the rest of the session number elsewhere on the page.
+    broken = rf"-({session}|{session[0]})(?!\d)"
+    return code in cover or (stem[1:] in cover and re.search(broken, cover) is not None)
 
 
 def read_tasks(
-    source: Source, paper: list[str], answers: list[str]
+    subject: str, source: Source, paper: list[str], answers: list[str]
 ) -> tuple[dict[str, ExtractedTask], dict[str, ExtractedTask | None]]:
     """Tasks on the paper and their counterparts in the answer document."""
     if source.formula != "2005":
@@ -52,6 +56,9 @@ def read_tasks(
         in_guide = {t.number: t for t in extract_tasks(answers)}
         if on_paper.keys() != in_guide.keys():
             raise ValueError(f"tasks differ: {on_paper.keys() ^ in_guide.keys()}")
+        if subject == "mathematics":
+            for number, requirements in extract_requirements(answers).items():
+                in_guide[number].requirements = requirements
         return on_paper, in_guide
     on_paper = {t.number: ExtractedTask(t.number, t.points, t.page) for t in extract_paper(paper)}
     first, last = source.answers_pages or (1, len(answers))
@@ -72,7 +79,7 @@ def build_exam(
     paper_pages, scoring_pages = read_pages(paper_pdf), read_pages(scoring_pdf)
     if not on_cover(source.paper_code, paper_pages[0]):
         raise ValueError(f"{paper_pdf.name}: cover does not mention {source.paper_code}")
-    paper, scoring = read_tasks(source, paper_pages, scoring_pages)
+    paper, scoring = read_tasks(subject, source, paper_pages, scoring_pages)
 
     eid = exam_id(subject, source)
     topics = classify({n: t.requirements if t else [] for n, t in scoring.items()}, taxonomy)

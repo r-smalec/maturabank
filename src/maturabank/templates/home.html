@@ -6,7 +6,7 @@
   <p class="lead">Znajdź zadania z oficjalnych arkuszy CKE według działu, roku i punktacji. Od razu z zasadami oceniania.</p>
   <form action="{{ url('/wyszukiwarka/') }}" class="search">
     <label for="q">Czego szukasz?</label>
-    <div><input id="q" type="search" name="q" placeholder="np. prawo Kirchhoffa, soczewka, rozpad"><button>Szukaj</button></div>
+    <div><input id="q" type="search" name="q" placeholder="np. logarytm, stereometria, soczewka"><button>Szukaj</button></div>
   </form>
 </section>
 {% for s in subjects %}
@@ -29,6 +29,6 @@
     <div><dt>uzgodnione automatycznie w dwóch dokumentach</dt><dd>{{ totals.cross_checked }}</dd></div>
     <div><dt>sprawdzone przez człowieka</dt><dd>{{ totals.human_verified }}</dd></div>
   </dl>
-  <p>Na razie baza obejmuje fizykę, wyłącznie z majowego terminu głównego. Poziom podstawowy dotyczy lat do 2014. Brakujące lata wymienia strona <a href="{{ url('/arkusze/') }}">Arkusze</a>. Terminy dodatkowe i kolejne przedmioty będą dochodzić stopniowo.</p>
+  <p>Baza obejmuje wyłącznie majowy termin główny. Matematyka jest na obu poziomach, a fizyka na podstawowym tylko do 2014 roku. Brakujące lata wymienia strona <a href="{{ url('/arkusze/') }}">Arkusze</a>. Terminy dodatkowe i kolejne przedmioty będą dochodzić stopniowo.</p>
 </section>
 {% endblock %}

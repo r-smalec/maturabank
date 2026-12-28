@@ -1,0 +1,211 @@
+{
+  "id": "mathematics-2005-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2005,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1A1P-052",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19562/ab9e579890b892ca36448f57cc5705450dcc50780b5eaff421b8235a45645a27",
+      "sha256": "2462ec434f677591d7140388ccc091483c65c855e8a2b3a0d9fa08f9dfc61b6f",
+      "pages": 15
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19559/6f397988b546344ce6c4170fcf0e77facf84f0d6a4bbe5c0e30b76aae6936b02",
+      "sha256": "495c982e813c5dc04167b7cd73f5760a60efdca9d3b405a283f63519feb39041",
+      "pages": 3
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2005-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 3,
+        "paper_page": 2,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "exponential-functions",
+          "polynomial-rational-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-12",
+      "official": {
+        "number": "12",
+        "points": 4,
+        "paper_page": 3,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-13",
+      "official": {
+        "number": "13",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-14",
+      "official": {
+        "number": "14",
+        "points": 5,
+        "paper_page": 5,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sequence-limits",
+          "arithmetic-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-15",
+      "official": {
+        "number": "15",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "vectors-transformations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-16",
+      "official": {
+        "number": "16",
+        "points": 5,
+        "paper_page": 8,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-17",
+      "official": {
+        "number": "17",
+        "points": 7,
+        "paper_page": 9,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "powers-roots"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-18",
+      "official": {
+        "number": "18",
+        "points": 8,
+        "paper_page": 10,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "equation-systems",
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2005-main-f2005-ext-19",
+      "official": {
+        "number": "19",
+        "points": 10,
+        "paper_page": 12,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "parametric-equations",
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

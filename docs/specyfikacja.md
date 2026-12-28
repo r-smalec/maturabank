@@ -52,7 +52,7 @@ Statyczne pliki JSON na GitHub Pages: wszystkie zadania, podział na działy i a
 | 3 | Data w JSON, typ, trudność, filtry | każda trudność ma źródło, a typ sprawdzono na próbce 50 zadań |
 | 4 | Serwer MCP | asystent wyszukuje zadania i podaje poprawne odnośniki |
 | 5 | Fizyka 2005–2014 (gotowe bez 2006) i terminy dodatkowe | punkty w każdym arkuszu się sumują, braki są wypisane |
-| 6 | Matematyka | działa bez zmian w kodzie zależnych od przedmiotu |
+| 6 | Matematyka, termin główny 2005–2026 (gotowe bez 2006) | punkty w każdym arkuszu się sumują, strona nie zależy od przedmiotu |
 
 ## 7. Poza zakresem
 Treść i rozwiązania zadań, konta użytkowników, reklamy, śledzenie, symulacje i prowadzenie lekcji. Tym zajmuje się osobny asystent, który korzysta z bazy.

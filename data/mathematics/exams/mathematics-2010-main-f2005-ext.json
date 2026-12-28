@@ -1,0 +1,252 @@
+{
+  "id": "mathematics-2010-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2010,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-102",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-R1-1P-102.pdf",
+      "sha256": "bc8385ee62c4bf9864f6c178ba11578f4af54bbade0ac68db51a0aa0875c9905",
+      "pages": 26
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MMA-R1-1P-102kp.pdf",
+      "sha256": "d320326dc6362395654a1db990b4ce64bd39c61c88f18c78eae4595e1e7ef382",
+      "pages": 19
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2010-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "quadratic-functions",
+          "optimization"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 4,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 5,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "parametric-equations",
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 6,
+        "paper_page": 14,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "lines"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 5,
+        "paper_page": 16,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "function-properties",
+          "algebraic-expressions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 18,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "geometry-proofs"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 20,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2010-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 22,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures",
+          "solid-angles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

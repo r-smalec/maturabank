@@ -1,0 +1,271 @@
+{
+  "id": "mathematics-2013-main-f2005-ext",
+  "subject": "mathematics",
+  "year": 2013,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MMA-R1_1P-132",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19841/f19f8f7d606c125bbe012caf29bb70f223d5d35e449fb57a6cbec8cd5ef91222",
+      "sha256": "e70619ad92107e4898994710cb0a188ff18d98e46dbcb96634cf5b8606a375a6",
+      "pages": 20
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19842/5a2651ec498e5546ecab3eaca0bfc5f60b6320e749f12fad8fc7081aa879177e",
+      "sha256": "c5da157f58daf11e95edaa6180d94b13fc56e1d89c752e4e5beea1691a71fd0f",
+      "pages": 35
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2013-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 4,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "absolute-value"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 4,
+        "paper_page": 3,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circles",
+          "geometry-proofs"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 3,
+        "paper_page": 4,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "combinatorics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 4,
+        "paper_page": 6,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 5,
+        "paper_page": 7,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "arithmetic-sequences",
+          "geometric-sequences"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 6,
+        "paper_page": 8,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "parametric-equations",
+          "quadratic-equations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "analytic-circles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 22,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "polynomials"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 5,
+        "paper_page": 13,
+        "scoring_page": 23,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sine-cosine-law",
+          "triangles"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 27,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solid-measures"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 4,
+        "paper_page": 16,
+        "scoring_page": 32,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "classical-probability"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2013-main-f2005-ext-12",
+      "official": {
+        "number": "12",
+        "points": 3,
+        "paper_page": 18,
+        "scoring_page": 33,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "exponential-functions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

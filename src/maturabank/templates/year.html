@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% import "macros.html" as m with context %}
 {% block main %}
-<h1>Matura {{ year }} – arkusze i zadania z fizyki</h1>
+<h1>Matura {{ year }} – arkusze i zadania z {{ names }}</h1>
 {% for s, e in exams %}
 <section>
-<h2>Formuła {{ e.formula }}, {{ LEVELS[e.level] }}</h2>
+<h2>{{ s.taxonomy.name }}, formuła {{ e.formula }}, {{ LEVELS[e.level] }}</h2>
 <p>{{ tasks_label(e.tasks|length) }}, razem {{ points_label(e.total_points) }}. Kod arkusza: {{ e.paper_code }}.</p>
 <p class="actions">{% for d in e.documents %}<a class="button{{ '' if loop.first else ' second' }}" href="{{ d.url }}">{{ 'Otwórz arkusz' if d.kind == 'paper' else answers_label(e) }}</a> {% endfor %}</p>
 <table class="tasks">{{ m.head() }}<tbody>{% for t in e.tasks %}{{ m.row(s, e, t, false) }}{% endfor %}</tbody></table>

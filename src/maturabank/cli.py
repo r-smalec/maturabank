@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .export import to_markdown
 from .models import Exam, Taxonomy
-from .store import ROOT, load_subject, write_json
+from .store import DATA, ROOT, load_all, load_subject, write_json
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -15,7 +15,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="maturabank", description="Otwarty bank zadań maturalnych"
     )
-    parser.add_argument("--subject", default="physics")
+    parser.add_argument("--subject", help="np. physics; domyślnie wszystkie przedmioty")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("ingest", help="pobierz PDF-y i zbuduj dane JSON")
     commands.add_parser("validate", help="sprawdź wszystkie dane")
@@ -36,7 +36,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "ingest":
         from .pipeline import run
 
-        for exam in run(args.subject):
+        names = (
+            [args.subject] if args.subject else [p.parent.name for p in DATA.glob("*/sources.json")]
+        )
+        for exam in (exam for name in names for exam in run(name)):
             print(f"{exam.id}: {len(exam.tasks)} zadań")
         return 0
     if args.command == "schema":
@@ -45,16 +48,17 @@ def main(argv: list[str] | None = None) -> int:
             write_json(path, model.model_json_schema())
         return 0
 
-    subject = load_subject(args.subject)
+    subjects = [load_subject(args.subject)] if args.subject else load_all()
     if args.command in ("validate", "stats"):
-        print(json.dumps(subject.stats(), indent=2))
+        print(json.dumps({s.taxonomy.subject: s.stats() for s in subjects}, indent=2))
     elif args.command == "search":
-        rows = list(subject.tasks())
+        topics = {t.id: t for s in subjects for t in s.topics.values()}
+        rows = [row for s in subjects for row in s.tasks()]
         if args.topic:
-            ids = [t.id for t in subject.topics.values() if args.topic in (t.id, t.slug)]
+            ids = {t.id for t in topics.values() if args.topic in (t.id, t.slug)}
             if not ids:
                 parser.error(f"nieznane zagadnienie: {args.topic}")
-            rows = subject.tasks_in(ids[0])
+            rows = [row for s in subjects for i in ids & s.topics.keys() for row in s.tasks_in(i)]
         rows = [
             (e, t)
             for e, t in rows
@@ -67,9 +71,10 @@ def main(argv: list[str] | None = None) -> int:
             payload = [{"exam": e.id, **t.model_dump(mode="json")} for e, t in rows]
             print(json.dumps(payload, ensure_ascii=False, indent=2))
         else:
-            print(to_markdown(rows, {t.id: t.name for t in subject.topics.values()}), end="")
+            names = {s.taxonomy.subject: s.taxonomy.name for s in subjects}
+            print(to_markdown(rows, {t.id: t.name for t in topics.values()}, names), end="")
     elif args.command == "site":
         from .site import build
 
-        print(f"{build([subject], args.out)} stron -> {args.out}")
+        print(f"{build(subjects, args.out)} stron -> {args.out}")
     return 0

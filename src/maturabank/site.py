@@ -65,6 +65,21 @@ def number_key(number: str) -> list[int]:
     return [int(part) for part in number.split(".")]
 
 
+def summary(subjects: list[Subject]) -> dict[str, int]:
+    """Totals for the whole bank."""
+    stats = [s.stats() for s in subjects]
+    return {
+        "tasks": sum(s["tasks"] for s in stats),
+        "exams": sum(s["exams"] for s in stats),
+        "subjects": len(stats),
+        "max_points": max(t.official.points for s in subjects for _, t in s.tasks()),
+        "year_from": min(s["year_from"] for s in stats),
+        "year_to": max(s["year_to"] for s in stats),
+        "cross_checked": sum(s["cross_checked"] for s in stats),
+        "human_verified": sum(s["human_verified"] for s in stats),
+    }
+
+
 class Site:
     def __init__(self, subjects: list[Subject], out: Path, config: Config) -> None:
         self.subjects, self.out, self.config = subjects, out, config
@@ -84,6 +99,7 @@ class Site:
             answers_label=answers_label,
             host=lambda url: urlsplit(str(url)).netloc,
             LEVELS=LEVELS,
+            nav=[(s.taxonomy.name, f"/{s.taxonomy.slug}/") for s in subjects],
             plural=plural,
             tasks_label=lambda n: plural(n, "zadanie", "zadania", "zadań"),
             points_label=lambda n: plural(n, "punkt", "punkty", "punktów"),
@@ -177,6 +193,7 @@ class Site:
         return {
             "id": task.id,
             "subject": subject.taxonomy.subject,
+            "subject_name": subject.taxonomy.name,
             "year": exam.year,
             "formula": exam.formula,
             "level": exam.level,
@@ -194,17 +211,7 @@ class Site:
         }
 
     def build(self) -> int:
-        stats = [s.stats() for s in self.subjects]
-        totals = {
-            "tasks": sum(s["tasks"] for s in stats),
-            "exams": sum(s["exams"] for s in stats),
-            "subjects": len(stats),
-            "max_points": max(t.official.points for s in self.subjects for _, t in s.tasks()),
-            "year_from": min(s["year_from"] for s in stats),
-            "year_to": max(s["year_to"] for s in stats),
-            "cross_checked": sum(s["cross_checked"] for s in stats),
-            "human_verified": sum(s["human_verified"] for s in stats),
-        }
+        totals = summary(self.subjects)
         self.env.globals["totals"] = totals
         self.page(
             "/",
@@ -286,9 +293,7 @@ class Site:
         if topics:
             area = subject.parents[topics[0].id]
             crumbs += [(t.name, self.topic_path(subject, t)) for t in (area, topics[0])]
-        name = f"Zadanie {task.official.number}, matura {exam.year}"
-        if exam.level == "basic":
-            name += ", poziom podstawowy"
+        name = f"Zadanie {task.official.number}, matura {exam.year}, {LEVELS[exam.level]}"
         crumbs.append((name, self.task_path(task)))
         related = []
         if topics:
@@ -330,29 +335,34 @@ class Site:
     def exam_pages(self) -> None:
         exams = [(s, e) for s in self.subjects for e in s.exams]
         years = sorted({e.year for _, e in exams}, reverse=True)
-        missing = sorted(set(range(years[-1], years[0])) - set(years))
+        names = " i ".join(s.taxonomy.name_genitive for s in self.subjects)
+        missing = {
+            s.taxonomy.name: sorted(set(range(years[-1], years[0])) - {e.year for e in s.exams})
+            for s in self.subjects
+        }
         root = [("MaturaBank", "/"), ("Arkusze", "/arkusze/")]
         self.page(
             "/arkusze/",
             "exams.html",
-            title="Arkusze maturalne z fizyki i zasady oceniania | MaturaBank",
+            title=f"Arkusze maturalne z {names}, zasady oceniania | MaturaBank",
             description=f"Oficjalne arkusze maturalne z lat {years[-1]}–{years[0]} wraz z zasadami "
             "oceniania i spisem zadań według tematów.",
             crumbs=root,
             schema={"@type": "CollectionPage", "name": "Arkusze maturalne"},
-            exams=exams,
+            subjects=self.subjects,
             missing=missing,
         )
         for year in years:
             self.page(
                 f"/arkusze/{year}/",
                 "year.html",
-                title=f"Matura {year} – arkusze i zadania z fizyki | MaturaBank",
+                title=f"Matura {year} – arkusze i zadania z {names} | MaturaBank",
                 description=f"Arkusze maturalne z {year} roku: wszystkie zadania z punktacją "
                 "i zagadnieniami, odnośniki do CKE i zasad oceniania.",
                 crumbs=[*root, (str(year), f"/arkusze/{year}/")],
                 schema={"@type": "CollectionPage", "name": f"Matura {year}"},
                 year=year,
+                names=names,
                 exams=[(s, e) for s, e in exams if e.year == year],
             )
 
@@ -374,7 +384,10 @@ class Site:
             "Wyszukaj zadania maturalne według działu, zagadnienia, roku, formuły, punktacji "
             "i wymagań podstawy programowej.",
             subjects=self.subjects,
-            all_tasks=[(s, e, t) for s in self.subjects for e, t in s.tasks()],
+            all_tasks=sorted(
+                ((s, e, t) for s in self.subjects for e, t in s.tasks()),
+                key=lambda row: -row[1].year,
+            ),
         )
         simple(
             "zestaw",
@@ -396,6 +409,7 @@ class Site:
             "Dane dla programistów i systemów AI",
             "Otwarte dane o zadaniach maturalnych w formacie JSON: struktura, pliki do pobrania "
             "i zasady cytowania źródeł.",
+            subjects=self.subjects,
         )
         self.page(
             "/404.html",

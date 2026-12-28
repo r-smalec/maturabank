@@ -1,0 +1,429 @@
+{
+  "id": "mathematics-2023-main-f2023-ext",
+  "subject": "mathematics",
+  "year": 2023,
+  "session": "main",
+  "cover_date": "2023-05-12",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MMAP-R0-100-2305",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/6806/c9612b6a91b61a23d8fef81f53a17e8b3ca82d84e04e351d563a73ccaf595660",
+      "sha256": "24ec13fea77323841a8538e85b816c7ee36199e64f5f756e30340489864ec207",
+      "pages": 28
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/6807/1a85f968b3c36f0f2a390cf11cfaa3b49b29d98ae0a99b00d6fc26f0dfd2ea50",
+      "sha256": "b8fecd4d23811033e0dff6c532a405f04ece0ccc469a6d60412e353f1bbdbd2b",
+      "pages": 49
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mathematics-2023-main-f2023-ext-1",
+      "official": {
+        "number": "1",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": [
+          {
+            "code": "V.13",
+            "stage": "basic",
+            "text": "posługuje się funkcjami wykładniczą i logarytmiczną, w tym ich wykresami, do opisu i interpretacji zagadnień związanych z zastosowaniami praktycznymi"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "exponential-functions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-2",
+      "official": {
+        "number": "2",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "XII.R2",
+            "stage": "extended",
+            "text": "stosuje schemat Bernoullego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "conditional-probability"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-3",
+      "official": {
+        "number": "3",
+        "points": 3,
+        "paper_page": 6,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "XIII.R2",
+            "stage": "extended",
+            "text": "stosuje definicję pochodnej funkcji, podaje interpretację geometryczną pochodnej"
+          },
+          {
+            "code": "XIII.R3",
+            "stage": "extended",
+            "text": "oblicza pochodną funkcji potęgowej o wykładniku rzeczywistym oraz oblicza pochodną, korzystając z twierdzeń o pochodnej sumy, różnicy, iloczynu i ilorazu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 7,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "II.R3",
+            "stage": "extended",
+            "text": "korzysta ze wzorów na: (a+ b)³, (a−b)³, a³ + b³ i a³ −b³"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-5",
+      "official": {
+        "number": "5",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "VIII.R3",
+            "stage": "extended",
+            "text": "przeprowadza dowody geometryczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "geometry-proofs"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-6",
+      "official": {
+        "number": "6",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "VII.R6",
+            "stage": "extended",
+            "text": "rozwiązuje równania trygonometryczne o stopniu trudności nie większym niż w przykładzie 4 cos 2xcos 5x = 2 cos 7x+ 1"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-7",
+      "official": {
+        "number": "7",
+        "points": 4,
+        "paper_page": 11,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "X.1",
+            "stage": "basic",
+            "text": "rozpoznaje wzajemne położenie prostych w przestrzeni, w szczególności proste prostopadłe nieprzecinające się"
+          },
+          {
+            "code": "X.R5",
+            "stage": "extended",
+            "text": "wyznacza przekroje sześcianu [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solid-angles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-8",
+      "official": {
+        "number": "8",
+        "points": 4,
+        "paper_page": 12,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "VIII.R1",
+            "stage": "extended",
+            "text": "stosuje własności czworokątów wpisanych w okrąg i opisanych na okręgu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-9",
+      "official": {
+        "number": "9",
+        "points": 4,
+        "paper_page": 14,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "II.1",
+            "stage": "basic",
+            "text": "stosuje wzory skróconego mnożenia na: (a+ b)², (a−b)², a² −b²"
+          },
+          {
+            "code": "III.R4",
+            "stage": "extended",
+            "text": "rozwiązuje równania i nierówności z wartością bezwzględną, o stopniu trudności nie większym niż: 2|x+ 3| + 3|x−1| = 13, |x+ 2| + 2|x−3| < 11"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "algebraic-expressions",
+          "absolute-value"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-10",
+      "official": {
+        "number": "10",
+        "points": 4,
+        "paper_page": 16,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "VI.R2",
+            "stage": "extended",
+            "text": "rozpoznaje zbieżne szeregi geometryczne i oblicza ich sumę"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sequence-limits"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-11",
+      "official": {
+        "number": "11",
+        "points": 5,
+        "paper_page": 18,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "III.R3",
+            "stage": "extended",
+            "text": "stosuje wzory Viète’a dla równań kwadratowych"
+          },
+          {
+            "code": "III.R5",
+            "stage": "extended",
+            "text": "analizuje równania i nierówności liniowe z parametrami oraz równania i nierówności kwadratowe z parametrami, w szczególności wyznacza liczbę rozwiązań w zależności od parametrów, podaje warunki, przy których rozwiązania mają żądaną własność, i wyznacza rozwiązania w zależności od parametrów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "quadratic-equations",
+          "parametric-equations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 2,
+        "paper_page": 20,
+        "scoring_page": 40,
+        "requirements": [
+          {
+            "code": "I.R1",
+            "stage": "extended",
+            "text": "stosuje wzór na zamianę podstawy logarytmu"
+          },
+          {
+            "code": "I.9",
+            "stage": "basic",
+            "text": "stosuje związek logarytmowania z potęgowaniem, posługuje się wzorami na logarytm iloczynu, logarytm ilorazu i logarytm potęgi"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "logarithms"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 4,
+        "paper_page": 21,
+        "scoring_page": 41,
+        "requirements": [
+          {
+            "code": "XIII.R3",
+            "stage": "extended",
+            "text": "oblicza pochodną funkcji potęgowej o wykładniku rzeczywistym oraz oblicza pochodną, korzystając z twierdzeń o pochodnej sumy, różnicy, iloczynu i ilorazu"
+          },
+          {
+            "code": "XIII.R4",
+            "stage": "extended",
+            "text": "stosuje pochodną do badania monotoniczności funkcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "derivatives"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "mathematics-2023-main-f2023-ext-13",
+      "official": {
+        "number": "13",
+        "points": 6,
+        "paper_page": 22,
+        "scoring_page": 43,
+        "requirements": [
+          {
+            "code": "VII.R5",
+            "stage": "extended",
+            "text": "korzysta ze wzorów na sinus, cosinus i tangens sumy i różnicy kątów, a także na funkcje trygonometryczne kątów podwojonych"
+          },
+          {
+            "code": "IX.R3",
+            "stage": "extended",
+            "text": "znajduje punkty wspólne prostej i okręgu oraz prostej i paraboli będącej wykresem funkcji kwadratowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "trigonometric-functions",
+          "analytic-circles"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}
