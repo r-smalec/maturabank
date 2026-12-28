@@ -1,0 +1,456 @@
+{
+  "subject": "chemistry",
+  "slug": "chemia",
+  "name": "Chemia",
+  "name_genitive": "chemii",
+  "description": "Zadania z oficjalnych arkuszy maturalnych z chemii, uporządkowane według działów i zagadnień.",
+  "transversal_patterns": [
+    "przetwarza informacje z różnorodnych"
+  ],
+  "topics": [
+    {
+      "id": "atomic-structure-bonding",
+      "slug": "budowa-atomu-i-wiazania",
+      "name": "Budowa atomu i wiązania chemiczne",
+      "description": "Jądro i elektrony, układ okresowy, izotopy, wiązania oraz kształt cząsteczek.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "isotopes-radioactivity",
+          "slug": "izotopy-i-promieniotworczosc",
+          "name": "Izotopy i przemiany promieniotwórcze",
+          "description": "Skład jądra atomowego, izotopy, średnia masa atomowa, rozpady promieniotwórcze i reakcje jądrowe.",
+          "related": [
+            "electron-configuration"
+          ],
+          "patterns": [
+            "izotop",
+            "promieniotwórcz",
+            "reakcji jądrowych",
+            "protonów i neutronów",
+            "cząstek elementarnych"
+          ]
+        },
+        {
+          "id": "electron-configuration",
+          "slug": "konfiguracja-elektronowa-i-uklad-okresowy",
+          "name": "Konfiguracja elektronowa i układ okresowy",
+          "description": "Powłoki, podpowłoki i orbitale, liczby kwantowe, bloki konfiguracyjne oraz związek budowy atomu z położeniem pierwiastka w układzie okresowym.",
+          "related": [
+            "chemical-bonds",
+            "isotopes-radioactivity"
+          ],
+          "patterns": [
+            "^(Struktura|Budowa) atomu",
+            "^Wewnętrzna budowa.*(podobieństw|układ okres|układu okres)"
+          ]
+        },
+        {
+          "id": "molecular-geometry",
+          "slug": "hybrydyzacja-i-ksztalt-czasteczek",
+          "name": "Hybrydyzacja i kształt cząsteczek",
+          "description": "Typ hybrydyzacji orbitali, metoda VSEPR i budowa przestrzenna cząsteczek oraz jonów.",
+          "related": [
+            "chemical-bonds"
+          ],
+          "patterns": [
+            "hybrydyz",
+            "zhybrydyz",
+            "VSEPR"
+          ]
+        },
+        {
+          "id": "chemical-bonds",
+          "slug": "wiazania-chemiczne",
+          "name": "Wiązania chemiczne",
+          "description": "Wiązania jonowe, kowalencyjne, koordynacyjne i metaliczne, oddziaływania międzycząsteczkowe, wzory elektronowe oraz wpływ wiązań na właściwości substancji.",
+          "related": [
+            "molecular-geometry",
+            "electron-configuration"
+          ],
+          "patterns": [
+            "^Wiązania chemiczne",
+            "^Wewnętrzna budowa.*(wiąza|kowalencyjn)",
+            "alotropi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stoichiometry",
+      "slug": "stechiometria",
+      "name": "Stechiometria",
+      "description": "Mol, wzory związków i obliczenia na podstawie równań reakcji.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "stoichiometric-calculations",
+          "slug": "obliczenia-stechiometryczne",
+          "name": "Równania reakcji i obliczenia stechiometryczne",
+          "description": "Dobór współczynników, interpretacja równania reakcji, masy i objętości reagentów, wydajność reakcji oraz prawa gazowe.",
+          "related": [
+            "mole-formulas",
+            "solutions-concentration"
+          ],
+          "patterns": [
+            "^Atomy, cząsteczki.*: (\\[\\.\\.\\.\\] )?(wykonuje|dokonuje|stosuje do obliczeń)",
+            "^Reakcje chemiczne"
+          ]
+        },
+        {
+          "id": "mole-formulas",
+          "slug": "mol-i-wzory-zwiazkow",
+          "name": "Mol i wzory związków chemicznych",
+          "description": "Pojęcie mola, masa molowa, skład procentowy oraz ustalanie wzoru empirycznego i rzeczywistego.",
+          "related": [
+            "stoichiometric-calculations"
+          ],
+          "patterns": [
+            "^Atomy, cząsteczki",
+            "^Wewnętrzna budowa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energetics-kinetics-equilibrium",
+      "slug": "energetyka-kinetyka-i-rownowaga",
+      "name": "Energetyka, kinetyka i równowaga",
+      "description": "Efekty energetyczne, szybkość reakcji i stan równowagi chemicznej.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "thermochemistry",
+          "slug": "energetyka-reakcji",
+          "name": "Energetyka reakcji chemicznych",
+          "description": "Reakcje egzo- i endoenergetyczne, entalpia i prawo Hessa.",
+          "related": [
+            "reaction-kinetics",
+            "chemical-equilibrium"
+          ],
+          "patterns": [
+            "^Kinetyka.*(ΔH|egzoenerget|efektu? energetyczn|entalpi)"
+          ]
+        },
+        {
+          "id": "chemical-equilibrium",
+          "slug": "rownowaga-chemiczna",
+          "name": "Równowaga chemiczna",
+          "description": "Stała równowagi, stężenia równowagowe i reguła przekory.",
+          "related": [
+            "reaction-kinetics",
+            "acid-base-strength"
+          ],
+          "patterns": [
+            "^Kinetyka.*(równowag|regu[łl][ęy])"
+          ]
+        },
+        {
+          "id": "reaction-kinetics",
+          "slug": "szybkosc-reakcji",
+          "name": "Szybkość reakcji chemicznych",
+          "description": "Szybkość reakcji, równanie kinetyczne, katalizatory i czynniki wpływające na przebieg reakcji.",
+          "related": [
+            "chemical-equilibrium",
+            "thermochemistry"
+          ],
+          "patterns": [
+            "^Kinetyka.*(szybkoś|kataliz|aktywacji|stężeń reagentów)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aqueous-solutions",
+      "slug": "roztwory",
+      "name": "Roztwory i reakcje w roztworach wodnych",
+      "description": "Stężenia, rozpuszczalność, dysocjacja, pH i reakcje jonowe.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "ionic-reactions",
+          "slug": "reakcje-zobojetniania-i-stracania",
+          "name": "Reakcje zobojętniania i strącania osadów",
+          "description": "Równania jonowe, zobojętnianie, strącanie osadów i iloczyn rozpuszczalności.",
+          "related": [
+            "ph-hydrolysis",
+            "inorganic-compounds"
+          ],
+          "patterns": [
+            "^(Roztwory i|Reakcje w).*(zobojętni|osadów|iloczyn rozpuszcz|KS\\b)",
+            "^Sole.*(strąc|trudno|dysocjac)",
+            "^Roztwory i.*: pisze równania reakcji \\[\\.\\.\\.\\] w formie cząst"
+          ]
+        },
+        {
+          "id": "acid-base-strength",
+          "slug": "dysocjacja-i-moc-elektrolitow",
+          "name": "Dysocjacja i moc elektrolitów",
+          "description": "Dysocjacja elektrolityczna, stała i stopień dysocjacji oraz teoria Brønsteda i Lowry’ego.",
+          "related": [
+            "ph-hydrolysis",
+            "chemical-equilibrium"
+          ],
+          "patterns": [
+            "^(Kinetyka|Roztwory|Reakcje w|Kwasy i zasady|Woda).*(stał(a|ej|ych) dysocj|Br[öøo]nsted|moc elektrolit|jako kwasy lub zasady|stop(ień|nia) dysocj|dysocjacj)"
+          ]
+        },
+        {
+          "id": "ph-hydrolysis",
+          "slug": "ph-odczyn-i-hydroliza",
+          "name": "pH, odczyn roztworu i hydroliza",
+          "description": "Obliczanie pH, wskaźniki, odczyn roztworów oraz hydroliza soli.",
+          "related": [
+            "acid-base-strength",
+            "ionic-reactions"
+          ],
+          "patterns": [
+            "^(Kinetyka|Roztwory|Reakcje w|Kwasy i zasady|Woda).*(\\bpH\\b|odczyn|wskaźnik|hydroliz|pKw)"
+          ]
+        },
+        {
+          "id": "solutions-concentration",
+          "slug": "stezenia-i-rozpuszczalnosc",
+          "name": "Stężenia, rozpuszczalność i mieszaniny",
+          "description": "Stężenie procentowe i molowe, rozcieńczanie, krzywe rozpuszczalności oraz rozdzielanie mieszanin.",
+          "related": [
+            "stoichiometric-calculations",
+            "ionic-reactions"
+          ],
+          "patterns": [
+            "^Roztwory.*(obliczenia|rozdziel|różnice|mieszanin)",
+            "^Woda i roztwory",
+            "^Substancje i ich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "redox-electrochemistry",
+      "slug": "utlenianie-redukcja-i-elektrochemia",
+      "name": "Utlenianie, redukcja i elektrochemia",
+      "description": "Reakcje redoks, ogniwa galwaniczne i elektroliza.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "electrochemistry",
+          "slug": "elektrochemia",
+          "name": "Ogniwa i elektroliza",
+          "description": "Szereg elektrochemiczny, potencjały półogniw, SEM, praca ogniw, korozja i elektroliza.",
+          "related": [
+            "oxidation-reduction",
+            "metals"
+          ],
+          "patterns": [
+            "^Elektrochemia",
+            "ogniw",
+            "potencjał"
+          ]
+        },
+        {
+          "id": "oxidation-reduction",
+          "slug": "reakcje-utleniania-i-redukcji",
+          "name": "Reakcje utleniania i redukcji",
+          "description": "Stopnie utlenienia, utleniacz i reduktor oraz bilans elektronowy i jonowo-elektronowy.",
+          "related": [
+            "electrochemistry"
+          ],
+          "patterns": [
+            "^Reakcje utleniania"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inorganic-chemistry",
+      "slug": "chemia-nieorganiczna",
+      "name": "Chemia nieorganiczna",
+      "description": "Metale, niemetale i ich związki.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "inorganic-compounds",
+          "slug": "tlenki-wodorotlenki-kwasy-i-sole",
+          "name": "Tlenki, wodorotlenki, kwasy i sole",
+          "description": "Otrzymywanie, charakter chemiczny i właściwości tlenków, wodorków, wodorotlenków, kwasów, soli i hydratów.",
+          "related": [
+            "ionic-reactions",
+            "metals",
+            "nonmetals"
+          ],
+          "patterns": [
+            "^Systematyka",
+            "^Niemetale.*(tlenk|kwasów|wodork)",
+            "otrzymać (różnymi metodami|\\[\\.\\.\\.\\] (wodorotlenki|sole))",
+            "^Kwasy i zasady",
+            "^Sole",
+            "^Materiały"
+          ]
+        },
+        {
+          "id": "metals",
+          "slug": "metale",
+          "name": "Metale i ich związki",
+          "description": "Właściwości i aktywność metali, reakcje z wodą i kwasami, amfoteryczność oraz związki kompleksowe.",
+          "related": [
+            "electrochemistry",
+            "inorganic-compounds"
+          ],
+          "patterns": [
+            "^Metale"
+          ]
+        },
+        {
+          "id": "nonmetals",
+          "slug": "niemetale",
+          "name": "Niemetale i ich związki",
+          "description": "Właściwości wodoru, tlenu, siarki, azotu, węgla i fluorowców.",
+          "related": [
+            "inorganic-compounds"
+          ],
+          "patterns": [
+            "^Niemetale",
+            "^(?!Węglow).*\\bwodoru\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organic-chemistry",
+      "slug": "chemia-organiczna",
+      "name": "Chemia organiczna",
+      "description": "Węglowodory i ich pochodne oraz związki o znaczeniu biologicznym.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "organic-structure-isomerism",
+          "slug": "budowa-i-izomeria",
+          "name": "Budowa i izomeria związków organicznych",
+          "description": "Wzory i nazwy systematyczne, rzędowość, izomeria konstytucyjna, geometryczna i optyczna oraz typy reakcji.",
+          "related": [
+            "hydrocarbons"
+          ],
+          "patterns": [
+            "^Wstęp do chemii org",
+            "^Węglowodory.*(izomer|rzędowoś|nomenklatur|teorii strukt)"
+          ]
+        },
+        {
+          "id": "hydrocarbons",
+          "slug": "weglowodory",
+          "name": "Węglowodory",
+          "description": "Alkany, alkeny, alkiny i węglowodory aromatyczne, mechanizmy reakcji, polimery oraz paliwa.",
+          "related": [
+            "organic-structure-isomerism",
+            "alcohols-phenols"
+          ],
+          "patterns": [
+            "^Węglowodory",
+            "^Węgiel i",
+            "^Paliwa"
+          ]
+        },
+        {
+          "id": "alcohols-phenols",
+          "slug": "alkohole-i-fenole",
+          "name": "Alkohole i fenole",
+          "description": "Budowa, otrzymywanie i właściwości alkoholi oraz fenoli.",
+          "related": [
+            "aldehydes-ketones",
+            "hydrocarbons"
+          ],
+          "patterns": [
+            "^Hydroksylowe"
+          ]
+        },
+        {
+          "id": "aldehydes-ketones",
+          "slug": "aldehydy-i-ketony",
+          "name": "Aldehydy i ketony",
+          "description": "Budowa związków karbonylowych, ich otrzymywanie, utlenianie i próby Tollensa oraz Trommera.",
+          "related": [
+            "alcohols-phenols",
+            "sugars"
+          ],
+          "patterns": [
+            "^Związki karbonylowe"
+          ]
+        },
+        {
+          "id": "carboxylic-acids",
+          "slug": "kwasy-karboksylowe",
+          "name": "Kwasy karboksylowe",
+          "description": "Budowa, otrzymywanie i właściwości kwasów karboksylowych oraz hydroksykwasów.",
+          "related": [
+            "esters-fats",
+            "aldehydes-ketones"
+          ],
+          "patterns": [
+            "^Kwasy karboks",
+            "^Pochodne węglow.*kwasów karb"
+          ]
+        },
+        {
+          "id": "esters-fats",
+          "slug": "estry-i-tluszcze",
+          "name": "Estry i tłuszcze",
+          "description": "Estryfikacja, hydroliza estrów, tłuszcze oraz mydła i detergenty.",
+          "related": [
+            "carboxylic-acids"
+          ],
+          "patterns": [
+            "^Estry",
+            "^Chemia środków"
+          ]
+        },
+        {
+          "id": "amines-amides",
+          "slug": "aminy-i-amidy",
+          "name": "Aminy i amidy",
+          "description": "Budowa i zasadowość amin, amidy oraz mocznik.",
+          "related": [
+            "amino-acids-peptides"
+          ],
+          "patterns": [
+            "^Związki organiczne zawierające azot.*(mocznik|acetamid|\\bamin\\b|amid)"
+          ]
+        },
+        {
+          "id": "amino-acids-peptides",
+          "slug": "aminokwasy-peptydy-i-bialka",
+          "name": "Aminokwasy, peptydy i białka",
+          "description": "Właściwości aminokwasów, wiązanie peptydowe, struktura i denaturacja białek.",
+          "related": [
+            "amines-amides"
+          ],
+          "patterns": [
+            "aminokwas",
+            "peptyd",
+            "^Białka",
+            "^Związki organiczne zawierające azot"
+          ]
+        },
+        {
+          "id": "sugars",
+          "slug": "cukry",
+          "name": "Cukry",
+          "description": "Monosacharydy, disacharydy i polisacharydy, ich budowa, wzory i właściwości redukujące.",
+          "related": [
+            "aldehydes-ketones"
+          ],
+          "patterns": [
+            "^Cukry",
+            "skrobi"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1592 @@
+{
+  "id": "chemistry-2022-main-f2015-ext",
+  "subject": "chemistry",
+  "year": 2022,
+  "session": "main",
+  "cover_date": "2022-05-16",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "ECHP-R0-100-2205",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7124/778129baa143b1e5690b86a5d0fdc33faa22c5cbda8039dab7898f75d8bd9404",
+      "sha256": "6c5900b8d7b1625a57cf0dee280cd352de27a0ee705c68ae5edc5a8ab33a9069",
+      "pages": 28
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7125/3fdf6040259195147501f322f58a70a0a9334bcc6fa994905028807ac199f73b",
+      "sha256": "65d916c28aaaa0a8ad08bafbfa3bb09d588ca08dfc70c8d407d282a3f39d5e57",
+      "pages": 36
+    }
+  ],
+  "tasks": [
+    {
+      "id": "chemistry-2022-main-f2015-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "2.1",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: określa liczbę cząstek elementarnych w atomie oraz skład jądra atomowego, na podstawie zapisu E Z A"
+          },
+          {
+            "code": "2.2",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: stosuje zasady rozmieszczania elektronów na orbitalach w atomach pierwiastków wieloelektronowych"
+          },
+          {
+            "code": "2.4",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: określa przynależność pierwiastków do bloków konfiguracyjnych: s, p i d układu okresowego (konfiguracje elektronów walencyjnych)"
+          },
+          {
+            "code": "2.5",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: wskazuje na związek pomiędzy budową atomu a położeniem pierwiastka w układzie okresowym"
+          },
+          {
+            "code": "6.4",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: przewiduje typowe stopnie utlenienia pierwiastków na podstawie konfiguracji elektronowej ich atomów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration",
+          "isotopes-radioactivity",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "2.2",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: stosuje zasady rozmieszczania elektronów na orbitalach w atomach pierwiastków wieloelektronowych"
+          },
+          {
+            "code": "2.3",
+            "stage": "extended",
+            "text": "Struktura atomu – jądro i elektrony: zapisuje konfiguracje elektronowe atomów pierwiastków do Z = 36 [...], uwzględniając rozmieszczenie elektronów na podpowłokach (zapisy konfiguracji: [...] schematy klatkowe)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "8.1",
+            "stage": "extended",
+            "text": "Niemetale: opisuje podobieństwa we właściwościach pierwiastków w grupach układu okresowego i zmienność właściwości w okresach [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nonmetals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "3.3",
+            "stage": "extended",
+            "text": "Wiązania chemiczne: zapisuje wzory elektronowe typowych cząsteczek związków kowalencyjnych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "2.8",
+            "stage": "lower",
+            "text": "Wewnętrzna budowa materii: [...] opisuje powstawanie wiązań atomowych (kowalencyjnych) [...]"
+          },
+          {
+            "code": "3.1",
+            "stage": "extended",
+            "text": "Wiązania chemiczne: przedstawia sposób, w jaki pierwiastki bloku s i p osiągają trwałe konfiguracje elektronowe [...]"
+          },
+          {
+            "code": "3.3",
+            "stage": "extended",
+            "text": "Wiązania chemiczne: zapisuje wzory elektronowe typowych cząsteczek związków kowalencyjnych i jonów, z uwzględnieniem wiązań koordynacyjnych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-3-3",
+      "official": {
+        "number": "3.3",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "5.7",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: pisze równania reakcji: [...] hydrolizy soli w formie cząsteczkowej [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "4.3",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: stosuje pojęcia egzoenergetyczny, endoenergetyczny [...] do opisu efektów energetycznych przemian"
+          },
+          {
+            "code": "4.4",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje zapis ΔH < 0 i ΔH > 0 do określenia efektu energetycznego reakcji"
+          },
+          {
+            "code": "4.7",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: stosuje regułę przekory do jakościowego określenia wpływu zmian temperatury [...] na układ pozostający w stanie równowagi dynamicznej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "thermochemistry",
+          "chemical-equilibrium"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "4.7",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: stosuje regułę przekory do jakościowego określenia wpływu zmian [...] ciśnienia na układ pozostający w stanie równowagi dynamicznej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-equilibrium"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "1.5",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: dokonuje interpretacji jakościowej i ilościowej równania reakcji w ujęciu molowym [...]"
+          },
+          {
+            "code": "4.6",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: wykazuje się znajomością i rozumieniem pojęć: stan równowagi dynamicznej i stała równowagi; zapisuje wyrażenie na stałą równowagi podanej reakcji"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia [...] z zastosowaniem pojęć stężenie [...] molowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "chemical-equilibrium",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "3.3",
+            "stage": "extended",
+            "text": "Wiązania chemiczne: zapisuje wzory [...] jonów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "3.2",
+            "stage": "lower",
+            "text": "Reakcje chemiczne: [...] zapisuje odpowiednie równania [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "3.2",
+            "stage": "lower",
+            "text": "Reakcje chemiczne: [...] zapisuje odpowiednie równania [...]"
+          },
+          {
+            "code": "6.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: [...] dobiera współczynniki stechiometryczne w równaniach reakcji utleniania-redukcji (w formie [...] jonowej)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-8-1",
+      "official": {
+        "number": "8.1",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "7.1",
+            "stage": "extended",
+            "text": "Metale: opisuje podstawowe właściwości fizyczne metali [...]"
+          },
+          {
+            "code": "7.5",
+            "stage": "extended",
+            "text": "Metale: przewiduje kierunek przebiegu reakcji metali z kwasami [...] na podstawie danych zawartych w szeregu napięciowym metali"
+          },
+          {
+            "code": "8.11",
+            "stage": "extended",
+            "text": "Niemetale: opisuje typowe właściwości chemiczne kwasów [...]; planuje [...] odpowiednie doświadczenia (formułuje [...] wnioski) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "metals",
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-8-2",
+      "official": {
+        "number": "8.2",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "5.8",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: projektuje [...] doświadczenia pozwalające otrzymać różnymi metodami [...] wodorotlenki [...]"
+          },
+          {
+            "code": "3.2",
+            "stage": "lower",
+            "text": "Reakcje chemiczne: [...] zapisuje odpowiednie równania [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds",
+          "stoichiometric-calculations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-8-3",
+      "official": {
+        "number": "8.3",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "10.4",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: porównuje właściwości [...] chemiczne: etanolu i glicerolu; projektuje doświadczenie, którego przebieg pozwoli odróżnić alkohol monohydroksylowy od alkoholu polihydroksylowego [...]"
+          },
+          {
+            "code": "12.4",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: [...] projektuje [...] doświadczenia pozwalające otrzymywać sole kwasów karboksylowych (w reakcjach kwasów [...] wodorotlenkami metali [...])"
+          },
+          {
+            "code": "14.13",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: planuje [...] doświadczenie, którego wynik dowiedzie obecności wiązania peptydowego w analizowanym związku (reakcja biuretowa)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols",
+          "carboxylic-acids",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "4.5",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: przewiduje wpływ: stężenia [...] na szybkość reakcji; planuje [...] odpowiednie doświadczenia"
+          },
+          {
+            "code": "7.2",
+            "stage": "extended",
+            "text": "Metale: pisze równania reakcji ilustrujące typowe właściwości chemiczne metali wobec [...] kwasów nieutleniających ([...] Mg [...]) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "reaction-kinetics",
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "4.5",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: przewiduje wpływ: stężenia [...] na szybkość reakcji; planuje [...] odpowiednie doświadczenia"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "reaction-kinetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "1.7",
+            "stage": "lower",
+            "text": "Substancje i ich właściwości: opisuje proste metody rozdziału mieszanin [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-11",
+      "official": {
+        "number": "11",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia z uwzględnieniem [...] mola dotyczące: mas substratów i produktów (stechiometria wzorów i równań chemicznych) [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane [...] z zastosowaniem pojęć stężenie procentowe i molowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "5.7",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: pisze równania reakcji: [...] wytrącania osadów [...] w formie [...] jonowej ([...] skróconej)"
+          },
+          {
+            "code": "5.8",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: projektuje [...] doświadczenia pozwalające otrzymać różnymi metodami [...] sole"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ionic-reactions",
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "7.7",
+            "stage": "extended",
+            "text": "Metale: przewiduje produkty redukcji [...] dichromianu(VI) potasu w środowisku kwasowym; bilansuje odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-12-3",
+      "official": {
+        "number": "12.3",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "6.1",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wykazuje się znajomością i rozumieniem pojęć: stopień utlenienia, utleniacz, reduktor, utlenianie, redukcja"
+          },
+          {
+            "code": "7.7",
+            "stage": "extended",
+            "text": "Metale: przewiduje produkty redukcji [...] dichromianu(VI) potasu w środowisku kwasowym [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction",
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "6.3",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wskazuje [...] proces utleniania i redukcji w podanej reakcji redoks"
+          },
+          {
+            "code": "6.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje zasady bilansu elektronowego – dobiera współczynniki stechiometryczne w równaniach reakcji utleniania-redukcji (w formie [...] jonowej)"
+          },
+          {
+            "code": "7.7",
+            "stage": "extended",
+            "text": "Metale: przewiduje produkty redukcji związków manganu(VII) w zależności od środowiska, [...]; bilansuje odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction",
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "6.1",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wykazuje się znajomością i rozumieniem pojęć: stopień utlenienia, utleniacz, reduktor, utlenianie, redukcja"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "6.1",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wykazuje się znajomością i rozumieniem pojęć: stopień utlenienia, utleniacz, reduktor, utlenianie, redukcja"
+          },
+          {
+            "code": "7.1",
+            "stage": "extended",
+            "text": "Metale: opisuje podstawowe właściwości [...] metali [...]"
+          },
+          {
+            "code": "7.5",
+            "stage": "extended",
+            "text": "Metale: przewiduje kierunek przebiegu reakcji metali [...] z roztworami soli [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "metals",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "1.1",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: stosuje pojęcie mola [...]"
+          },
+          {
+            "code": "4.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje wartości [...] pH [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z [...] rozcieńczaniem [...] roztworów z zastosowaniem pojęć stężenie procentowe i molowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mole-formulas",
+          "ph-hydrolysis",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "4.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje wartości [...] pH [...]"
+          },
+          {
+            "code": "5.4",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: przewiduje odczyn roztworu po reakcji [...] substancji zmieszanych w ilościach stechiometrycznych i niestechiometrycznych"
+          },
+          {
+            "code": "5.7",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: pisze równania reakcji: zobojętniania [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "ionic-reactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "4.8",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: klasyfikuje substancje do kwasów lub zasad zgodnie z teorią Brønsteda–Lowry’ego"
+          },
+          {
+            "code": "5.5",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: uzasadnia [...] przyczynę [...] odczynu niektórych roztworów soli (hydroliza)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength",
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "4.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje wartości stałej dysocjacji, pH [...]"
+          },
+          {
+            "code": "4.10",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: porównuje moc elektrolitów na podstawie wartości ich stałych dysocjacji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-18-1",
+      "official": {
+        "number": "18.1",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "4.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje wartości [...] pH [...]"
+          },
+          {
+            "code": "4.10",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: porównuje moc elektrolitów [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z przygotowaniem [...] roztworów z zastosowaniem pojęć stężenie [...] molowe"
+          },
+          {
+            "code": "5.4",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: przewiduje odczyn roztworu po reakcji [...]"
+          },
+          {
+            "code": "5.5",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: uzasadnia [...] przyczynę [...] odczynu niektórych roztworów soli (hydroliza)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "acid-base-strength",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-18-2",
+      "official": {
+        "number": "18.2",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "4.6",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: podaje przykłady wskaźników pH (fenoloftaleina, oranż metylowy [...]) i omawia ich zastosowanie [...]"
+          },
+          {
+            "code": "4.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: interpretuje wartości [...] pH [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-19",
+      "official": {
+        "number": "19",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia z uwzględnieniem [...] mola dotyczące: mas substratów i produktów (stechiometria wzorów [...] chemicznych) [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z przygotowaniem [...] roztworów z zastosowaniem pojęć stężenie procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-20-1",
+      "official": {
+        "number": "20.1",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "5.5",
+            "stage": "lower",
+            "text": "Woda i roztwory wodne: odczytuje rozpuszczalność substancji z wykresu jej rozpuszczalności [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z przygotowaniem [...] roztworów z zastosowaniem pojęć stężenie procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-20-2",
+      "official": {
+        "number": "20.2",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "5.5",
+            "stage": "lower",
+            "text": "Woda i roztwory wodne: odczytuje rozpuszczalność substancji z wykresu jej rozpuszczalności [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z przygotowaniem [...] roztworów z zastosowaniem pojęć stężenie procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-20-3",
+      "official": {
+        "number": "20.3",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "5.5",
+            "stage": "lower",
+            "text": "Woda i roztwory wodne: odczytuje rozpuszczalność substancji z wykresu jej rozpuszczalności [...]"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane z przygotowaniem [...] roztworów z zastosowaniem pojęć stężenie procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-21-1",
+      "official": {
+        "number": "21.1",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "3.2",
+            "stage": "lower",
+            "text": "Reakcje chemiczne: [...] zapisuje odpowiednie równania [...]"
+          },
+          {
+            "code": "9.8",
+            "stage": "extended",
+            "text": "Węglowodory: planuje ciąg przemian [...] (z udziałem fluorowcopochodnych węglowodorów); ilustruje je równaniami reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-21-2",
+      "official": {
+        "number": "21.2",
+        "points": 2,
+        "paper_page": 17,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "9.4",
+            "stage": "extended",
+            "text": "Węglowodory: [...] wyjaśnia zjawisko izomerii cis-trans; uzasadnia warunki wystąpienia izomerii cis-trans w cząsteczce związku [...]"
+          },
+          {
+            "code": "9.11",
+            "stage": "extended",
+            "text": "Węglowodory: ustala wzór monomeru, z jakiego został otrzymany polimer o podanej strukturze"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "9.10",
+            "stage": "extended",
+            "text": "Węglowodory: wyjaśnia na prostych przykładach mechanizmy reakcji substytucji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 18,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia z uwzględnieniem [...] mola dotyczące: mas substratów i produktów (stechiometria wzorów i równań chemicznych), objętości gazów w warunkach normalnych"
+          },
+          {
+            "code": "5.1",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: wykonuje obliczenia związane [...] z zastosowaniem pojęć stężenie procentowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "9.10",
+            "stage": "extended",
+            "text": "Węglowodory: wyjaśnia na prostych przykładach mechanizmy reakcji substytucji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-25",
+      "official": {
+        "number": "25",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "9.8",
+            "stage": "extended",
+            "text": "Węglowodory: planuje ciąg przemian [...] (z udziałem fluorowcopochodnych węglowodorów); ilustruje je równaniami reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "4.8",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: klasyfikuje substancje do kwasów lub zasad zgodnie z teorią Brønsteda–Lowry’ego"
+          },
+          {
+            "code": "5.4",
+            "stage": "extended",
+            "text": "Roztwory i reakcje zachodzące w roztworach wodnych: przewiduje odczyn roztworu po reakcji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength",
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-27",
+      "official": {
+        "number": "27",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "9.3",
+            "stage": "extended",
+            "text": "Węglowodory: posługuje się poprawną nomenklaturą węglowodorów [...] i ich pochodnych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-28",
+      "official": {
+        "number": "28",
+        "points": 2,
+        "paper_page": 20,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "12.1",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: [...] rysuje wzory [...] półstrukturalne [...] kwasów karboksylowych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-29",
+      "official": {
+        "number": "29",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "14.14",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: opisuje przebieg hydrolizy peptydów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-30",
+      "official": {
+        "number": "30",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "1.6",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia z uwzględnieniem [...] mola (stechiometria wzorów [...]) [...]"
+          },
+          {
+            "code": "14.12",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: [...] rozpoznaje reszty [...] aminokwasów [...] w cząsteczkach [...] peptydów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-31",
+      "official": {
+        "number": "31",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "13.6",
+            "stage": "extended",
+            "text": "Estry i tłuszcze: zapisuje ciągi przemian [...] wiążące ze sobą właściwości poznanych węglowodorów i ich pochodnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "esters-fats"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-32",
+      "official": {
+        "number": "32",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "4.8",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: klasyfikuje substancje do kwasów lub zasad zgodnie z teorią Brønsteda–Lowry’ego"
+          },
+          {
+            "code": "4.10",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna: opisuje właściwości kwasowo-zasadowe aminokwasów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-33",
+      "official": {
+        "number": "33",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "9.16",
+            "stage": "lower",
+            "text": "Pochodne węglowodorów. Substancje chemiczne o znaczeniu biologicznym: [...] wykrywa obecność skrobi w różnych produktach spożywczych"
+          },
+          {
+            "code": "14.13",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: planuje i wykonuje doświadczenie, którego wynik dowiedzie obecności wiązania peptydowego w analizowanym związku (reakcja biuretowa)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sugars",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2022-main-f2015-ext-34",
+      "official": {
+        "number": "34",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "6.2",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: oblicza stopnie utlenienia pierwiastków w [...] cząsteczce związku [...] organicznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

@@ -22,6 +22,7 @@ from .models import (
     VerificationStatus,
 )
 from .requirements_math import extract_requirements
+from .requirements_science import extract_guide as extract_science_guide
 from .store import DATA, ROOT, load_sources, write_json
 
 CACHE = ROOT / ".cache" / "pdf"
@@ -53,7 +54,10 @@ def read_tasks(
     """Tasks on the paper and their counterparts in the answer document."""
     if source.formula != "2005":
         on_paper = {t.number: t for t in extract_tasks(paper)}
-        in_guide = {t.number: t for t in extract_tasks(answers)}
+        if subject in ("biology", "chemistry"):
+            in_guide = extract_science_guide(answers)
+        else:
+            in_guide = {t.number: t for t in extract_tasks(answers)}
         if on_paper.keys() != in_guide.keys():
             raise ValueError(f"tasks differ: {on_paper.keys() ^ in_guide.keys()}")
         if subject == "mathematics":

@@ -1,6 +1,6 @@
 # MaturaBank – Otwarty Bank Zadań Maturalnych
 
-MaturaBank porządkuje zadania z oficjalnych arkuszy maturalnych według tematów. Wybierasz zagadnienie, na przykład dynamikę albo ciąg arytmetyczny, i dostajesz listę zadań z odnośnikami do właściwej strony arkusza i zasad oceniania.
+MaturaBank porządkuje zadania z oficjalnych arkuszy maturalnych według tematów. Wybierasz zagadnienie, na przykład dynamikę, ciąg arytmetyczny albo fotosyntezę, i dostajesz listę zadań z odnośnikami do właściwej strony arkusza i zasad oceniania.
 
 Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
 
@@ -11,14 +11,14 @@ Serwis nie wymaga konta, nie ma reklam i nie zbiera danych.
 <!-- Liczby sprawdza test tests/test_docs.py -->
 | | |
 |---|---|
-| Przedmioty | matematyka (oba poziomy) i fizyka (poziom rozszerzony, do 2014 roku także podstawowy) |
-| Zadania | 1963 |
-| Arkusze | 78 (termin główny, formuły 2005, 2015 i 2023) |
+| Przedmioty | matematyka (oba poziomy) oraz biologia, chemia i fizyka (poziom rozszerzony, do 2014 roku także podstawowy) |
+| Zadania | 4495 |
+| Arkusze | 142 (termin główny, formuły 2005, 2015 i 2023) |
 | Lata | 2005–2026 |
-| Uzgodnione automatycznie w dwóch dokumentach | 1739 |
+| Uzgodnione automatycznie w dwóch dokumentach | 3916 |
 | Sprawdzone przez człowieka | 0 |
 
-Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych stronach, które pozwalają na pobieranie. Nie ma jeszcze terminów dodatkowych ani innych przedmiotów. W matematyce jest 1008 zadań, a w fizyce 955. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
+Brakuje roku 2006, bo nie znaleźliśmy arkuszy z tego terminu na oficjalnych stronach, które pozwalają na pobieranie. Nie ma jeszcze terminów dodatkowych ani innych przedmiotów. W biologii jest 1312 zadań, w chemii 1220, w matematyce 1008, a w fizyce 955. Nie ma też treści zadań: podajemy dane i odnośniki, a treść czytasz w oryginalnym arkuszu.
 
 ## Do czego się przydaje
 

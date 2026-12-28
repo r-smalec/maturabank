@@ -41,3 +41,10 @@ Numery, punkty i strony czyta ten sam kod co w fizyce, ale wymagania są zapisan
 - Zadania z lat 2005–2014 oraz dwa nowsze bez podanych wymagań (2016, poziom rozszerzony, zadanie 8 i 2022, poziom rozszerzony, zadanie 5) sklasyfikował model AI na podstawie treści (`basis: content`).
 - Identyfikatory zagadnień muszą być różne we wszystkich przedmiotach, bo wspólna wyszukiwarka filtruje po nich.
 - `maturabank site`, `validate`, `stats`, `search` i `ingest` domyślnie obejmują wszystkie przedmioty.
+
+## 12. Chemia i biologia mają wspólny odczyt zasad oceniania (2026-12-28)
+Arkusze czyta ten sam kod co w fizyce, a zasady oceniania z lat 2015–2026 `requirements_science.py`. Podpunkty bywają tam oznaczone samym numerem (`1.1. (0–1)`), a wymaganie to punkt pod nazwą działu.
+- `requirements[].text` zawiera nazwę działu i punkt, na przykład `Metabolizm, Fotosynteza: …`. Bez działu ten sam punkt bywa niejednoznaczny. Wymagań ogólnych (umiejętności) nie zapisujemy.
+- Jeśli zasady podają wymagania raz dla całego zadania, dostają je wszystkie podpunkty (w biologii w 2015 roku tak jest wszędzie, w innych latach i w chemii przy części zadań). Zagadnienia podpunktów są wtedy szersze niż ich treść.
+- W niektórych miejscach warstwa tekstowa PDF-a miesza tekst sąsiednich kolumn. Lista `STRAY` usuwa te wtręty i nie zmienia samych wymagań.
+- Zadania z lat 2005–2014 sklasyfikował model AI na podstawie treści (`basis: content`), tak jak w fizyce i matematyce.

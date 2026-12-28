@@ -13,8 +13,8 @@ PAPER_HEADING = re.compile(
     r"^\s*(?:Zadanie\s+)?(?P<number>\d{1,2}(?:\.\d{1,2})?)\.?\s*"
     r"(?:[^\d()][^()]{0,60}?)?\s*\(\s*(?P<points>\d{1,2})\s*pkt\s*\)\s*$"
 )
-GUIDE_HEADING = re.compile(  # with the typos found in official keys
-    r"^\s*(?:(?:Z?ada)?ni[ae]\s+)?(?P<number>\d{1,2}(?:\.\d{1,2})?)\.?\s*"
+GUIDE_HEADING = re.compile(  # with the typos and cut-off words found in official keys
+    r"^\s*(?:Z?a?d?a?n?i?[ae]\s+)?(?P<number>\d{1,2}(?:\.\d{1,2})?)\.?\s*"
     r"(?:[^\d()][^()]{0,60}?)?\s*"
     r"\(\s*(?:0\s*[–−-]\s*)?(?P<points>\d{1,2})\s*(?:pkt)?\s*\)\s*$"
 )
@@ -82,15 +82,24 @@ def extract_guide(pages: list[str], numbers: list[str]) -> dict[str, GuideEntry]
 
 
 def _from_table(pages: list[str], numbers: list[str]) -> dict[str, GuideEntry]:
-    """Numbers appear in order, each alone in a line. Points share cells with formulas: not read."""
+    """Numbers appear in order. Points share cells with formulas, so they are not read."""
     lines = [(p, line.strip()) for p, page in enumerate(pages, 1) for line in page.splitlines()]
     found: dict[str, GuideEntry] = {}
     position = 0
-    texts = {text for _, text in lines}
-    by_step = all(f"{number}.1" in texts for number in numbers)  # rows are steps: 1.1, 1.2
+    # Rows are steps ("1.1", "1.2"), numbers with a dot ("1.", "31. - text") or bare numbers.
+    # Bare numbers come last, because cells with points look the same.
+    styles = [r"{}\.1$", r"{}\.(\s+\D|$)", r"{}$"]
+    style = next(
+        (
+            s
+            for s in styles
+            if all(any(re.match(s.format(n), t) for _, t in lines) for n in numbers)
+        ),
+        styles[-1],
+    )
     for number in numbers:
         for index in range(position, len(lines)):
-            if lines[index][1] == (f"{number}.1" if by_step else number):
+            if re.match(style.format(number), lines[index][1]):
                 found[number] = GuideEntry(lines[index][0], None)
                 position = index + 1
                 break

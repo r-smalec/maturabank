@@ -1,0 +1,638 @@
+{
+  "id": "chemistry-2014-main-f2005-basic",
+  "subject": "chemistry",
+  "year": 2014,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MCH-P1_1P-142",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19881/0abe819c81eeaeac6ec4a86a8fbc908092886250271c2e8606b4c3494d33a17b",
+      "sha256": "ce0bbd47488e4b95676e6f2202285fa4a3ff5501e9fb3dff47c957b3490c6cb5",
+      "pages": 13
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19882/8cadb2dee0f2ff9783025ca041fb5f17fe1f1ad34c18126bfb2f45720f4d173e",
+      "sha256": "ef62c1aad992a8b4102bccdf3cb1e7c9af49666999400265449f87d15f9dea1a",
+      "pages": 13
+    }
+  ],
+  "tasks": [
+    {
+      "id": "chemistry-2014-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electron-configuration",
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "isotopes-radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 3,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals",
+          "ionic-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-13",
+      "official": {
+        "number": "13",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "inorganic-compounds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-15",
+      "official": {
+        "number": "15",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration",
+          "chemical-bonds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-16",
+      "official": {
+        "number": "16",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-17",
+      "official": {
+        "number": "17",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ionic-reactions",
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-18",
+      "official": {
+        "number": "18",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "inorganic-compounds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-19",
+      "official": {
+        "number": "19",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ionic-reactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-20",
+      "official": {
+        "number": "20",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-21",
+      "official": {
+        "number": "21",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-22",
+      "official": {
+        "number": "22",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons",
+          "alcohols-phenols"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "hydrocarbons"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "esters-fats"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-25",
+      "official": {
+        "number": "25",
+        "points": 3,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "aldehydes-ketones",
+          "carboxylic-acids",
+          "esters-fats"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-27",
+      "official": {
+        "number": "27",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-28",
+      "official": {
+        "number": "28",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-29",
+      "official": {
+        "number": "29",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2014-main-f2005-basic-30",
+      "official": {
+        "number": "30",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sugars"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

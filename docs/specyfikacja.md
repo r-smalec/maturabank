@@ -3,7 +3,7 @@
 Zastępuje brakującą dalszą część pierwotnej specyfikacji. Opiera się na sekcjach 0.1–0.16, zwłaszcza na liście z 0.16. Zaakceptowana przez właściciela 2026-12-28.
 
 ## 1. Zakres danych
-- Przedmioty: najpierw fizyka, potem matematyka.
+- Przedmioty: fizyka, matematyka, chemia i biologia.
 - Lata: od 2005. Terminy: główny, dodatkowy, poprawkowy. Arkusze próbne i diagnostyczne CKE są oznaczone osobno i domyślnie ukryte w wynikach.
 - Źródła: tylko oficjalne strony CKE i OKE, z poszanowaniem `robots.txt`.
 - Publikujemy fakty i odnośniki, bez treści zadań, rysunków i PDF-ów.
@@ -53,6 +53,7 @@ Statyczne pliki JSON na GitHub Pages: wszystkie zadania, podział na działy i a
 | 4 | Serwer MCP | asystent wyszukuje zadania i podaje poprawne odnośniki |
 | 5 | Fizyka 2005–2014 (gotowe bez 2006) i terminy dodatkowe | punkty w każdym arkuszu się sumują, braki są wypisane |
 | 6 | Matematyka, termin główny 2005–2026 (gotowe bez 2006) | punkty w każdym arkuszu się sumują, strona nie zależy od przedmiotu |
+| 7 | Chemia i biologia, termin główny 2005–2026 (gotowe bez 2006) | punkty w każdym arkuszu się sumują, każde wymaganie ma zagadnienie |
 
 ## 7. Poza zakresem
 Treść i rozwiązania zadań, konta użytkowników, reklamy, śledzenie, symulacje i prowadzenie lekcji. Tym zajmuje się osobny asystent, który korzysta z bazy.

@@ -1,0 +1,754 @@
+{
+  "id": "biology-2013-main-f2005-ext",
+  "subject": "biology",
+  "year": 2013,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MBI-R1_1P-132",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19801/26e330d76c5e86af450a475a8e114a43e8c961e5ee43a0fa8ecf088cdca0805b",
+      "sha256": "24b3d4d405a1497db1106f4cc20f32edfc820b63f750e9481f5bd77bc8aaaddf",
+      "pages": 18
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19802/1f8ae1b3167e9b2b970b613a25d61c43fed0d4c12262ee2ebe8c9652244ac6b2",
+      "sha256": "25dee2a2e5f25ce34c9245bb70afad3c3427fc1b4528aa6785ac5405a34358e6",
+      "pages": 20
+    }
+  ],
+  "tasks": [
+    {
+      "id": "biology-2013-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "homeostasis-tissues",
+          "carbohydrates-lipids"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "plant-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cell-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cell-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cell-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "biotechnology"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mutations",
+          "enzymes"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circulatory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circulatory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "endocrine-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "endocrine-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-12",
+      "official": {
+        "number": "12",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "endocrine-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "enzymes"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metabolic-pathways"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-15",
+      "official": {
+        "number": "15",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-17",
+      "official": {
+        "number": "17",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "cell-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-18",
+      "official": {
+        "number": "18",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "plant-structure"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-19",
+      "official": {
+        "number": "19",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "photosynthesis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-20",
+      "official": {
+        "number": "20",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-21",
+      "official": {
+        "number": "21",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "invertebrates",
+          "reproduction-development"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "respiratory-system",
+          "vertebrates"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-24",
+      "official": {
+        "number": "24",
+        "points": 3,
+        "paper_page": 12,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "vertebrates",
+          "respiratory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-25",
+      "official": {
+        "number": "25",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "excretory-system",
+          "vertebrates"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "fungi"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-27",
+      "official": {
+        "number": "27",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nucleic-acids"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-28",
+      "official": {
+        "number": "28",
+        "points": 2,
+        "paper_page": 14,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-29",
+      "official": {
+        "number": "29",
+        "points": 2,
+        "paper_page": 14,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-30",
+      "official": {
+        "number": "30",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-31",
+      "official": {
+        "number": "31",
+        "points": 2,
+        "paper_page": 15,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "species-interactions"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-32",
+      "official": {
+        "number": "32",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "species-interactions",
+          "population-ecology"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-33",
+      "official": {
+        "number": "33",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "evolution-evidence"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-34",
+      "official": {
+        "number": "34",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 18,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-35",
+      "official": {
+        "number": "35",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "evolution-evidence"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2013-main-f2005-ext-36",
+      "official": {
+        "number": "36",
+        "points": 3,
+        "paper_page": 17,
+        "scoring_page": 19,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "biotechnology"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

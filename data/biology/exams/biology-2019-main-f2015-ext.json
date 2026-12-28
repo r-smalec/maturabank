@@ -1,0 +1,1685 @@
+{
+  "id": "biology-2019-main-f2015-ext",
+  "subject": "biology",
+  "year": 2019,
+  "session": "main",
+  "cover_date": "2019-05-10",
+  "formula": "2015",
+  "level": "extended",
+  "paper_code": "MBI-R1_1P-192",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/7503/960443c020b1dbf7cd561b54d4eead9076e8f24d881042a4803cd208df94db2a",
+      "sha256": "4308e0398507c66b8808f47d9241edd540c54fa64411961efa79f437cc82efeb",
+      "pages": 27
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/7504/6fc02f7942a11151cb8cfb01a6dfa05a132c2048274e1a5ffe0925fd127b2e25",
+      "sha256": "fe5a12a602c51f21fd6468d459900df7577f795c3415fbf090a8b574c03344c0",
+      "pages": 37
+    }
+  ],
+  "tasks": [
+    {
+      "id": "biology-2019-main-f2015-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "II.5",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie komórki: wyjaśnia rolę [...] rybosomów, siateczki śródplazmatycznej (gładkiej i szorstkiej), [...] w przemianie materii komórki"
+          },
+          {
+            "code": "VI.1.5",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Kwasy nukleinowe: przedstawia podstawowe rodzaje RNA występujące w komórce ([...], rRNA, [...]) oraz określa ich rolę"
+          },
+          {
+            "code": "V.4.1",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ pokarmowy i przebieg procesów trawienia: omawia budowę poszczególnych elementów układu pokarmowego oraz przedstawia związek pomiędzy budową a pełnioną funkcją"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cell-structure",
+          "nucleic-acids",
+          "digestive-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "II.5",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie komórki: wyjaśnia rolę [...] rybosomów, siateczki śródplazmatycznej (gładkiej i szorstkiej) [...] w przemianie materii komórki"
+          },
+          {
+            "code": "V.4.1",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ pokarmowy i przebieg procesów trawienia: omawia budowę poszczególnych elementów układu pokarmowego oraz przedstawia związek pomiędzy budową a pełnioną funkcją"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cell-structure",
+          "digestive-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "II.4",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie komórki: opisuje budowę i funkcje mitochondriów [...], podaje argumenty na rzecz ich endosymbiotycznego pochodzenia"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cell-structure"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "III.4.2",
+            "stage": "extended",
+            "text": "Metabolizm, Fotosynteza: określa rolę najważniejszych barwników biorących udział w fotosyntezie"
+          },
+          {
+            "code": "III.4.3",
+            "stage": "extended",
+            "text": "Metabolizm, Fotosynteza: na podstawie schematu analizuje przebieg zależnej od światła fazy fotosyntezy, przedstawia funkcje obu fotosystemów i wyjaśnia, w jaki sposób powstają NADPH i ATP"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photosynthesis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "III.4.2",
+            "stage": "extended",
+            "text": "Metabolizm, Fotosynteza: określa rolę najważniejszych barwników biorących udział w fotosyntezie"
+          },
+          {
+            "code": "III.4.3",
+            "stage": "extended",
+            "text": "Metabolizm, Fotosynteza: na podstawie schematu analizuje przebieg zależnej od światła fazy fotosyntezy, przedstawia funkcje obu fotosystemów i wyjaśnia, w jaki sposób powstają NADPH i ATP"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photosynthesis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-2-3",
+      "official": {
+        "number": "2.3",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "III.4.2",
+            "stage": "extended",
+            "text": "Metabolizm, Fotosynteza: określa rolę najważniejszych barwników biorących udział w fotosyntezie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photosynthesis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "IV.9.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: wyjaśnia zjawisko fotoperiodyzmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-responses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "IV.9.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: przedstawia rolę hormonów roślinnych w funkcjonowaniu rośliny, w tym w reakcjach tropicznych"
+          },
+          {
+            "code": "IV.9.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: wyjaśnia zjawisko fotoperiodyzmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-responses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "I.4.4",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: przedstawia biologiczną rolę białek"
+          },
+          {
+            "code": "I.4.7",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: określa właściwości fizyczne białek [...]"
+          },
+          {
+            "code": "IV.8.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – rozmnażanie się: przedstawia [...] rozwój i kiełkowanie nasienia u rośliny okrytonasiennej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "proteins",
+          "plant-reproduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "I.1.4",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Zagadnienia ogólne: wyjaśnia znaczenie wody dla organizmów, opierając się na jej właściwościach fizyczno--chemicznych"
+          },
+          {
+            "code": "I.4.4",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: przedstawia biologiczną rolę białek"
+          },
+          {
+            "code": "I.4.7",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: określa właściwości fizyczne białek [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "proteins",
+          "water-minerals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "IV.7.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – odżywianie się: określa sposób pobierania wody [...] oraz mechanizmy transportu wody ([...] transpiracja [...])"
+          },
+          {
+            "code": "IV.9.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: przedstawia rolę hormonów roślinnych w funkcjonowaniu rośliny [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition",
+          "plant-responses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "IV.7.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – odżywianie się: określa sposób pobierania wody [...] oraz mechanizmy transportu wody ([...] transpiracja [...])"
+          },
+          {
+            "code": "IV.9.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: przedstawia rolę hormonów roślinnych w funkcjonowaniu rośliny [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition",
+          "plant-responses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-5-3",
+      "official": {
+        "number": "5.3",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "IV.7.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – odżywianie się: określa sposób pobierania wody [...] oraz mechanizmy transportu wody ([...] transpiracja [...])"
+          },
+          {
+            "code": "IV.9.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny – reakcja na bodźce: przedstawia rolę hormonów roślinnych w funkcjonowaniu rośliny [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition",
+          "plant-responses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "IV.2.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Wirusy: opisuje cykl życiowy bakteriofaga (lityczny i lizogeniczny) oraz wirusa zwierzęcego zachodzący bez lizy komórki"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "viruses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "I.4.7",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: określa właściwości fizyczne białek, w tym zjawiska: koagulacji i denaturacji"
+          },
+          {
+            "code": "V.4.3",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ pokarmowy i przebieg procesów trawiennych: przedstawia [...] proces trawienia [...] białek [...]"
+          },
+          {
+            "code": "IV.2.1",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Wirusy: omawia podstawowe elementy budowy wirionu i wykazuje, że jest ona ściśle związana z przystosowaniem się do skrajnego pasożytnictwa"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "proteins",
+          "digestive-system",
+          "viruses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-6-3",
+      "official": {
+        "number": "6.3",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "IV.2.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Wirusy: opisuje cykl życiowy bakteriofaga (lityczny i lizogeniczny) oraz wirusa zwierzęcego zachodzący bez lizy komórki"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "viruses"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-6-4",
+      "official": {
+        "number": "6.4",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "IV.2.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Wirusy: wymienia najważniejsze choroby wirusowe człowieka (WZW typu A, B i C, AIDS, zakażenie HPV, grypa, odra, świnka, różyczka, ospa wietrzna, polio, wścieklizna)"
+          },
+          {
+            "code": "IV.3.5",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Bakterie: wymienia najważniejsze choroby bakteryjne człowieka (gruźlica, czerwonka bakteryjna, dur brzuszny, cholera, wąglik, borelioza, tężec) [...]"
+          },
+          {
+            "code": "IV.4.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Protisty i rośliny pierwotnie wodne: wymienia najważniejsze protisty wywołujące choroby człowieka (malaria, rzęsistkowica, lamblioza, toksoplazmoza, czerwonka pełzakowa) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "viruses",
+          "bacteria",
+          "protists"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "IV.1.5",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Zasady klasyfikacji organizmów: oznacza organizmy za pomocą klucza"
+          },
+          {
+            "code": "IV.5.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Rośliny lądowe: rozpoznaje przedstawicieli rodzimych gatunków iglastych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "classification",
+          "plant-structure"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-8-1",
+      "official": {
+        "number": "8.1",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "IV.10.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: wymienia cechy pozwalające na odróżnienie sprzężniowców, workowców i podstawczaków"
+          },
+          {
+            "code": "IV.10.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: przedstawia związki symbiotyczne, w które wchodzą grzyby (w tym mikoryzę)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "fungi"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-8-2",
+      "official": {
+        "number": "8.2",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "IV.10.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: wymienia cechy pozwalające na odróżnienie sprzężniowców, workowców i podstawczaków"
+          },
+          {
+            "code": "IV.10.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: przedstawia związki symbiotyczne, w które wchodzą grzyby (w tym mikoryzę)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "fungi"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-8-3",
+      "official": {
+        "number": "8.3",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "IV.10.3",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: wymienia cechy pozwalające na odróżnienie sprzężniowców, workowców i podstawczaków"
+          },
+          {
+            "code": "IV.10.4",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Grzyby: przedstawia związki symbiotyczne, w które wchodzą grzyby (w tym mikoryzę)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "fungi"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "IV.4.1",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Protisty i rośliny pierwotnie wodne: przedstawia sposoby poruszania się protistów jednokomórkowych i wskazuje odpowiednie organelle (struktury) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "protists"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "IV.11.5",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Zwierzęta bezkręgowe: [...] wymienia żywicieli pośrednich i ostatecznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "invertebrates"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-9-3",
+      "official": {
+        "number": "9.3",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "VIII.1",
+            "stage": "lower",
+            "text": "Genetyka: [...], rozróżnia komórki haploidalne i diploidalne [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cell-division"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-9-4",
+      "official": {
+        "number": "9.4",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "VII.3",
+            "stage": "lower",
+            "text": "Stan zdrowia i choroby: wymienia najważniejsze choroby człowieka wywoływane przez [...] protisty [...]"
+          },
+          {
+            "code": "V.7.2",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ odpornościowy: przedstawia reakcję odpornościową humoralną i komórkową, swoistą i nieswoistą"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "protists",
+          "immune-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-10-1",
+      "official": {
+        "number": "10.1",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "III.9",
+            "stage": "lower",
+            "text": "Systematyka – zasady klasyfikacji, sposoby identyfikacji i przegląd różnorodności organizmów: wymienia cechy umożliwiające zaklasyfikowanie organizmu do [...] stawonogów (skorupiaków, owadów i pajęczaków) [...] oraz identyfikuje nieznany organizm jako przedstawiciela jednej z wymienionych grup na podstawie obecności tych cech"
+          },
+          {
+            "code": "IV.11.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Zwierzęta bezkręgowe: wymienia cechy pozwalające na rozróżnienie [...] stawonogów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "classification",
+          "invertebrates"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-10-2",
+      "official": {
+        "number": "10.2",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "III.9",
+            "stage": "lower",
+            "text": "Systematyka – zasady klasyfikacji, sposoby identyfikacji i przegląd różnorodności organizmów: wymienia cechy umożliwiające zaklasyfikowanie organizmu do [...] stawonogów (skorupiaków, owadów i pajęczaków) [...] oraz identyfikuje nieznany organizm jako przedstawiciela jednej z wymienionych grup na podstawie obecności tych cech"
+          },
+          {
+            "code": "IV.11.2",
+            "stage": "extended",
+            "text": "Przegląd różnorodności organizmów, Zwierzęta bezkręgowe: wymienia cechy pozwalające na rozróżnienie [...] stawonogów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "classification",
+          "invertebrates"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "III.2.5",
+            "stage": "extended",
+            "text": "Metabolizm, Ogólne zasady metabolizmu: wskazuje substraty i produkty głównych szlaków i cykli metabolicznych (etapy oddychania tlenowego, rozkład kwasów tłuszczowych)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "metabolic-pathways"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "I.3.1",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Lipidy: przedstawia budowę i znaczenie tłuszczów w organizmach"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carbohydrates-lipids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-11-3",
+      "official": {
+        "number": "11.3",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "X.1",
+            "stage": "lower",
+            "text": "Globalne i lokalne problemy środowiska: przedstawia przyczyny i analizuje skutki globalnego ocieplenia klimatu"
+          },
+          {
+            "code": "VIII.1",
+            "stage": "basic",
+            "text": "Różnorodność biologiczna i jej zagrożenia: opisuje różnorodność biologiczna na poziomie [...] gatunkowym i ekosystemowym; wskazuje przyczyny [...] wymierania gatunków, zanikania siedlisk i ekosystemów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "V.5.4",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ oddechowy: określa rolę krwi w transporcie tlenu i dwutlenku węgla"
+          },
+          {
+            "code": "V.5.5",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ oddechowy: analizuje wpływ czynników zewnętrznych na stan i funkcjonowanie układu oddechowego [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "V.3.7",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ ruchu: analizuje procesy pozyskiwania energii w mięśniach (rola fosfokreatyny, oddychanie beztlenowe, rola mioglobiny, oddychanie tlenowe) i wyjaśnia mechanizm powstawania deficytu tlenowego"
+          },
+          {
+            "code": "V.5.2",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ oddechowy: wyjaśnia znaczenie oddychania tlenowego dla organizmu"
+          },
+          {
+            "code": "V.5.4",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ oddechowy: określa rolę krwi w transporcie tlenu i dwutlenku węgla"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system",
+          "skin-movement"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-13",
+      "official": {
+        "number": "13",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "V.2.1",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Homeostaza organizmu człowieka: przedstawia mechanizmy i narządy odpowiedzialne za utrzymanie wybranych parametrów środowiska wewnętrznego na określonym poziomie (wyjaśnia regulację stałej temperatury ciała [...])"
+          },
+          {
+            "code": "V.6.2",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ krwionośny: wykazuje współdziałanie układu krwionośnego z innymi układami [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "homeostasis-tissues",
+          "circulatory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "V.7.1",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ odpornościowy: opisuje elementy układu odpornościowego człowieka"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "immune-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "I.4.5",
+            "stage": "extended",
+            "text": "Budowa chemiczna organizmów, Białka: opisuje strukturę 1-, 2-, 3-i 4-rzędową białek"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "proteins"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-14-3",
+      "official": {
+        "number": "14.3",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "VI.6.2",
+            "stage": "lower",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ odpornościowy: rozróżnia odporność [...] naturalną i sztuczną, bierną i czynną"
+          },
+          {
+            "code": "VI.6.3",
+            "stage": "lower",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Układ odpornościowy: porównuje działanie surowicy i szczepionki [...]"
+          },
+          {
+            "code": "7.1",
+            "stage": "basic",
+            "text": "Układ odpornościowy: opisuje elementy układu odpornościowego człowieka"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "immune-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 18,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "V.10.2",
+            "stage": "extended",
+            "text": "Budowa i funkcjonowanie organizmu człowieka, Narządy zmysłów: przedstawia budowę oka [...] oraz wyjaśnia sposób ich działania (omawia drogę bodźca)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "IX.3.2",
+            "stage": "extended",
+            "text": "Ewolucja, Elementy genetyki populacji: przedstawia prawo Hardy’ego-Weinberga i stosuje je do rozwiązywania prostych zadań (jeden locus, dwa allele)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-genetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "IX.3.3",
+            "stage": "extended",
+            "text": "Ewolucja, Elementy genetyki populacji: wykazuje, że na poziomie genetycznym efektem doboru naturalnego są zmiany częstości genów w populacji"
+          },
+          {
+            "code": "IX.3.5",
+            "stage": "extended",
+            "text": "Ewolucja, Elementy genetyki populacji: przedstawia warunki, w których zachodzi dryf genetyczny i omawia jego skutki"
+          },
+          {
+            "code": "2.1",
+            "stage": "extended",
+            "text": "Dobór naturalny: wykazuje rolę mutacji [...] w powstawaniu zmienności, która jest surowcem ewolucji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-genetics",
+          "mutations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 1,
+        "paper_page": 20,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "VI.4.1",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: przedstawia teorię operonu"
+          },
+          {
+            "code": "VI.4.2",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: wyjaśnia, na czym polega kontrola negatywna i pozytywna w operonie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 20,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "VI.4.1",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: przedstawia teorię operonu"
+          },
+          {
+            "code": "VI.4.2",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: wyjaśnia, na czym polega kontrola negatywna i pozytywna w operonie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-17-3",
+      "official": {
+        "number": "17.3",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "VI.4.1",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: przedstawia teorię operonu"
+          },
+          {
+            "code": "VI.4.2",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Regulacja działania genów: wyjaśnia, na czym polega kontrola negatywna i pozytywna w operonie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-18-1",
+      "official": {
+        "number": "18.1",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 29,
+        "requirements": [
+          {
+            "code": "VI.5.4",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Genetyka mendlowska: opisuje sprzężenia genów (w tym sprzężenia z płcią) i przedstawia sposoby ich mapowania na chromosomie"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-18-2",
+      "official": {
+        "number": "18.2",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "VIII.6",
+            "stage": "lower",
+            "text": "Genetyka: wyjaśnia dziedziczenie grup krwi człowieka (układ AB0 [...])"
+          },
+          {
+            "code": "VI.5.1",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Genetyka mendlowska: [...] wyjaśnia i stosuje podstawowe pojęcia genetyki klasycznej (allel, allel dominujący, allel recesywny, locus, homozygota, heterozygota, genotyp, fenotyp)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-18-3",
+      "official": {
+        "number": "18.3",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "VIII.6",
+            "stage": "lower",
+            "text": "Genetyka: wyjaśnia dziedziczenie grup krwi człowieka (układ AB0 [...])"
+          },
+          {
+            "code": "VI.5.3",
+            "stage": "extended",
+            "text": "Genetyka i biotechnologia, Genetyka mendlowska: zapisuje i analizuje krzyżówki jednogenowe i dwugenowe (z dominacją zupełną i niezupełną oraz allelami wielokrotnymi [...]) oraz określa prawdopodobieństwo wystąpienia poszczególnych genotypów i fenotypów w pokoleniach potomnych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-19-1",
+      "official": {
+        "number": "19.1",
+        "points": 2,
+        "paper_page": 22,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "VII.1.1",
+            "stage": "extended",
+            "text": "Ekologia, Nisza ekologiczna: przedstawia podstawowe elementy niszy ekologicznej organizmu, rozróżniając zakres tolerancji organizmu względem warunków (czynników) środowiska oraz zbiór niezbędnych mu zasobów"
+          },
+          {
+            "code": "IX.2.1",
+            "stage": "extended",
+            "text": "Ewolucja, Dobór naturalny: wykazuje rolę mutacji i rekombinacji genetycznej w powstawaniu zmienności, która jest surowcem ewolucji"
+          },
+          {
+            "code": "IX.2.2",
+            "stage": "extended",
+            "text": "Ewolucja, Dobór naturalny: przedstawia mechanizm działania doboru naturalnego [...], omawia skutki doboru w postaci powstawania adaptacji u organizmów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-ecology",
+          "mutations",
+          "population-genetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-19-2",
+      "official": {
+        "number": "19.2",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "VII.1.1",
+            "stage": "extended",
+            "text": "Ekologia, Nisza ekologiczna: przedstawia podstawowe elementy niszy ekologicznej organizmu, rozróżniając zakres tolerancji organizmu względem warunków (czynników) środowiska [...]"
+          },
+          {
+            "code": "IX.2.1",
+            "stage": "extended",
+            "text": "Ewolucja, Dobór naturalny: wykazuje rolę mutacji i rekombinacji genetycznej w powstawaniu zmienności, która jest surowcem ewolucji"
+          },
+          {
+            "code": "IX.2.2",
+            "stage": "extended",
+            "text": "Ewolucja, Dobór naturalny: przedstawia mechanizm działania doboru naturalnego [...] omawia skutki doboru w postaci powstawania adaptacji u organizmów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-ecology",
+          "mutations",
+          "population-genetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-20-1",
+      "official": {
+        "number": "20.1",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 33,
+        "requirements": [
+          {
+            "code": "VII.3.6",
+            "stage": "extended",
+            "text": "Ekologia, Zależności międzygatunkowe: przedstawia skutki presji populacji zjadającego ([...] roślinożercy [...]) na populację zjadanego, jakim jest zmniejszenie konkurencji wśród zjadanych; przedstawia znaczenie tego zjawiska dla zachowania różnorodności gatunkowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "species-interactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-20-2",
+      "official": {
+        "number": "20.2",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "VII.3.6",
+            "stage": "extended",
+            "text": "Ekologia, Zależności międzygatunkowe: przedstawia skutki presji populacji zjadającego ([...] roślinożercy [...]) na populację zjadanego, jakim jest zmniejszenie konkurencji wśród zjadanych; przedstawia znaczenie tego zjawiska dla zachowania różnorodności gatunkowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "species-interactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-21-1",
+      "official": {
+        "number": "21.1",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "VII.4.3",
+            "stage": "extended",
+            "text": "Ekologia, Struktura i funkcjonowanie ekosystemu: określa rolę zależności pokarmowych w ekosystemie, przedstawia je w postaci łańcuchów i sieci pokarmowych, analizuje przedstawione (w postaci schematu, opisu itd.) sieci i łańcuchy pokarmowe"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ecosystems"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-21-2",
+      "official": {
+        "number": "21.2",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "VII.5.2",
+            "stage": "extended",
+            "text": "Ekologia, Przepływ energii i krążenie materii w przyrodzie: wyjaśnia, dlaczego wykres ilustrujący ilość energii przepływającej przez poziomy troficzne od roślin do drapieżców ostatniego rzędu ma postać piramidy"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ecosystems"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-22-1",
+      "official": {
+        "number": "22.1",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "2.1",
+            "stage": "basic",
+            "text": "Różnorodność biologiczna i jej zagrożenia: [...] wskazuje przyczyny spadku różnorodności genetycznej, wymierania gatunków, zanikania siedlisk i ekosystemów"
+          },
+          {
+            "code": "VIII.4",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna Ziemi: przedstawia wpływ człowieka na różnorodność biologiczną, podaje przykłady tego wpływu (zagrożenie gatunków rodzimych [...])"
+          },
+          {
+            "code": "VIII.6",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna Ziemi: uzasadnia konieczność stosowania ochrony czynnej dla zachowania wybranych gatunków i ekosystemów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-22-2",
+      "official": {
+        "number": "22.2",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "IX.4.3",
+            "stage": "extended",
+            "text": "Ewolucja, Powstawanie gatunków: wyjaśnia różnicę między specjacją allopatryczną a sympatryczną"
+          },
+          {
+            "code": "VIII.2",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna Ziemi: przedstawia wpływ zlodowaceń na rozmieszczenie gatunków (rola ostoi w przetrwaniu gatunków w trakcie zlodowaceń, gatunki reliktowe jako świadectwo przemian świata żywego); podaje przykłady reliktów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "evolution-evidence",
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2019-main-f2015-ext-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 26,
+        "scoring_page": 37,
+        "requirements": [
+          {
+            "code": "IX.4",
+            "stage": "extended",
+            "text": "Ewolucja. Źródła wiedzy o mechanizmach i przebiegu ewolucji: odczytuje z drzewa filogenetycznego relację pokrewieństwa ewolucyjnego gatunków [...]"
+          },
+          {
+            "code": "IX.5.3",
+            "stage": "extended",
+            "text": "Ewolucja. Źródła wiedzy o mechanizmach i przebiegu ewolucji, Pochodzenie i rozwój życia na Ziemi: opisuje warunki, w jakich zachodzi radiacja adaptacyjna oraz ewolucja zbieżna; podaje przykłady konwergencji i dywergencji; identyfikuje konwergencje i dywergencje na podstawie schematu, rysunku, opisu [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "evolution-evidence"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

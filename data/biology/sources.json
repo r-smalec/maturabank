@@ -1,0 +1,316 @@
+[
+  {
+    "year": 2005,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1A1P-052",
+    "total_points": 50,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19503/bc481e27ac01ca8bd0895d483d94e423eff00cb15b2c5192bbb008b258063b30",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19506/ddf8032005b478df8b326603aab340488dd07c4d165bdecc71b58b41a4e28ebf"
+  },
+  {
+    "year": 2005,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1A1P-052",
+    "total_points": 50,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19504/ed6fd3de5870674ee03c68582e326c57182b4a0680bbf4fea7110b90861c717f",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19505/bb2635bc07dd4e53d838f17648e44fb36cb1da34c30e9d86cc83ab442008122b"
+  },
+  {
+    "year": 2007,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-072",
+    "total_points": 50,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/pp_biol.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/roz_pp_biol.pdf",
+    "answers_kind": "solutions"
+  },
+  {
+    "year": 2007,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-072",
+    "total_points": 60,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/pr_biol.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/ark_mat207/biol_pr_rozw_a.pdf",
+    "answers_kind": "solutions"
+  },
+  {
+    "year": 2008,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-082",
+    "total_points": 50,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19627/663fc84fe0d00f8b56bbd290fa89d9311d0a5cc0cedb541c992db6eda5e94b54",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19629/2448521385c5a2c9692efbc529f7817348448394e59eddde40b764bbe258d1ca",
+    "answers_kind": "solutions"
+  },
+  {
+    "year": 2008,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-082",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19628/92badb9ab041fbb4184bda354d0296c6a184a956fdf1d843d1cc3ab065381bcb",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19630/fc9c01d3d5479e95d47f636125002f74deff3877387f4130107c6ef35d2e123e",
+    "answers_kind": "solutions"
+  },
+  {
+    "year": 2009,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-092",
+    "total_points": 50,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1_1P-092.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-092-PKPO.pdf",
+    "answers_pages": [
+      1,
+      14
+    ]
+  },
+  {
+    "year": 2009,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-092",
+    "total_points": 60,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1_1P-092.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-092-PKPO.pdf",
+    "answers_pages": [
+      15,
+      29
+    ]
+  },
+  {
+    "year": 2010,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-102",
+    "total_points": 50,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1-1P-102.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1-1P-102kp.pdf"
+  },
+  {
+    "year": 2010,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-102",
+    "total_points": 60,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1-1P-102.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1-1P-102kp.pdf"
+  },
+  {
+    "year": 2011,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-112",
+    "total_points": 50,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1_1P-112.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1_1P-112ko.pdf"
+  },
+  {
+    "year": 2011,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-112",
+    "total_points": 60,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1_1P-112.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1_1P-112ko.pdf"
+  },
+  {
+    "year": 2012,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-122",
+    "total_points": 50,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1-1P-122.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-P1-1P-122ko.pdf"
+  },
+  {
+    "year": 2012,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-122",
+    "total_points": 60,
+    "paper_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1-1P-122.pdf",
+    "answers_url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MBI-R1-1P-122ko.pdf"
+  },
+  {
+    "year": 2013,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-132",
+    "total_points": 50,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19799/3cd6c829bee3e75c855688c31118c85929c2b2dd66c0afee8fb8e25d1fed10e6",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19800/abfddd84af1c3d98a14ee8aafd0e9ea3b2d92ca44f8afdf2601f4abb6f56a245"
+  },
+  {
+    "year": 2013,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-132",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19801/26e330d76c5e86af450a475a8e114a43e8c961e5ee43a0fa8ecf088cdca0805b",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19802/1f8ae1b3167e9b2b970b613a25d61c43fed0d4c12262ee2ebe8c9652244ac6b2"
+  },
+  {
+    "year": 2014,
+    "formula": "2005",
+    "level": "basic",
+    "paper_code": "MBI-P1_1P-142",
+    "total_points": 50,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19877/4eb84c49bd15f96cb5410ca7544e3674cbb2b83d403d40dcf324652dc32dbb60",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19878/dd01f98181cf9d90316a0d8eb318b5b0dce7ea051401feadc1648ae6c20a18c5"
+  },
+  {
+    "year": 2014,
+    "formula": "2005",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-142",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/19879/b500463e5baa0a77375be411d8bbd0dde60a683d960207fb865ebb023e4c0142",
+    "answers_url": "https://egzaminy.gov.pl/pliki/19880/eab7c6d5b2563ae3a314c5c4d6b543d6c9feeee6422d775cbac5627807efbc51"
+  },
+  {
+    "year": 2015,
+    "cover_date": "2015-05-07",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-152",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7987/a7b22382cf8816ff656ce63ad64fc16b2940c0b160f46ac0166814f4f8c1bca0",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7988/02915913dbe7408732cd9b625478e8ef08ae3032a8a028fc4f1fcb11f14b413d"
+  },
+  {
+    "year": 2016,
+    "cover_date": "2016-05-11",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-162",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7852/9d2072af088e60d07a2be7017e030894b9ab54c8fc1a55fc93d6e85aa5d23cb3",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7853/0ccbe3c0de8551192e2e6c58033d6bc18a2dbb62b528a8b6ec19ca7fdb04cdfd"
+  },
+  {
+    "year": 2017,
+    "cover_date": "2017-05-12",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-172",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7738/05fd7b6a9737665daf572d914007d936f11b2e14b13322e36df7672cd7bbbba2",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7739/a45225e917a388943da9deba2ef1c1e79923a1521a16af1a36d3ca061740ece6"
+  },
+  {
+    "year": 2018,
+    "cover_date": "2018-05-10",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-182",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7620/622c163a311f6b08d0c0e367d7ebc526acba32990b207cdb8eae9554f05373be",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7621/0263909f7a125b74dec8fbcb5d0ac4523535c0baf8d787dc5aeef2bf0c0ec1b8"
+  },
+  {
+    "year": 2019,
+    "cover_date": "2019-05-10",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-192",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7503/960443c020b1dbf7cd561b54d4eead9076e8f24d881042a4803cd208df94db2a",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7504/6fc02f7942a11151cb8cfb01a6dfa05a132c2048274e1a5ffe0925fd127b2e25"
+  },
+  {
+    "year": 2020,
+    "cover_date": "2020-05-08",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "MBI-R1_1P-202",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7383/6156c69469d8dc79bde1948c82811fe25ac94af21095111186918ee7e2145eb3",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7384/f0e0d6ef6d6439305b4ee514db6d3db85c128bdb612b3bc6a814134df348edae"
+  },
+  {
+    "year": 2021,
+    "cover_date": "2021-05-12",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "EBIP-R0-100-2105",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7267/f5757bfbfabe56a35ed13b8d524c55b30bf9f16a7298b2062808d0ab06dce5d9",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7268/adf81397120e87eef9c3e3c801b03095ebfcd749e1161abbc29ff5715f68fce0"
+  },
+  {
+    "year": 2022,
+    "cover_date": "2022-05-12",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "EBIP-R0-100-2205",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7122/4f3b842c47794f6923d814caf542fdbe7280dd159d86f66647dfa4551e33a861",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7123/c01845e8bd637d8d4d99f8cbe74fb61d37353a769edc93f296c505783b18ddc2"
+  },
+  {
+    "year": 2023,
+    "cover_date": "2023-05-11",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "EBIP-R0-100-2305",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/7000/5f9003cb394302bdc5408a254e4132a7a479aad90d8d00223970c94540cc6225",
+    "answers_url": "https://egzaminy.gov.pl/pliki/7001/544ac107f058da9cc3d052500f9aa34b159baa25fb6cabfdb0606154d93434d9"
+  },
+  {
+    "year": 2023,
+    "cover_date": "2023-05-11",
+    "formula": "2023",
+    "level": "extended",
+    "paper_code": "MBIP-R0-100-2305",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/6742/dd944713ef936a79120a58cb2f5fb0d30a9bd0c9fdc43031c96d8e602a9f4bd7",
+    "answers_url": "https://egzaminy.gov.pl/pliki/6743/1c5007f3926c34ec36d119f705cb423bdb589707d62896215dc11b4a2755639c"
+  },
+  {
+    "year": 2024,
+    "cover_date": "2024-05-14",
+    "formula": "2015",
+    "level": "extended",
+    "paper_code": "EBIP-R0-100-2405",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/6912/7f7f30b2172d51e5a4c2abbe013dc3c404ba7edb5e839a6d94f77ebc67fe7343",
+    "answers_url": "https://egzaminy.gov.pl/pliki/6914/7fc5498815abb08836cabfed7c411892a6a7e477ff413d87f462fb6d87c55163"
+  },
+  {
+    "year": 2024,
+    "cover_date": "2024-05-14",
+    "formula": "2023",
+    "level": "extended",
+    "paper_code": "MBIP-R0-100-2405",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/6459/e6e869b712d387c06c3fc17ca9ba90fd1abd3ce67a4efb6e0ad4d4a0903ec56e",
+    "answers_url": "https://egzaminy.gov.pl/pliki/6461/9c15990b332e11194bf969f138263744b08302b0a777a779da078a24c2d46ba5"
+  },
+  {
+    "year": 2025,
+    "cover_date": "2025-05-09",
+    "formula": "2023",
+    "level": "extended",
+    "paper_code": "MBIP-R0-100-2505",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/6196/809db92db1bd17bf63e7d08e91142d09fb2709867749452c010b43f052beeb4f",
+    "answers_url": "https://egzaminy.gov.pl/pliki/6198/d52ea7bfeedbbb4d3a5a8c1f9bf6d754c7b2bfcb1b04ceb5cf0f1f573489e40d"
+  },
+  {
+    "year": 2026,
+    "cover_date": "2026-05-08",
+    "formula": "2023",
+    "level": "extended",
+    "paper_code": "MBIP-R0-100-2605",
+    "total_points": 60,
+    "paper_url": "https://egzaminy.gov.pl/pliki/5939/86e10dd03566c366a2e48cd867e9ca38ade34ac929a2ab040604552311c76846",
+    "answers_url": "https://egzaminy.gov.pl/pliki/5941/d6e6f8eb63c5bcf4e68396ffb18885529510a4be7f64cd885009b5f7948fe32f"
+  }
+]

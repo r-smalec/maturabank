@@ -335,7 +335,8 @@ class Site:
     def exam_pages(self) -> None:
         exams = [(s, e) for s in self.subjects for e in s.exams]
         years = sorted({e.year for _, e in exams}, reverse=True)
-        names = " i ".join(s.taxonomy.name_genitive for s in self.subjects)
+        genitives = [s.taxonomy.name_genitive for s in self.subjects]
+        names = " i ".join(filter(None, [", ".join(genitives[:-1]), genitives[-1]]))
         missing = {
             s.taxonomy.name: sorted(set(range(years[-1], years[0])) - {e.year for e in s.exams})
             for s in self.subjects

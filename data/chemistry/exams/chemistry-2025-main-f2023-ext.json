@@ -1,0 +1,1352 @@
+{
+  "id": "chemistry-2025-main-f2023-ext",
+  "subject": "chemistry",
+  "year": 2025,
+  "session": "main",
+  "cover_date": "2025-05-16",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MCHP-R0-100-2505",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/6202/8f8bebd70b4cdee28cea83c1e4eaa84a4764b9daf9e36ed41cdc1b618c3682ad",
+      "sha256": "b04e9de225720846eeaee037c981ea1b12ae57db537cb5c19f7b0dd5398df017",
+      "pages": 36
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/6204/74de228e65345fff1487f162e298cafb72867d66be98b8c5e99a43030f50c465",
+      "sha256": "6a5a5a09579ff988b4e9c15e7e73eeb68d7aec7707dfeed033600c76fab74b20",
+      "pages": 39
+    }
+  ],
+  "tasks": [
+    {
+      "id": "chemistry-2025-main-f2023-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "II.2",
+            "stage": "extended",
+            "text": "Budowa atomu: stosuje zasady rozmieszczania elektronów na orbitalach (zakaz Pauliego i regułę Hunda) w atomach pierwiastków wieloelektronowych"
+          },
+          {
+            "code": "II.4",
+            "stage": "extended",
+            "text": "Budowa atomu: określa przynależność pierwiastków do bloków konfiguracyjnych: s, p i d układu okresowego [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "II.1",
+            "stage": "extended",
+            "text": "Budowa atomu: interpretuje wartości liczb kwantowych; opisuje stan elektronu w atomie za pomocą liczb kwantowych; stosuje pojęcia: powłoka, podpowłoka [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "II.1",
+            "stage": "extended",
+            "text": "Budowa atomu: [...] stosuje pojęcia: powłoka, podpowłoka [...]"
+          },
+          {
+            "code": "II.2",
+            "stage": "extended",
+            "text": "Budowa atomu: stosuje zasady rozmieszczania elektronów na orbitalach (zakaz Pauliego i regułę Hunda) w atomach pierwiastków wieloelektronowych"
+          },
+          {
+            "code": "II.3",
+            "stage": "extended",
+            "text": "Budowa atomu: pisze konfiguracje elektronowe atomów pierwiastków do Z=38 oraz ich jonów o podanym ładunku, uwzględniając przynależność elektronów do podpowłok (zapisy konfiguracji: pełne [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "I.4",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: pisze równania [...] sztucznych reakcji jądrowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "isotopes-radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "I.4",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: pisze równania [...] sztucznych reakcji jądrowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "isotopes-radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "VII.4",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: opisuje typowe właściwości chemiczne tlenków pierwiastków [...], w tym zachowanie wobec wody [...]; pisze odpowiednie równania reakcji w formie cząsteczkowej [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "VIII.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje zasady bilansu elektronowo--jonowego – dobiera współczynniki stechiometryczne w schematach reakcji utleniania-redukcji (w formie cząsteczkowej i jonowej)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-4",
+      "official": {
+        "number": "4",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "I.5",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: ustala wzór empiryczny i rzeczywisty związku chemicznego (nieorganicznego [...]) na podstawie jego składu i masy molowej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mole-formulas"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "VIII.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje zasady bilansu elektronowo--jonowego – dobiera współczynniki stechiometryczne w schematach reakcji utleniania-redukcji (w formie cząsteczkowej [...])"
+          },
+          {
+            "code": "X.10",
+            "stage": "extended",
+            "text": "Metale, niemetale i ich związki: analizuje i porównuje właściwości [...] chemiczne fluorowców"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction",
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "III.2",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: pisze wzory elektronowe typowych cząsteczek związków kowalencyjnych [...]"
+          },
+          {
+            "code": "III.4",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: [...] przewiduje budowę przestrzenną drobin metodą VSEPR; określa kształt drobin [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds",
+          "molecular-geometry"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "VII.3",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: pisze równania reakcji otrzymywania tlenków pierwiastków o liczbach atomowej od 1 do 30 ([...] rozkład [...] wodorotlenków, np. Cu(OH)2)"
+          },
+          {
+            "code": "VII.7",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: projektuje i przeprowadza doświadczenie pozwalające otrzymać różnymi metodami: wodorotlenki [...] i sole [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-7-1",
+      "official": {
+        "number": "7.1",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "VII.8",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: projektuje [...] doświadczenie, którego przebieg pozwoli wykazać charakter chemiczny wodorotlenku (zasadowy, amfoteryczny); wnioskuje o charakterze chemicznym wodorotlenku na podstawie wyników doświadczenia [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-7-2",
+      "official": {
+        "number": "7.2",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "VII.3",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: pisze równania reakcji otrzymywania tlenków pierwiastków o liczbach atomowych od 1 do 30 ([...] rozkład [...] wodorotlenków, np. Cu(OH)2)"
+          },
+          {
+            "code": "VII.8",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: projektuje [...] doświadczenie, którego przebieg pozwoli wykazać charakter chemiczny wodorotlenku (zasadowy, amfoteryczny); wnioskuje o charakterze chemicznym wodorotlenku na podstawie wyników doświadczenia; pisze odpowiednie równania reakcji potwierdzające charakter chemiczny wodorotlenków (w tym równania reakcji otrzymywania hydroksokompleksów)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-8",
+      "official": {
+        "number": "8",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia, z uwzględnieniem wydajności reakcji, dotyczące: liczby moli oraz mas substratów i produktów [...] po zmieszaniu substratów w stosunku stechiometrycznym i niestechiometrycznym"
+          },
+          {
+            "code": "V.2",
+            "stage": "extended",
+            "text": "Roztwory: wykonuje obliczenia [...] z zastosowaniem pojęć: stężenie [...] molowe [...]"
+          },
+          {
+            "code": "VI.3",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: interpretuje wartości pKw, pH [...]"
+          },
+          {
+            "code": "VI.4",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: wykonuje obliczenia z zastosowaniem pojęć: [...] pH, iloczyn jonowy wody [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "stoichiometric-calculations",
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-9",
+      "official": {
+        "number": "9",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "VII.9",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: opisuje typowe właściwości chemiczne kwasów, w tym zachowanie wobec metali [...]; projektuje [...] odpowiednie doświadczenia; pisze odpowiednie równania reakcji"
+          },
+          {
+            "code": "X.5",
+            "stage": "extended",
+            "text": "Metale, niemetale i ich związki: pisze równania reakcji ilustrujące typowe właściwości chemiczne metali wobec [...] kwasów nieutleniających ([...] Zn [...]), przewiduje i opisuje przebieg reakcji [...] stężonego kwasu azotowego(V) z [...] Ag"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds",
+          "metals"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-10-1",
+      "official": {
+        "number": "10.1",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "IV.2",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: przewiduje wpływ: stężenia (ciśnienia) substratów [...] i temperatury na szybkość reakcji [...]"
+          },
+          {
+            "code": "IV.6",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: wykazuje się znajomością i rozumieniem pojęć: stan równowagi dynamicznej i stała równowagi [...]"
+          },
+          {
+            "code": "IV.8",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: [...] stosuje regułę Le Chateliera-Brauna (regułę przekory) do jakościowego określenia wpływu zmian temperatury [...] i ciśnienia na układ pozostający w stanie równowagi dynamicznej"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-equilibrium",
+          "reaction-kinetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-10-2",
+      "official": {
+        "number": "10.2",
+        "points": 4,
+        "paper_page": 15,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "IV.2",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: przewiduje wpływ: stężenia (ciśnienia) substratów [...] na szybkość reakcji [...]"
+          },
+          {
+            "code": "IV.3",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: [...] na podstawie danych doświadczalnych ilustrujących związek między stężeniem substratu a szybkością reakcji określa rząd reakcji i pisze równanie kinetyczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "reaction-kinetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-11",
+      "official": {
+        "number": "11",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "VI.7",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: klasyfikuje substancje jako kwasy lub zasady zgodnie z teorią Brønsteda--Lowry’ego; wskazuje sprzężone pary kwas – zasada"
+          },
+          {
+            "code": "VI.8",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: uzasadnia przyczynę [...] odczynu niektórych wodnych roztworów soli zgodnie z teorią Brønsteda-Lowry’ego; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-12",
+      "official": {
+        "number": "12",
+        "points": 3,
+        "paper_page": 17,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "VI.3",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: interpretuje wartości [...] pH, Ka, Kb [...]"
+          },
+          {
+            "code": "VI.4",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: wykonuje obliczenia z zastosowaniem pojęć: stała dysocjacji [...], pH [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis",
+          "acid-base-strength"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-13",
+      "official": {
+        "number": "13",
+        "points": 2,
+        "paper_page": 18,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia, z uwzględnieniem wydajności reakcji, dotyczące: liczby moli oraz mas substratów i produktów (stechiometria wzorów i równań chemicznych), objętości gazów w warunkach normalnych, po zmieszaniu substratów w stosunku stechiometrycznym i niestechiometrycznym"
+          },
+          {
+            "code": "I.8",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: stosuje do obliczeń równanie Clapeyrona"
+          },
+          {
+            "code": "IV.6",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: wykazuje się znajomością i rozumieniem pojęć: stan równowagi dynamicznej i stała równowagi; pisze wyrażenie na stałą równowagi danej reakcji"
+          },
+          {
+            "code": "IV.7",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: oblicza wartość stałej równowagi reakcji odwracalnej; oblicza stężenia równowagowe albo stężenia początkowe reagentów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "chemical-equilibrium"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 2,
+        "paper_page": 19,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "VIII.2",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wskazuje utleniacz, reduktor, proces utleniania i redukcji w podanej reakcji"
+          },
+          {
+            "code": "VIII.6",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: przewiduje kierunek przebiegu reakcji utleniania-redukcji na podstawie wartości potencjałów standardowych półogniw; pisze odpowiednie równana reakcji"
+          },
+          {
+            "code": "IX.1",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: stosuje pojęcia: [...] potencjał standardowy półogniwa [...], SEM"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electrochemistry",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "VIII.6",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: przewiduje kierunek przebiegu reakcji utleniania-redukcji na podstawie wartości potencjałów standardowych półogniw; pisze odpowiednie równana reakcji"
+          },
+          {
+            "code": "IX.1",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: stosuje pojęcia: półogniwo, anoda, katoda, ogniwo galwaniczne, klucz elektrolityczny, potencjał standardowy półogniwa [...], SEM"
+          },
+          {
+            "code": "IX.2",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: pisze i rysuje schemat ogniwa odwracalnego i nieodwracalnego"
+          },
+          {
+            "code": "IX.3",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: pisze równania reakcji zachodzących na elektrodach [...] ogniwa galwanicznego [...]; projektuje ogniwo, w którym zachodzi dana reakcja chemiczna; pisze schemat tego ogniwa"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electrochemistry"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 20,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "IV.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: stosuje pojęcie standardowej entalpii przemiany; interpretuje zapis ΔH < 0 i ΔH > 0; [...]"
+          },
+          {
+            "code": "XIII.2",
+            "stage": "extended",
+            "text": "Węglowodory: opisuje właściwości chemiczne alkanów na przykładzie reakcji: spalania [...]; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "thermochemistry",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "IV.9",
+            "stage": "extended",
+            "text": "Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych: [...] określa efekt energetyczny reakcji chemicznej na podstawie wartości entalpii"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "thermochemistry"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 2,
+        "paper_page": 22,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "XII.2",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: stosuje pojęcia: [...] rzędowość w związkach organicznych, izomeria konstytucyjna (szkieletowa, położenia, grup funkcyjnych) [...]"
+          },
+          {
+            "code": "XIII.3",
+            "stage": "extended",
+            "text": "Węglowodory: opisuje właściwości chemiczne alkenów na przykładzie reakcji: [...] addycji: [...] H2O [...]; przewiduje produkty reakcji przyłączenia cząsteczek niesymetrycznych do niesymetrycznych alkenów na podstawie reguły Markownikowa (produkty główne i uboczne) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "XII.2",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: stosuje pojęcia: [...] rzędowość w związkach organicznych, izomeria konstytucyjna (szkieletowa, położenia, grup funkcyjnych) [...]"
+          },
+          {
+            "code": "XIII.3",
+            "stage": "extended",
+            "text": "Węglowodory: opisuje właściwości chemiczne alkenów na przykładzie reakcji: [...] addycji: [...] HBr, H2O [...]; przewiduje produkty reakcji przyłączenia cząsteczek niesymetrycznych do niesymetrycznych alkenów na podstawie reguły Markownikowa (produkty główne i uboczne) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-18",
+      "official": {
+        "number": "18",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 29,
+        "requirements": [
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: klasyfikuje reakcje związków organicznych ze względu na typ procesu (addycja, eliminacja, substytucja, polimeryzacja, kondensacja) i mechanizm reakcji (elektrofilowy, nukleofilowy, rodnikowy); wyjaśnia mechanizmy reakcji; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-19",
+      "official": {
+        "number": "19",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: klasyfikuje reakcje związków organicznych ze względu na typ procesu (addycja, eliminacja, substytucja, polimeryzacja, kondensacja) i mechanizm reakcji (elektrofilowy, nukleofilowy, rodnikowy); wyjaśnia mechanizmy reakcji; pisze odpowiednie równania reakcji"
+          },
+          {
+            "code": "XIII.2",
+            "stage": "extended",
+            "text": "Węglowodory: opisuje właściwości chemiczne alkanów na przykładzie reakcji: [...] substytucji atomu (lub atomów) wodoru przez atom (lub atomy) chloru albo bromu przy udziale światła; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-20",
+      "official": {
+        "number": "20",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: [...] na podstawie nazw systematycznych [...] rysuje ich wzory strukturalne i półstrukturalne (grupowe)"
+          },
+          {
+            "code": "XVI.1",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: wskazuje grupę karboksylową i resztę kwasową we wzorach kwasów karboksylowych (alifatycznych i aromatycznych)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-21",
+      "official": {
+        "number": "21",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: [...] na podstawie nazw systematycznych rysuje ich wzory strukturalne i półstrukturalne (grupowe)"
+          },
+          {
+            "code": "XV.1",
+            "stage": "extended",
+            "text": "Związki karbonylowe – aldehydy i ketony: opisuje podobieństwa i różnice w budowie cząsteczek aldehydów i ketonów (położenie grupy karbonylowej)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "aldehydes-ketones"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "XII.5",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: wyjaśnia zjawisko izomerii optycznej; wskazuje centrum stereogeniczne (asymetryczny atom węgla) [...]; ocenia, czy cząsteczka [...] jest chiralna"
+          },
+          {
+            "code": "XIV.1",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: [...]; wskazuje wzory alkoholi pierwszo-, drugo-, i trzeciorzędowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "alcohols-phenols"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 27,
+        "scoring_page": 33,
+        "requirements": [
+          {
+            "code": "VIII.4",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: oblicza stopnie utlenienia pierwiastków w [...] cząsteczce związku [...] organicznego"
+          },
+          {
+            "code": "VIII.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje zasady bilansu elektronowo--jonowego [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 28,
+        "scoring_page": 33,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie [...] właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: [...] związków jednofunkcyjnych ([...] estrów [...]) [...]"
+          },
+          {
+            "code": "XII.6",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: analizuje zmiany właściwości fizycznych [...]"
+          },
+          {
+            "code": "XVII.9",
+            "stage": "extended",
+            "text": "Estry i tłuszcze: [...] prezentuje informacje o właściwościach fizycznych [...] estrów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "esters-fats"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-25-1",
+      "official": {
+        "number": "25.1",
+        "points": 1,
+        "paper_page": 28,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "XII.5",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: [...] rysuje wzory w projekcji Fischera izomerów optycznych: enancjomerów [...]"
+          },
+          {
+            "code": "XVI.8",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: [...] prezentuje informacje o budowie [...] hydroksykwasów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-25-2",
+      "official": {
+        "number": "25.2",
+        "points": 1,
+        "paper_page": 29,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "XIII.6",
+            "stage": "extended",
+            "text": "Węglowodory: [...]; rysuje wzór polimeru powstającego z monomeru o podanym wzorze lub nazwie [...]"
+          },
+          {
+            "code": "XVI.8",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: [...] prezentuje informacje o [...] możliwości tworzenia [...] estrów międzycząsteczkowych ([...] poliestry) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons",
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 29,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "XVI.4",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: opisuje właściwości chemiczne kwasów karboksylowych na podstawie reakcji tworzenia: soli [...]; pisze odpowiednie równania reakcji; projektuje i przeprowadza doświadczenia pozwalające otrzymywać sole kwasów karboksylowych (w reakcjach kwasów z: metalami, tlenkami metali, wodorotlenkami metali i solami kwasów o mniejszej mocy)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-27-1",
+      "official": {
+        "number": "27.1",
+        "points": 1,
+        "paper_page": 30,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "XIV.6",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: opisuje właściwości chemiczne fenoli na podstawie reakcji z: sodem, wodorotlenkiem sodu [...]; pisze odpowiednie równania reakcji dla fenolu (benzenolu, hydroksybenzenu) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-27-2",
+      "official": {
+        "number": "27.2",
+        "points": 1,
+        "paper_page": 30,
+        "scoring_page": 36,
+        "requirements": [
+          {
+            "code": "XIV.6",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: opisuje właściwości chemiczne fenoli na podstawie reakcji z: sodem, wodorotlenkiem sodu, bromem, kwasem azotowym(V); pisze odpowiednie równania reakcji dla benzenolu (fenolu, hydroksybenzenu) i jego pochodnych; projektuje i przeprowadza doświadczenie, którego przebieg pozwoli odróżnić alkohol od fenolu; na podstawie wyników doświadczenia klasyfikuje substancję do alkoholi lub fenoli"
+          },
+          {
+            "code": "XVIII.4",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: porównuje i wyjaśnia przyczynę zasadowych właściwości [...] amin; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols",
+          "amines-amides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-27-3",
+      "official": {
+        "number": "27.3",
+        "points": 1,
+        "paper_page": 31,
+        "scoring_page": 37,
+        "requirements": [
+          {
+            "code": "VIII.1",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje pojęcia: stopień utlenienia, utleniacz, reduktor, utlenianie, redukcja"
+          },
+          {
+            "code": "VIII.4",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: oblicza stopnie utlenienia pierwiastków w [...] cząsteczce związku [...] organicznego"
+          },
+          {
+            "code": "XVIII.4",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: porównuje i wyjaśnia przyczynę zasadowych właściwości [...] amin; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction",
+          "amines-amides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-28-1",
+      "official": {
+        "number": "28.1",
+        "points": 1,
+        "paper_page": 32,
+        "scoring_page": 38,
+        "requirements": [
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: klasyfikuje reakcje związków organicznych ze względu na typ procesu [...]; pisze odpowiednie równania reakcji"
+          },
+          {
+            "code": "XVIII.6",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: [...] wyjaśnia, co oznacza, że aminokwasy białkowe są α-aminokwasami [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-28-2",
+      "official": {
+        "number": "28.2",
+        "points": 1,
+        "paper_page": 32,
+        "scoring_page": 38,
+        "requirements": [
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: klasyfikuje reakcje związków organicznych ze względu na typ procesu [...]; pisze odpowiednie równania reakcji"
+          },
+          {
+            "code": "XVIII.6",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: [...] wyjaśnia, co oznacza, że aminokwasy białkowe są α-aminokwasami [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2025-main-f2023-ext-29",
+      "official": {
+        "number": "29",
+        "points": 1,
+        "paper_page": 33,
+        "scoring_page": 39,
+        "requirements": [
+          {
+            "code": "XX.1",
+            "stage": "extended",
+            "text": "Cukry: dokonuje podziału cukrów na proste i złożone, klasyfikuje cukry proste ze względu na grupę funkcyjną i liczbę atomów węgla w cząsteczce; wyjaśnia, co oznacza, że naturalne monosacharydy należą do szeregu konfiguracyjnego D"
+          },
+          {
+            "code": "XX.3",
+            "stage": "extended",
+            "text": "Cukry: [...]; rysuje wzory taflowe (Hawortha) anomerów α i β glukozy i fruktozy [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sugars"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

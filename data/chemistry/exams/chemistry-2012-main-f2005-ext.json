@@ -1,0 +1,799 @@
+{
+  "id": "chemistry-2012-main-f2005-ext",
+  "subject": "chemistry",
+  "year": 2012,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "extended",
+  "paper_code": "MCH-R1_1P-122",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MCH-R1-1P-122.pdf",
+      "sha256": "7aa0115bfc208d688fa3bae62fcfc86e9109e5129d690746a1d5f04c3dbe8310",
+      "pages": 22
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://oke.wroc.pl/wp-content/uploads/library/File/pdfy/MCH-R1-1P-122ko.pdf",
+      "sha256": "82cd0b4e7d774ecfc65d8585ee02e5446b495945b3f4c22ec0a0cbfcd56b1e8c",
+      "pages": 17
+    }
+  ],
+  "tasks": [
+    {
+      "id": "chemistry-2012-main-f2005-ext-1",
+      "official": {
+        "number": "1",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-4",
+      "official": {
+        "number": "4",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "isotopes-radioactivity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-5",
+      "official": {
+        "number": "5",
+        "points": 1,
+        "paper_page": 3,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "molecular-geometry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "reaction-kinetics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "thermochemistry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-8",
+      "official": {
+        "number": "8",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "thermochemistry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-9",
+      "official": {
+        "number": "9",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mole-formulas"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-10",
+      "official": {
+        "number": "10",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-11",
+      "official": {
+        "number": "11",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nonmetals",
+          "oxidation-reduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-12",
+      "official": {
+        "number": "12",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-13",
+      "official": {
+        "number": "13",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-15",
+      "official": {
+        "number": "15",
+        "points": 3,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds",
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-16",
+      "official": {
+        "number": "16",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds",
+          "metals"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-17",
+      "official": {
+        "number": "17",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 7,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "reaction-kinetics"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-18",
+      "official": {
+        "number": "18",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength",
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-19",
+      "official": {
+        "number": "19",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 8,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-20",
+      "official": {
+        "number": "20",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-21",
+      "official": {
+        "number": "21",
+        "points": 3,
+        "paper_page": 11,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals",
+          "oxidation-reduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-22",
+      "official": {
+        "number": "22",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 9,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrochemistry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-23",
+      "official": {
+        "number": "23",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 10,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "electrochemistry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-24",
+      "official": {
+        "number": "24",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons",
+          "oxidation-reduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-25",
+      "official": {
+        "number": "25",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 11,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-26",
+      "official": {
+        "number": "26",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "metals",
+          "aldehydes-ketones"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-27",
+      "official": {
+        "number": "27",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "aldehydes-ketones"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-28",
+      "official": {
+        "number": "28",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 12,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sugars"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-29",
+      "official": {
+        "number": "29",
+        "points": 3,
+        "paper_page": 15,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "sugars",
+          "oxidation-reduction"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-30",
+      "official": {
+        "number": "30",
+        "points": 3,
+        "paper_page": 15,
+        "scoring_page": 13,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons",
+          "organic-structure-isomerism"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-31",
+      "official": {
+        "number": "31",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons",
+          "thermochemistry"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-32",
+      "official": {
+        "number": "32",
+        "points": 2,
+        "paper_page": 16,
+        "scoring_page": 14,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-33",
+      "official": {
+        "number": "33",
+        "points": 2,
+        "paper_page": 17,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-34",
+      "official": {
+        "number": "34",
+        "points": 2,
+        "paper_page": 17,
+        "scoring_page": 15,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols",
+          "ph-hydrolysis"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-35",
+      "official": {
+        "number": "35",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "esters-fats"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-36",
+      "official": {
+        "number": "36",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds",
+          "amines-amides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-37",
+      "official": {
+        "number": "37",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 16,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amines-amides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2012-main-f2005-ext-38",
+      "official": {
+        "number": "38",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 17,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "amines-amides"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

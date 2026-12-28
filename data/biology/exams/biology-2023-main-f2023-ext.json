@@ -1,0 +1,1371 @@
+{
+  "id": "biology-2023-main-f2023-ext",
+  "subject": "biology",
+  "year": 2023,
+  "session": "main",
+  "cover_date": "2023-05-11",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MBIP-R0-100-2305",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/6742/dd944713ef936a79120a58cb2f5fb0d30a9bd0c9fdc43031c96d8e602a9f4bd7",
+      "sha256": "caf369754500bda75bbf6831d9a63ae241a47bc708dcfe5c04f4351f83e7a456",
+      "pages": 32
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/6743/1c5007f3926c34ec36d119f705cb423bdb589707d62896215dc11b4a2755639c",
+      "sha256": "157d0b2ccd1a66154993f04c69a2dabddc3be1fe0cc60a8942808b3278cebdfc",
+      "pages": 35
+    }
+  ],
+  "tasks": [
+    {
+      "id": "biology-2023-main-f2023-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "III.5.2",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Pozyskiwanie energii użytecznej biologicznie: analizuje na podstawie schematu przebieg [...] reakcji pomostowej [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": [
+          {
+            "code": "III.5.1",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Pozyskiwanie energii użytecznej biologicznie: wykazuje związek budowy mitochondrium z przebiegiem procesu oddychania komórkowego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-1-3",
+      "official": {
+        "number": "1.3",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "III.5.2",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Pozyskiwanie energii użytecznej biologicznie: analizuje na podstawie schematu przebieg glikolizy, reakcji pomostowej i cyklu Krebsa, wyróżnia substraty i produkty tych procesów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-1-4",
+      "official": {
+        "number": "1.4",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "III.5.5",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Pozyskiwanie energii użytecznej biologicznie: porównuje drogi przemiany pirogronianu w fermentacji [...] mleczanowej i w oddychaniu tlenowym"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cellular-respiration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-2-1",
+      "official": {
+        "number": "2.1",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "IX.4.2",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Rozmnażanie i rozprzestrzenianie się roślin: przedstawia budowę kwiatów roślin nasiennych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-2-2",
+      "official": {
+        "number": "2.2",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "IX.1.2",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Rośliny lądowe i wtórnie wodne: przedstawia na przykładzie rodzimych gatunków cechy charakterystyczne [...] nasiennych oraz na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup"
+          },
+          {
+            "code": "IX.4.1",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Rozmnażanie i rozprzestrzenianie się roślin: wykazuje [...] stopniową redukcję gametofitu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-structure",
+          "plant-reproduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-2-3",
+      "official": {
+        "number": "2.3",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "IX.4.3",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Rozmnażanie i rozprzestrzenianie się roślin: wykazuje związek budowy kwiatu roślin okrytonasiennych ze sposobem ich zapylania"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-3-1",
+      "official": {
+        "number": "3.1",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "IX.4.4",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Rozmnażanie i rozprzestrzenianie się roślin: opisuje sposób powstawania gametofitów roślin nasiennych"
+          },
+          {
+            "code": "XI.2.9",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Rozmnażanie i rozwój. Zdający: a) przedstawia istotę rozmnażania płciowego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction",
+          "reproduction-development"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-3-2",
+      "official": {
+        "number": "3.2",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "IV.7",
+            "stage": "extended",
+            "text": "Podziały komórkowe: przedstawia znaczenie [...] mejozy w zachowaniu ciągłości życia na Ziemi"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "cell-division"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-4-1",
+      "official": {
+        "number": "4.1",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "IX.3.5",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: analizuje wpływ czynników zewnętrznych i wewnętrznych na przebieg procesu fotosyntezy [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-4-2",
+      "official": {
+        "number": "4.2",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "IX.3.5",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: analizuje wpływ czynników zewnętrznych i wewnętrznych na przebieg procesu fotosyntezy [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-4-3",
+      "official": {
+        "number": "4.3",
+        "points": 1,
+        "paper_page": 9,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "IX.3.5",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: analizuje wpływ czynników zewnętrznych i wewnętrznych na przebieg procesu fotosyntezy [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-5-1",
+      "official": {
+        "number": "5.1",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "III.4.3",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Fotosynteza: analizuje na podstawie schematu przebieg [...] fazy niezależnej od światła; wyróżnia substraty i produkty [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photosynthesis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-5-2",
+      "official": {
+        "number": "5.2",
+        "points": 1,
+        "paper_page": 11,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "III.4.3",
+            "stage": "extended",
+            "text": "Energia i metabolizm, Fotosynteza: analizuje na podstawie schematu przebieg [...] fazy niezależnej od światła; wyróżnia substraty i produkty [...]"
+          },
+          {
+            "code": "IX.3.4",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: przedstawia adaptacje anatomiczne i fizjologiczne roślin typu C4 [...] do przeprowadzania fotosyntezy w określonych warunkach środowiska"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "photosynthesis",
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-5-3",
+      "official": {
+        "number": "5.3",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 12,
+        "requirements": [
+          {
+            "code": "IX.3.4",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: przedstawia adaptacje anatomiczne i fizjologiczne roślin typu C4 [...] do przeprowadzania fotosyntezy w określonych warunkach środowiska"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-5-4",
+      "official": {
+        "number": "5.4",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 13,
+        "requirements": [
+          {
+            "code": "IX.3.4",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Odżywianie się roślin: przedstawia adaptacje anatomiczne i fizjologiczne roślin typu C4 [...] do przeprowadzania fotosyntezy w określonych warunkach środowiska"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-6-1",
+      "official": {
+        "number": "6.1",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "IX.5.3",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Wzrost i rozwój roślin: określa rolę auksyn [...] w procesach wzrostu i rozwoju roślin"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-reproduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-6-2",
+      "official": {
+        "number": "6.2",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "IX.2.3",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Gospodarka wodna i odżywianie mineralne roślin: wykazuje wpływ czynników zewnętrznych (temperatura [...], wilgotność [...]) na bilans wodny roślin [...]"
+          },
+          {
+            "code": "IX.2.4",
+            "stage": "extended",
+            "text": "Różnorodność roślin, Gospodarka wodna i odżywianie mineralne roślin: opisuje wpływ suszy fizjologicznej na bilans wodny rośliny [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "plant-nutrition"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-7-1",
+      "official": {
+        "number": "7.1",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "XI.2.3",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wymiana gazowa i krążenie. Zdający: d) porównuje [...] budowę płuc gromad kręgowców, f ) wyjaśnia mechanizm wentylacji płuc u płazów [...] i ssaków"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-7-2",
+      "official": {
+        "number": "7.2",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "XI.2.4",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wydalanie i osmoregulacja. Zdający: a) wykazuje konieczność regulacji osmotycznej u zwierząt żyjących w różnych środowiskach"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "excretory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-8-1",
+      "official": {
+        "number": "8.1",
+        "points": 1,
+        "paper_page": 14,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "X.2",
+            "stage": "extended",
+            "text": "Różnorodność zwierząt: wymienia cechy pozwalające na rozróżnienie [...] pierścienic [...] i stawonogów [...]"
+          },
+          {
+            "code": "X.3",
+            "stage": "extended",
+            "text": "Różnorodność zwierząt: wymienia cechy pozwalające na rozróżnienie [...] gadów [...]; na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "invertebrates",
+          "vertebrates"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-8-2",
+      "official": {
+        "number": "8.2",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "XVI.5",
+            "stage": "extended",
+            "text": "Ewolucja: wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne"
+          },
+          {
+            "code": "XVI.6",
+            "stage": "extended",
+            "text": "Ewolucja: określa warunki, w jakich zachodzi dryf genetyczny"
+          },
+          {
+            "code": "XVI.12",
+            "stage": "extended",
+            "text": "Ewolucja: przedstawia mechanizm powstawania gatunków wskutek specjacji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-genetics",
+          "evolution-evidence"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "XI.2.1",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Odżywianie się. Zdający: h) przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 1,
+        "paper_page": 15,
+        "scoring_page": 18,
+        "requirements": [
+          {
+            "code": "XI.2.1",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Odżywianie się. Zdający: e) przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu"
+          },
+          {
+            "code": "XI.2.4",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: objaśnia funkcjonowanie organizmu człowieka na różnych poziomach złożoności [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-10-1",
+      "official": {
+        "number": "10.1",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "I.2.1",
+            "stage": "extended",
+            "text": "Chemizm życia, Składniki organiczne: [...] rozróżnia [...] polisacharydy ([...] chityna) i określa znaczenie biologiczne węglowodanów [...]"
+          },
+          {
+            "code": "I.2.2",
+            "stage": "extended",
+            "text": "Chemizm życia, Składniki organiczne: [...] określa biologiczne znaczenie białek ([...] kolagen [...]) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carbohydrates-lipids",
+          "proteins"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-10-2",
+      "official": {
+        "number": "10.2",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "XI.2.3",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wymiana gazowa i krążenie. Zdający: g) wykazuje związek między budową i funkcją elementów układu oddechowego człowieka"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "circulatory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-10-3",
+      "official": {
+        "number": "10.3",
+        "points": 1,
+        "paper_page": 17,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "XI.2.1",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Odżywianie się. Zdający: k) przedstawia znaczenie badań diagnostycznych (gastroskopia [...]) [...]"
+          },
+          {
+            "code": "XI.2.3",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wymiana gazowa i krążenie. Zdający: j) przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej, spirometria, bronchoskopia)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "digestive-system",
+          "circulatory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 2,
+        "paper_page": 19,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "XI.2.3",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wymiana gazowa i krążenie. Zdający: h) opisuje wymianę gazową w tkankach i płucach, uwzględniając powinowactwo hemoglobiny do tlenu [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "XI.2.4",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem różnych poziomach organizacji życia: objaśnia funkcjonowanie organizmu człowieka na różnych poziomach złożoności i w poszczególnych etapach ontogenezy"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "sibling_tasks",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-11-3",
+      "official": {
+        "number": "11.3",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "XI.2.3",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Wymiana gazowa i krążenie. Zdający: k) przedstawia rolę krwi w transporcie gazów oddechowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-12-1",
+      "official": {
+        "number": "12.1",
+        "points": 2,
+        "paper_page": 21,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "XI.2.6",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Regulacja nerwowa. Zdający: b) przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-12-2",
+      "official": {
+        "number": "12.2",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "I.2.2",
+            "stage": "extended",
+            "text": "Chemizm życia, Składniki organiczne: przedstawia budowę białek [...]; opisuje strukturę I-, II-, III-i IV-rzędową białek [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "proteins"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-12-3",
+      "official": {
+        "number": "12.3",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "XI.2.6",
+            "stage": "extended",
+            "text": "Funkcjonowanie zwierząt, Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie: Regulacja nerwowa. Zdający: d) przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-13-1",
+      "official": {
+        "number": "13.1",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 25,
+        "requirements": [
+          {
+            "code": "XV.4",
+            "stage": "extended",
+            "text": "Biotechnologia. Podstawy inżynierii genetycznej: przedstawia istotę technik stosowanych w inżynierii genetycznej ([...] metoda PCR [...])"
+          },
+          {
+            "code": "I.2.4",
+            "stage": "extended",
+            "text": "Chemizm życia, Składniki organiczne: porównuje skład chemiczny i strukturę cząsteczek DNA i RNA [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biotechnology",
+          "nucleic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-13-2",
+      "official": {
+        "number": "13.2",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "XV.4",
+            "stage": "extended",
+            "text": "Biotechnologia. Podstawy inżynierii genetycznej: przedstawia istotę technik stosowanych w inżynierii genetycznej ([...] metoda PCR [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biotechnology"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-13-3",
+      "official": {
+        "number": "13.3",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "XV.3",
+            "stage": "extended",
+            "text": "Biotechnologia. Podstawy inżynierii genetycznej: przedstawia narzędzia wykorzystywane w biotechnologii molekularnej (enzymy: polimerazy [...]) i określa ich zastosowania"
+          },
+          {
+            "code": "XV.4",
+            "stage": "extended",
+            "text": "Biotechnologia. Podstawy inżynierii genetycznej: przedstawia istotę technik stosowanych w inżynierii genetycznej ([...] metoda PCR [...])"
+          },
+          {
+            "code": "IV.2",
+            "stage": "extended",
+            "text": "Podziały komórkowe: wyjaśnia mechanizm replikacji DNA, z uwzględnieniem roli enzymów ([...] polimeraza DNA [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biotechnology",
+          "cell-division"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-14-1",
+      "official": {
+        "number": "14.1",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "XIII.5",
+            "stage": "extended",
+            "text": "Ekspresja informacji genetycznej: opisuje proces translacji [...]"
+          },
+          {
+            "code": "I.2.2",
+            "stage": "extended",
+            "text": "Chemizm życia, Składniki organiczne: [...] opisuje strukturę I-, II-, III-i IV-rzędową białek [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression",
+          "proteins"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-14-2",
+      "official": {
+        "number": "14.2",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "XIII.5",
+            "stage": "extended",
+            "text": "Ekspresja informacji genetycznej: opisuje proces translacji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-14-3",
+      "official": {
+        "number": "14.3",
+        "points": 1,
+        "paper_page": 23,
+        "scoring_page": 29,
+        "requirements": [
+          {
+            "code": "XIII.5",
+            "stage": "extended",
+            "text": "Ekspresja informacji genetycznej: opisuje proces translacji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-14-4",
+      "official": {
+        "number": "14.4",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XIII.4",
+            "stage": "extended",
+            "text": "Ekspresja informacji genetycznej: przedstawia cechy kodu genetycznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-15",
+      "official": {
+        "number": "15",
+        "points": 3,
+        "paper_page": 24,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XIV.1.1",
+            "stage": "extended",
+            "text": "Genetyka klasyczna, Dziedziczenie cech: zapisuje i analizuje krzyżówki [...] oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów [...] w pokoleniach potomnych [...]"
+          },
+          {
+            "code": "XIV.1.2",
+            "stage": "extended",
+            "text": "Genetyka klasyczna, Dziedziczenie cech: przedstawia dziedziczenie [...] dwugenowe [...] ([...] współdziałanie dwóch lub większej liczby genów)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inheritance"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "XVII.3.1",
+            "stage": "extended",
+            "text": "Ekologia, Ekologia ekosystemu. Ochrona i gospodarka ekosystemami: wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm [...]) w ekosystemie i podaje ich przykłady"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "species-interactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "XVII.3.3",
+            "stage": "extended",
+            "text": "Ekologia, Ekologia ekosystemu. Ochrona i gospodarka ekosystemami: przedstawia adaptacje [...] pasożytów [...] do zdobywania pokarmu"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "species-interactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-16-3",
+      "official": {
+        "number": "16.3",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "XVI.4",
+            "stage": "extended",
+            "text": "Ewolucja: wyjaśnia mechanizm działania doboru naturalnego i przedstawia jego rodzaje ([...] kierunkowy [...])"
+          },
+          {
+            "code": "XVI.5",
+            "stage": "extended",
+            "text": "Ewolucja: wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-genetics"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-17-1",
+      "official": {
+        "number": "17.1",
+        "points": 2,
+        "paper_page": 27,
+        "scoring_page": 33,
+        "requirements": [
+          {
+            "code": "XVIII.2",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna, jej zagrożenia i ochrona: wykazuje wpływ działalności człowieka [...] na różnorodność biologiczną"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-17-2",
+      "official": {
+        "number": "17.2",
+        "points": 1,
+        "paper_page": 27,
+        "scoring_page": 34,
+        "requirements": [
+          {
+            "code": "XVIII.2",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna, jej zagrożenia i ochrona: wykazuje wpływ działalności człowieka [...] na różnorodność biologiczną"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-17-3",
+      "official": {
+        "number": "17.3",
+        "points": 2,
+        "paper_page": 27,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "XVIII.4",
+            "stage": "extended",
+            "text": "Różnorodność biologiczna, jej zagrożenia i ochrona: uzasadnia konieczność stosowania różnych form ochrony przyrody [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "biodiversity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2023-main-f2023-ext-18",
+      "official": {
+        "number": "18",
+        "points": 2,
+        "paper_page": 28,
+        "scoring_page": 35,
+        "requirements": [
+          {
+            "code": "XVII.2.2",
+            "stage": "extended",
+            "text": "Ekologia, Ekologia populacji: charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna [...]) [...]"
+          },
+          {
+            "code": "XVII.3.4",
+            "stage": "extended",
+            "text": "Ekologia, Ekologia ekosystemu. Ochrona i gospodarka ekosystemami: określa zależności pokarmowe w ekosystemie na podstawie analizy fragmentów sieci pokarmowych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "population-ecology",
+          "ecosystems"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

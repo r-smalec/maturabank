@@ -56,3 +56,17 @@ def test_points_from_a_table_header_cover_the_whole_table():
 def test_table_with_numbered_steps():
     guide = ["Nr\n1.1\n2\n1.2\n2.1\n", "2.2\n"]
     assert [e.page for e in extract_guide(guide, ["1", "2"]).values()] == [1, 1]
+
+
+def test_table_with_dotted_numbers_ignores_points():
+    page = "1.\n- za odp. C\n1\n2\n2. - za podanie symbolu\n1\n"
+    found = extract_guide([page, "3.\n1\n"], ["1", "2", "3"])
+    assert {n: (e.page, e.points) for n, e in found.items()} == {
+        "1": (1, None),
+        "2": (1, None),
+        "3": (2, None),
+    }
+
+
+def test_heading_cut_off_in_the_text_layer():
+    assert extract_guide(["ie 12. (0–2)\nanie 19. (0–1)\n"], ["12", "19"])["12"].points == 2

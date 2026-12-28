@@ -1,0 +1,690 @@
+{
+  "subject": "biology",
+  "slug": "biologia",
+  "name": "Biologia",
+  "name_genitive": "biologii",
+  "description": "Zadania z oficjalnych arkuszy maturalnych z biologii, uporządkowane według działów i zagadnień.",
+  "transversal_patterns": [
+    "objaśnia funkcjonowanie organizmu człowieka",
+    "odczytuje, analizuje, interpretuje"
+  ],
+  "topics": [
+    {
+      "id": "chemistry-of-life",
+      "slug": "budowa-chemiczna-organizmow",
+      "name": "Budowa chemiczna organizmów",
+      "description": "Woda, składniki mineralne i związki organiczne budujące organizmy.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "water-minerals",
+          "slug": "woda-i-skladniki-mineralne",
+          "name": "Woda, pierwiastki i wiązania",
+          "description": "Znaczenie wody, makro- i mikroelementów oraz rodzaje wiązań w cząsteczkach biologicznych.",
+          "related": [
+            "carbohydrates-lipids",
+            "proteins"
+          ],
+          "patterns": [
+            "Zagadnienia ogólne",
+            "Składniki nieorganiczne"
+          ]
+        },
+        {
+          "id": "proteins",
+          "slug": "bialka",
+          "name": "Białka",
+          "description": "Budowa i struktura białek, ich funkcje oraz denaturacja.",
+          "related": [
+            "enzymes",
+            "gene-expression"
+          ],
+          "patterns": [
+            "organizmów, Białka",
+            "Składniki organiczne.*(białk|białek)"
+          ]
+        },
+        {
+          "id": "carbohydrates-lipids",
+          "slug": "weglowodany-i-lipidy",
+          "name": "Węglowodany i lipidy",
+          "description": "Budowa, właściwości i znaczenie cukrów oraz tłuszczów.",
+          "related": [
+            "proteins"
+          ],
+          "patterns": [
+            "organizmów, (Lipidy|Węglowodany)",
+            "Składniki organiczne.*(węglowodan|sacharyd|skrobi|lipid)",
+            "obecność skrobi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-biology",
+      "slug": "komorka",
+      "name": "Komórka",
+      "description": "Budowa komórki i jej podziały.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "cell-structure",
+          "slug": "budowa-komorki",
+          "name": "Budowa i funkcjonowanie komórki",
+          "description": "Organelle, błony, transport przez błony i osmoza oraz porównanie komórek różnych organizmów.",
+          "related": [
+            "cell-division",
+            "bacteria"
+          ],
+          "patterns": [
+            "^Budowa i funkcjonowanie komórki",
+            "^Komórka"
+          ]
+        },
+        {
+          "id": "cell-division",
+          "slug": "podzialy-komorkowe",
+          "name": "Cykl komórkowy i podziały komórki",
+          "description": "Cykl komórkowy, mitoza, mejoza i apoptoza.",
+          "related": [
+            "cell-structure",
+            "mutations"
+          ],
+          "patterns": [
+            "Cykl komórkowy",
+            "^Podziały komórkowe",
+            "haploidalne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metabolism",
+      "slug": "metabolizm",
+      "name": "Metabolizm",
+      "description": "Enzymy oraz przemiany energii i materii w komórce.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "enzymes",
+          "slug": "enzymy",
+          "name": "Enzymy",
+          "description": "Budowa i działanie enzymów, czynniki wpływające na ich aktywność, inhibicja i regulacja.",
+          "related": [
+            "metabolic-pathways",
+            "proteins"
+          ],
+          "patterns": [
+            "(Metabolizm|metabolizm), Enzymy"
+          ]
+        },
+        {
+          "id": "cellular-respiration",
+          "slug": "oddychanie-komorkowe",
+          "name": "Oddychanie komórkowe i fermentacja",
+          "description": "Glikoliza, cykl Krebsa, łańcuch oddechowy oraz fermentacja.",
+          "related": [
+            "metabolic-pathways",
+            "photosynthesis"
+          ],
+          "patterns": [
+            "Oddychanie wewnątrz",
+            "Pozyskiwanie energii użyt"
+          ]
+        },
+        {
+          "id": "photosynthesis",
+          "slug": "fotosynteza",
+          "name": "Fotosynteza",
+          "description": "Faza zależna i niezależna od światła, barwniki oraz czynniki wpływające na intensywność fotosyntezy.",
+          "related": [
+            "plant-nutrition",
+            "cellular-respiration"
+          ],
+          "patterns": [
+            "etabolizm, Fotosynteza"
+          ]
+        },
+        {
+          "id": "metabolic-pathways",
+          "slug": "podstawy-metabolizmu",
+          "name": "Podstawy metabolizmu",
+          "description": "Anabolizm i katabolizm, ATP, przenośniki elektronów oraz powiązania szlaków metabolicznych.",
+          "related": [
+            "enzymes",
+            "cellular-respiration"
+          ],
+          "patterns": [
+            "Ogólne zasady metabolizmu",
+            "Przenośniki energii",
+            "przedstawia fotosyntezę"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diversity-of-life",
+      "slug": "roznorodnosc-organizmow",
+      "name": "Różnorodność organizmów",
+      "description": "Klasyfikacja, wirusy, bakterie, protisty, grzyby i zwierzęta.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "classification",
+          "slug": "klasyfikacja-organizmow",
+          "name": "Klasyfikacja organizmów",
+          "description": "Drzewa filogenetyczne, grupy mono-, para- i polifiletyczne oraz oznaczanie organizmów.",
+          "related": [
+            "evolution-evidence"
+          ],
+          "patterns": [
+            "Zasady klasyfikacji",
+            "^Systematyka"
+          ]
+        },
+        {
+          "id": "viruses",
+          "slug": "wirusy",
+          "name": "Wirusy",
+          "description": "Budowa wirusów, cykle infekcyjne i choroby wirusowe.",
+          "related": [
+            "bacteria",
+            "immune-system"
+          ],
+          "patterns": [
+            "Wirusy"
+          ]
+        },
+        {
+          "id": "bacteria",
+          "slug": "bakterie",
+          "name": "Bakterie i archeowce",
+          "description": "Budowa i czynności życiowe bakterii, ich znaczenie oraz choroby bakteryjne.",
+          "related": [
+            "viruses",
+            "cell-structure"
+          ],
+          "patterns": [
+            "Bakterie",
+            "antybiotyk"
+          ]
+        },
+        {
+          "id": "protists",
+          "slug": "protisty",
+          "name": "Protisty",
+          "description": "Budowa, odżywianie i cykle życiowe protistów oraz wywoływane przez nie choroby.",
+          "related": [
+            "fungi",
+            "plant-structure"
+          ],
+          "patterns": [
+            "protist"
+          ]
+        },
+        {
+          "id": "fungi",
+          "slug": "grzyby",
+          "name": "Grzyby",
+          "description": "Budowa, odżywianie i rozmnażanie grzybów, mikoryza oraz porosty.",
+          "related": [
+            "protists",
+            "species-interactions"
+          ],
+          "patterns": [
+            "grzyb"
+          ]
+        },
+        {
+          "id": "invertebrates",
+          "slug": "bezkregowce",
+          "name": "Zwierzęta bezkręgowe",
+          "description": "Budowa, rozwój i przegląd bezkręgowców, w tym pasożytów i owadów.",
+          "related": [
+            "vertebrates"
+          ],
+          "patterns": [
+            "bezkręgow",
+            "trybem życia zwierz",
+            "^Różnorodność zwierząt.*(gąb|parzydeł|płaziń|nicien|pierścien|stawonog|owad|mięczak|szkarłup|pasożyt)"
+          ]
+        },
+        {
+          "id": "vertebrates",
+          "slug": "kregowce",
+          "name": "Kręgowce",
+          "description": "Cechy ryb, płazów, gadów, ptaków i ssaków oraz ich przystosowania do środowiska.",
+          "related": [
+            "invertebrates",
+            "evolution-evidence"
+          ],
+          "patterns": [
+            "Zwierzęta kręgowe",
+            "^Różnorodność zwierząt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-biology",
+      "slug": "rosliny",
+      "name": "Rośliny",
+      "description": "Budowa i czynności życiowe roślin.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "plant-structure",
+          "slug": "budowa-roslin",
+          "name": "Budowa i tkanki roślin",
+          "description": "Tkanki i organy roślin, przystosowania do życia na lądzie oraz przegląd roślin.",
+          "related": [
+            "plant-nutrition",
+            "classification"
+          ],
+          "patterns": [
+            "Rośliny lądowe",
+            "funkcje tkanek i organów"
+          ]
+        },
+        {
+          "id": "plant-nutrition",
+          "slug": "odzywianie-i-gospodarka-wodna-roslin",
+          "name": "Odżywianie i gospodarka wodna roślin",
+          "description": "Pobieranie i transport wody, składniki mineralne, wymiana gazowa oraz transport asymilatów.",
+          "related": [
+            "photosynthesis",
+            "plant-structure"
+          ],
+          "patterns": [
+            "Rośliny – odżywianie",
+            "Gospodarka wodna",
+            "Odżywianie się roślin"
+          ]
+        },
+        {
+          "id": "plant-reproduction",
+          "slug": "rozmnazanie-i-rozwoj-roslin",
+          "name": "Rozmnażanie i rozwój roślin",
+          "description": "Przemiana pokoleń, kwiaty, zapylanie, nasiona i owoce, kiełkowanie oraz wzrost.",
+          "related": [
+            "plant-responses",
+            "plant-structure"
+          ],
+          "patterns": [
+            "Rośliny – rozmnaż",
+            "Rozmnażanie i rozprzestrz",
+            "Wzrost i rozwój roślin"
+          ]
+        },
+        {
+          "id": "plant-responses",
+          "slug": "reakcje-roslin-na-bodzce",
+          "name": "Reakcje roślin na bodźce",
+          "description": "Tropizmy, nastie, hormony roślinne i fotoperiodyzm.",
+          "related": [
+            "plant-reproduction"
+          ],
+          "patterns": [
+            "reakcja na bodźce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animal-physiology",
+      "slug": "organizm-czlowieka-i-zwierzat",
+      "name": "Organizm człowieka i zwierząt",
+      "description": "Tkanki, narządy i układy oraz ich funkcjonowanie u człowieka i zwierząt.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "digestive-system",
+          "slug": "uklad-pokarmowy",
+          "name": "Układ pokarmowy i odżywianie",
+          "description": "Trawienie, wchłanianie, rola wątroby i trzustki oraz zasady żywienia.",
+          "related": [
+            "enzymes",
+            "metabolic-pathways"
+          ],
+          "patterns": [
+            "Układ pokarmowy",
+            "układami pokarmowymi",
+            ": Odżywianie się"
+          ]
+        },
+        {
+          "id": "respiratory-system",
+          "slug": "uklad-oddechowy",
+          "name": "Układ oddechowy i wymiana gazowa",
+          "description": "Budowa układu oddechowego, wymiana gazowa i transport gazów.",
+          "related": [
+            "circulatory-system",
+            "cellular-respiration"
+          ],
+          "patterns": [
+            "Układ oddechowy",
+            "sposoby wymiany gazowej",
+            "barwników oddechowych",
+            "Wymiana gazowa i krążenie.*(wymian[ęy] gaz|wymiany gaz|płuc|gazów)"
+          ]
+        },
+        {
+          "id": "circulatory-system",
+          "slug": "uklad-krazenia",
+          "name": "Krew i układ krążenia",
+          "description": "Krew, serce, naczynia, układ limfatyczny i choroby układu krążenia.",
+          "related": [
+            "respiratory-system",
+            "immune-system"
+          ],
+          "patterns": [
+            "krwionośnego",
+            "Układ krwion",
+            "Układ krążenia",
+            "Wymiana gazowa i krążenie"
+          ]
+        },
+        {
+          "id": "immune-system",
+          "slug": "odpornosc",
+          "name": "Odporność",
+          "description": "Odporność wrodzona i nabyta, przeciwciała, szczepienia, grupy krwi i konflikt serologiczny.",
+          "related": [
+            "circulatory-system",
+            "viruses"
+          ],
+          "patterns": [
+            "odpornoś"
+          ]
+        },
+        {
+          "id": "excretory-system",
+          "slug": "uklad-wydalniczy",
+          "name": "Wydalanie i osmoregulacja",
+          "description": "Budowa i działanie nerek, tworzenie moczu oraz regulacja osmotyczna.",
+          "related": [
+            "homeostasis-tissues"
+          ],
+          "patterns": [
+            "Układ wydalniczy",
+            "wydalania",
+            "Wydalanie i osmo"
+          ]
+        },
+        {
+          "id": "endocrine-system",
+          "slug": "uklad-hormonalny",
+          "name": "Układ hormonalny",
+          "description": "Gruczoły dokrewne, działanie hormonów i sprzężenia zwrotne.",
+          "related": [
+            "nervous-system",
+            "homeostasis-tissues"
+          ],
+          "patterns": [
+            "dokrewny",
+            "regulacj[ia] hormonaln"
+          ]
+        },
+        {
+          "id": "nervous-system",
+          "slug": "uklad-nerwowy-i-zmysly",
+          "name": "Układ nerwowy i narządy zmysłów",
+          "description": "Impuls nerwowy, synapsy, odruchy, mózg oraz oko, ucho i inne zmysły.",
+          "related": [
+            "endocrine-system"
+          ],
+          "patterns": [
+            "Układ nerwowy",
+            "zmysłów",
+            "Regulacja nerwowa"
+          ]
+        },
+        {
+          "id": "skin-movement",
+          "slug": "skora-i-uklad-ruchu",
+          "name": "Skóra i układ ruchu",
+          "description": "Skóra i powłoki ciała, szkielet, stawy oraz praca mięśni.",
+          "related": [
+            "homeostasis-tissues"
+          ],
+          "patterns": [
+            "funkcje skóry",
+            "powłok ciała",
+            "Pokrycie ciała",
+            "Układ ruchu",
+            "Poruszanie się",
+            "układu mięśniowego"
+          ]
+        },
+        {
+          "id": "reproduction-development",
+          "slug": "rozmnazanie-i-rozwoj",
+          "name": "Rozmnażanie i rozwój zwierząt i człowieka",
+          "description": "Układ rozrodczy, zapłodnienie, rozwój zarodkowy i ciąża.",
+          "related": [
+            "endocrine-system",
+            "cell-division"
+          ],
+          "patterns": [
+            "Układ rozrodczy",
+            "Rozwój człowieka",
+            "Rozmnażanie i rozwój",
+            "zapłodnieni",
+            "rozwoju zarodka"
+          ]
+        },
+        {
+          "id": "homeostasis-tissues",
+          "slug": "tkanki-homeostaza-i-zdrowie",
+          "name": "Tkanki, homeostaza i zdrowie",
+          "description": "Tkanki i narządy, utrzymywanie stałych warunków wewnętrznych oraz profilaktyka chorób.",
+          "related": [
+            "endocrine-system",
+            "excretory-system"
+          ],
+          "patterns": [
+            "Homeostaza",
+            "Hierarchiczna",
+            "Tkanki, narządy",
+            "tkanki organizmu",
+            "Podstawowe zasady budowy",
+            "^Stan zdrowia",
+            "organizmów: Porównanie struktur"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genetics",
+      "slug": "genetyka",
+      "name": "Genetyka i biotechnologia",
+      "description": "DNA, ekspresja genów, dziedziczenie, mutacje i inżynieria genetyczna.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "nucleic-acids",
+          "slug": "kwasy-nukleinowe",
+          "name": "Kwasy nukleinowe i replikacja",
+          "description": "Budowa DNA i RNA oraz replikacja.",
+          "related": [
+            "gene-expression"
+          ],
+          "patterns": [
+            "Kwasy nukleinowe",
+            "DNA i RNA"
+          ]
+        },
+        {
+          "id": "gene-expression",
+          "slug": "ekspresja-genow",
+          "name": "Ekspresja informacji genetycznej",
+          "description": "Kod genetyczny, transkrypcja, translacja i regulacja działania genów.",
+          "related": [
+            "nucleic-acids",
+            "mutations"
+          ],
+          "patterns": [
+            "Informacja genetyczna i jej",
+            "Regulacja działania genów",
+            "^Ekspresja informacji"
+          ]
+        },
+        {
+          "id": "mutations",
+          "slug": "mutacje-i-zmiennosc",
+          "name": "Mutacje, zmienność i choroby genetyczne",
+          "description": "Zmienność rekombinacyjna i mutacyjna, choroby genetyczne oraz ich diagnostyka.",
+          "related": [
+            "inheritance",
+            "gene-expression"
+          ],
+          "patterns": [
+            "Zmienność (genetyczna|organizmów)",
+            "Choroby genetyczne",
+            "mutacji"
+          ]
+        },
+        {
+          "id": "inheritance",
+          "slug": "dziedziczenie-cech",
+          "name": "Dziedziczenie cech",
+          "description": "Prawa Mendla, krzyżówki, sprzężenia genów, dziedziczenie sprzężone z płcią i rodowody.",
+          "related": [
+            "mutations",
+            "population-genetics"
+          ],
+          "patterns": [
+            "mendlowska",
+            "Dziedziczenie cech",
+            "dziedziczenie"
+          ]
+        },
+        {
+          "id": "biotechnology",
+          "slug": "biotechnologia",
+          "name": "Biotechnologia i inżynieria genetyczna",
+          "description": "PCR, elektroforeza, klonowanie, organizmy transgeniczne i terapia genowa.",
+          "related": [
+            "nucleic-acids",
+            "gene-expression"
+          ],
+          "patterns": [
+            "Biotechnologia (i inż|molek)",
+            "^Biotechnologia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolution",
+      "slug": "ewolucja",
+      "name": "Ewolucja",
+      "description": "Mechanizmy, świadectwa i przebieg ewolucji.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "population-genetics",
+          "slug": "dobor-naturalny-i-genetyka-populacji",
+          "name": "Dobór naturalny i genetyka populacji",
+          "description": "Dobór naturalny i sztuczny, dryf genetyczny oraz prawo Hardy’ego i Weinberga.",
+          "related": [
+            "evolution-evidence",
+            "inheritance"
+          ],
+          "patterns": [
+            "Dobór naturalny",
+            "genetyki populacji",
+            "^Ewolucja: .*(dob[oó]r|dryf|Hard|puli gen|częstoś)"
+          ]
+        },
+        {
+          "id": "evolution-evidence",
+          "slug": "swiadectwa-i-przebieg-ewolucji",
+          "name": "Świadectwa i przebieg ewolucji",
+          "description": "Dowody ewolucji, powstawanie gatunków, dzieje życia na Ziemi i pochodzenie człowieka.",
+          "related": [
+            "classification",
+            "population-genetics"
+          ],
+          "patterns": [
+            "^Ewolucja, (Pochodz|Powst|Źród)",
+            "^Ewolucja[.:]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecology",
+      "slug": "ekologia",
+      "name": "Ekologia i ochrona przyrody",
+      "description": "Populacje, ekosystemy, zależności między organizmami i ochrona różnorodności biologicznej.",
+      "related": [],
+      "patterns": [],
+      "children": [
+        {
+          "id": "species-interactions",
+          "slug": "zaleznosci-miedzygatunkowe",
+          "name": "Zależności międzygatunkowe",
+          "description": "Konkurencja, drapieżnictwo, pasożytnictwo, mutualizm i komensalizm.",
+          "related": [
+            "ecosystems",
+            "population-ecology"
+          ],
+          "patterns": [
+            "Zależności międzygat",
+            "^Ekologia.*(konkurencj|pasożyt|symbioz|mutualiz|drapieżn|międzygatunkow)"
+          ]
+        },
+        {
+          "id": "ecosystems",
+          "slug": "ekosystemy",
+          "name": "Ekosystemy",
+          "description": "Sieci pokarmowe, przepływ energii, krążenie materii i sukcesja.",
+          "related": [
+            "species-interactions",
+            "biodiversity"
+          ],
+          "patterns": [
+            "ekosystemu",
+            "Przepływ energii"
+          ]
+        },
+        {
+          "id": "population-ecology",
+          "slug": "nisza-i-populacja",
+          "name": "Nisza ekologiczna i populacja",
+          "description": "Tolerancja ekologiczna, bioindykatory oraz cechy i dynamika populacji.",
+          "related": [
+            "species-interactions"
+          ],
+          "patterns": [
+            "Nisza ekol",
+            "Ekologia, Populacja",
+            "Ekologia (organizmów|populacji)"
+          ]
+        },
+        {
+          "id": "biodiversity",
+          "slug": "roznorodnosc-biologiczna-i-ochrona-przyrody",
+          "name": "Różnorodność biologiczna i ochrona przyrody",
+          "description": "Zagrożenia różnorodności, gatunki inwazyjne, formy ochrony przyrody i zrównoważony rozwój.",
+          "related": [
+            "ecosystems"
+          ],
+          "patterns": [
+            "Różnorodność biologiczna",
+            "^Globalne"
+          ]
+        }
+      ]
+    }
+  ]
+}

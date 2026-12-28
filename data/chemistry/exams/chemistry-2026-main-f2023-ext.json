@@ -1,0 +1,1189 @@
+{
+  "id": "chemistry-2026-main-f2023-ext",
+  "subject": "chemistry",
+  "year": 2026,
+  "session": "main",
+  "cover_date": "2026-05-13",
+  "formula": "2023",
+  "level": "extended",
+  "paper_code": "MCHP-R0-100-2605",
+  "total_points": 60,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/5942/5baaa907d3ebba7235061babe30a2b9de84ffe8efd9be2eab665651bcf35f808",
+      "sha256": "39d00de4419c383f81f487a1aea5101a457eb0673ea69e5a83282e916dc8e1c1",
+      "pages": 32
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/5944/551d08a425c701d1b5f86c1a1fab801e4c0e47412da3b4e86acec1d82a1872c5",
+      "sha256": "dfa7a1e91035bf0ab005fe710444f066bd82109307821e59b62410ba92d0920f",
+      "pages": 32
+    }
+  ],
+  "tasks": [
+    {
+      "id": "chemistry-2026-main-f2023-ext-1-1",
+      "official": {
+        "number": "1.1",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 4,
+        "requirements": [
+          {
+            "code": "II.4",
+            "stage": "extended",
+            "text": "Budowa atomu: określa przynależność pierwiastków do bloków konfiguracyjnych: s, p i d układu okresowego na podstawie konfiguracji elektronowej; wskazuje związek między budową elektronową atomu a położeniem pierwiastka w układzie okresowym i jego właściwościami fizycznymi (promieniem atomowym, energią jonizacji) i chemicznymi"
+          },
+          {
+            "code": "VIII.3",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: na podstawie konfiguracji elektronowej atomów przewiduje typowe stopnie utlenienia pierwiastków"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-1-2",
+      "official": {
+        "number": "1.2",
+        "points": 1,
+        "paper_page": 4,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "II.2",
+            "stage": "extended",
+            "text": "Budowa atomu: stosuje zasady rozmieszczania elektronów na orbitalach (zakaz Pauliego i regułę Hunda) w atomach pierwiastków wieloelektronowych"
+          },
+          {
+            "code": "II.3",
+            "stage": "extended",
+            "text": "Budowa atomu: pisze konfiguracje elektronowe atomów pierwiastków do Z=38 oraz ich jonów o podanym ładunku, uwzględniając przynależność elektronów do podpowłok (zapisy konfiguracji: pełne, skrócone i schematy klatkowe)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electron-configuration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-2",
+      "official": {
+        "number": "2",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 5,
+        "requirements": [
+          {
+            "code": "VII.11",
+            "stage": "extended",
+            "text": "Systematyka związków nieorganicznych: przewiduje przebieg reakcji soli z mocnymi kwasami (wypieranie kwasów słabszych, nietrwałych, lotnych) oraz soli z zasadami; pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "inorganic-compounds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-3",
+      "official": {
+        "number": "3",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 6,
+        "requirements": [
+          {
+            "code": "III.5",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: określa typ wiązania (σ i π) w cząsteczkach związków nieorganicznych i organicznych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-4",
+      "official": {
+        "number": "4",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 7,
+        "requirements": [
+          {
+            "code": "I.5",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: ustala wzór [...] rzeczywisty związku chemicznego [...] na podstawie jego składu i masy molowej"
+          },
+          {
+            "code": "III.2",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: pisze wzory elektronowe [...] jonów złożonych, z uwzględnieniem wolnych par elektronowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "mole-formulas",
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 8,
+        "requirements": [
+          {
+            "code": "II.3",
+            "stage": "lower",
+            "text": "Wewnętrzna budowa materii: ustala liczbę protonów i neutronów w jądrze atomowym oraz liczbę elektronów w atomie na podstawie liczby atomowej i masowej; stosuje zapis E Z A"
+          },
+          {
+            "code": "I.1",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: stosuje pojęcia: [...] izotop, mol i stała Avogadra"
+          },
+          {
+            "code": "I.4",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: pisze równania [...] sztucznych reakcji jądrowych"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "isotopes-radioactivity"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-6",
+      "official": {
+        "number": "6",
+        "points": 1,
+        "paper_page": 7,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "III.7",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: porównuje właściwości fizyczne substancji tworzących kryształy jonowe, kowalencyjne, molekularne oraz metaliczne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-7",
+      "official": {
+        "number": "7",
+        "points": 1,
+        "paper_page": 8,
+        "scoring_page": 9,
+        "requirements": [
+          {
+            "code": "V.2",
+            "stage": "extended",
+            "text": "Roztwory: wykonuje obliczenia związane z przygotowaniem, rozcieńczaniem i zatężaniem roztworów z zastosowaniem pojęć: stężenie procentowe lub molowe oraz rozpuszczalność"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-8",
+      "official": {
+        "number": "8",
+        "points": 3,
+        "paper_page": 9,
+        "scoring_page": 10,
+        "requirements": [
+          {
+            "code": "VIII.4",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: oblicza stopnie utlenienia [...]"
+          },
+          {
+            "code": "VIII.5",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje zasady bilansu elektronowo--jonowego – dobiera współczynniki stechiometryczne w schematach reakcji utleniania-redukcji (w formie cząsteczkowej i jonowej)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-9-1",
+      "official": {
+        "number": "9.1",
+        "points": 4,
+        "paper_page": 10,
+        "scoring_page": 11,
+        "requirements": [
+          {
+            "code": "I.5",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: ustala wzór empiryczny i rzeczywisty związku chemicznego (nieorganicznego [...]) na podstawie jego składu i masy molowej"
+          },
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia, z uwzględnieniem wydajności reakcji, dotyczące: liczby moli oraz mas substratów i produktów (stechiometria wzorów i równań chemicznych) [...]"
+          },
+          {
+            "code": "IX.1",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: stosuje pojęcia: półogniwo, anoda, katoda, ogniwo galwaniczne, klucz elektrolityczny; potencjał standardowy półogniwa, szereg elektrochemiczny, SEM"
+          },
+          {
+            "code": "IX.3",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: pisze równania reakcji zachodzące na elektrodach (na katodzie i anodzie) ogniwa galwanicznego o danym schemacie; projektuje ogniwo, w którym zachodzi dana reakcja chemiczna; pisze schemat tego ogniwa"
+          },
+          {
+            "code": "IX.4",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: oblicza SEM ogniwa galwanicznego na podstawie standardowych potencjałów półogniw, z których jest ono zbudowane"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electrochemistry",
+          "mole-formulas",
+          "stoichiometric-calculations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-9-2",
+      "official": {
+        "number": "9.2",
+        "points": 1,
+        "paper_page": 12,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "IX.1",
+            "stage": "extended",
+            "text": "Elektrochemia. Ogniwa: stosuje pojęcia: półogniwo, anoda, katoda, ogniwo galwaniczne, klucz elektrolityczny; potencjał standardowy półogniwa, szereg elektrochemiczny, SEM"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "electrochemistry"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-10",
+      "official": {
+        "number": "10",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 14,
+        "requirements": [
+          {
+            "code": "1",
+            "stage": "extended",
+            "text": "[...] przetwarza informacje z różnorodnych źródeł"
+          },
+          {
+            "code": "VII.5",
+            "stage": "lower",
+            "text": "Sole: projektuje i przeprowadza doświadczenie pozwalające otrzymywać substancje trudno rozpuszczalne (sole [...]) w reakcjach strąceniowych, pisze odpowiednie równania reakcji w formie cząsteczkowej i jonowej; na podstawie tablicy rozpuszczalności soli i wodorotlenków przewiduje wynik reakcji strąceniowej"
+          },
+          {
+            "code": "VI.9",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: pisze równania reakcji: [...] wytrącania osadów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ionic-reactions"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-11-1",
+      "official": {
+        "number": "11.1",
+        "points": 2,
+        "paper_page": 13,
+        "scoring_page": 15,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia [...] dotyczące: liczby moli oraz mas substratów i produktów (stechiometria wzorów i równań chemicznych) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-11-2",
+      "official": {
+        "number": "11.2",
+        "points": 1,
+        "paper_page": 13,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "V.4",
+            "stage": "extended",
+            "text": "Roztwory: opisuje sposoby rozdzielenia roztworów właściwych (ciał stałych w cieczach [...]) na składniki [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "solutions-concentration"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-12",
+      "official": {
+        "number": "12",
+        "points": 3,
+        "paper_page": 14,
+        "scoring_page": 16,
+        "requirements": [
+          {
+            "code": "VI.7",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: klasyfikuje substancje jako kwasy lub zasady [...]"
+          },
+          {
+            "code": "VI.8",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: uzasadnia przyczynę kwasowego odczynu wodnych roztworów kwasów, zasadowego odczynu wodnych roztworów niektórych wodorotlenków [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "acid-base-strength",
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-13",
+      "official": {
+        "number": "13",
+        "points": 2,
+        "paper_page": 14,
+        "scoring_page": 17,
+        "requirements": [
+          {
+            "code": "VI.3",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: interpretuje wartości pKw, pH [...]"
+          },
+          {
+            "code": "VI.4",
+            "stage": "extended",
+            "text": "Reakcje w roztworach wodnych: wykonuje obliczenia z zastosowaniem pojęć: [...] pH, iloczyn jonowy wody [...]; stosuje do obliczeń prawo rozcieńczeń Ostwalda"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "ph-hydrolysis"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-14",
+      "official": {
+        "number": "14",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "XIII.12",
+            "stage": "extended",
+            "text": "Węglowodory: wyjaśnia pojęcie liczby oktanowej (LO) i podaje sposoby zwiększania LO benzyny; tłumaczy, na czym polega kraking oraz reforming"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-15-1",
+      "official": {
+        "number": "15.1",
+        "points": 1,
+        "paper_page": 16,
+        "scoring_page": 19,
+        "requirements": [
+          {
+            "code": "XII.6",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: [...] porównuje właściwości różnych izomerów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-15-2",
+      "official": {
+        "number": "15.2",
+        "points": 2,
+        "paper_page": 17,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie wzoru sumarycznego, półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: węglowodorów ( [...] nienasyconych [...]) [...]"
+          },
+          {
+            "code": "XIII.6",
+            "stage": "extended",
+            "text": "Węglowodory: ustala wzór monomeru, z którego został otrzymany polimer o podanej strukturze [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-16-1",
+      "official": {
+        "number": "16.1",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 20,
+        "requirements": [
+          {
+            "code": "XII.3",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: rysuje wzory [...] półstrukturalne (grupowe) izomerów konstytucyjnych [...]"
+          },
+          {
+            "code": "XVI.2",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: pisze równania reakcji otrzymywania kwasów karboksylowych (np. [...] z aldehydów)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism",
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-16-2",
+      "official": {
+        "number": "16.2",
+        "points": 1,
+        "paper_page": 18,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "XV.2",
+            "stage": "extended",
+            "text": "Związki karbonylowe – aldehydy i ketony: [...] pisze odpowiednie równania reakcji aldehydu z odczynnikiem Tollensa [...]"
+          },
+          {
+            "code": "XVI.2",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: pisze równania reakcji otrzymywania kwasów karboksylowych (np. z alkoholi lub z aldehydów)"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "aldehydes-ketones",
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-17",
+      "official": {
+        "number": "17",
+        "points": 1,
+        "paper_page": 19,
+        "scoring_page": 21,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie: [...] opisu budowy lub właściwości [...] klasyfikuje dany związek chemiczny do: węglowodorów ([...] nienasyconych [...]) związków jednofunkcyjnych ([...] ketonów [...]) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-18-1",
+      "official": {
+        "number": "18.1",
+        "points": 1,
+        "paper_page": 20,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie wzoru sumarycznego, półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: [...] związków jednofunkcyjnych ([...] kwasów karboksylowych [...]); [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-18-2",
+      "official": {
+        "number": "18.2",
+        "points": 1,
+        "paper_page": 21,
+        "scoring_page": 22,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie wzoru sumarycznego, półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-19-1",
+      "official": {
+        "number": "19.1",
+        "points": 1,
+        "paper_page": 22,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie wzoru [...] półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: [...] związków jednofunkcyjnych (fluorowcopochodnych [...]) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-19-2",
+      "official": {
+        "number": "19.2",
+        "points": 2,
+        "paper_page": 23,
+        "scoring_page": 23,
+        "requirements": [
+          {
+            "code": "III.4",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: rozpoznaje typ hybrydyzacji (sp, sp2, sp3) orbitali walencyjnych atomu centralnego w cząsteczkach związków [...] organicznych [...]"
+          },
+          {
+            "code": "VIII.4",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: oblicza stopnie utlenienia pierwiastków w [...] cząsteczce związku [...] organicznego"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "molecular-geometry",
+          "oxidation-reduction"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-20",
+      "official": {
+        "number": "20",
+        "points": 3,
+        "paper_page": 23,
+        "scoring_page": 24,
+        "requirements": [
+          {
+            "code": "I.7",
+            "stage": "extended",
+            "text": "Atomy, cząsteczki i stechiometria chemiczna: wykonuje obliczenia, z uwzględnieniem wydajności reakcji, dotyczące: liczby moli oraz mas substratów i produktów (stechiometria wzorów i równań chemicznych) [...], po zmieszaniu substratów w stosunku [...] niestechiometrycznym"
+          },
+          {
+            "code": "XII.1",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: na podstawie wzoru [...], opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: [...] związków jednofunkcyjnych ([...] kwasów karboksylowych [...]) [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "stoichiometric-calculations",
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-21",
+      "official": {
+        "number": "21",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "XII.4",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: wyjaśnia zjawisko izomerii geometrycznej (cis-trans) [...]"
+          },
+          {
+            "code": "XII.5",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: wyjaśnia zjawisko izomerii optycznej; [...] ocenia, czy cząsteczka o podanym wzorze stereochemicznym jest chiralna"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-22",
+      "official": {
+        "number": "22",
+        "points": 1,
+        "paper_page": 24,
+        "scoring_page": 26,
+        "requirements": [
+          {
+            "code": "XIV.6",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: [...]; na podstawie wyników doświadczenia [...] klasyfikuje substancję do alkoholi lub fenoli"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "alcohols-phenols"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-23-1",
+      "official": {
+        "number": "23.1",
+        "points": 3,
+        "paper_page": 25,
+        "scoring_page": 27,
+        "requirements": [
+          {
+            "code": "XII.2",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: stosuje pojęcia [...] izomeria [...]; rozpoznaje i klasyfikuje izomery"
+          },
+          {
+            "code": "XIV.2",
+            "stage": "extended",
+            "text": "Hydroksylowe pochodne węglowodorów – alkohole i fenole: opisuje właściwości chemiczne alkoholi na przykładzie [...] zachowania wobec sodu, utleniania do związków karbonylowych [...]; pisze odpowiednie równania reakcji"
+          },
+          {
+            "code": "XVI.4",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: opisuje właściwości chemiczne kwasów karboksylowych na podstawie reakcji tworzenia: soli [...]"
+          },
+          {
+            "code": "XVI.8",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: [...] prezentuje informacje o budowie hydroksykwasów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carboxylic-acids",
+          "organic-structure-isomerism",
+          "alcohols-phenols"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-23-2",
+      "official": {
+        "number": "23.2",
+        "points": 1,
+        "paper_page": 25,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "XVI.4",
+            "stage": "extended",
+            "text": "Kwasy karboksylowe: opisuje właściwości chemiczne kwasów karboksylowych [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "carboxylic-acids"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 26,
+        "scoring_page": 28,
+        "requirements": [
+          {
+            "code": "XIII.9",
+            "stage": "extended",
+            "text": "Węglowodory: opisuje właściwości chemiczne benzenu i toluenu (metylobenzenu) na przykładzie reakcji: [...] nitrowania; pisze równania reakcji [...] nitrowania pochodnych benzenu, uwzględniając wpływ kierujący podstawników (np. atom chlorowca [...] grupa nitrowa [...])"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "hydrocarbons"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-25-1",
+      "official": {
+        "number": "25.1",
+        "points": 1,
+        "paper_page": 27,
+        "scoring_page": 29,
+        "requirements": [
+          {
+            "code": "III.6",
+            "stage": "extended",
+            "text": "Wiązania chemiczne. Oddziaływania międzycząsteczkowe: opisuje i przewiduje wpływ rodzaju wiązania (jonowe, kowalencyjne, metaliczne), oddziaływań międzycząsteczkowych (siły van der Waalsa, wiązania wodorowe) [...] na właściwości fizyczne substancji nieorganicznych i organicznych; wskazuje te cząsteczki i fragmenty cząsteczek, które są polarne, oraz te, które są niepolarne"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "chemical-bonds"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-25-2",
+      "official": {
+        "number": "25.2",
+        "points": 1,
+        "paper_page": 27,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XVII.4",
+            "stage": "extended",
+            "text": "Estry i tłuszcze: wyjaśnia i porównuje przebieg hydrolizy estrów [...] w środowisku zasadowym (reakcja z wodorotlenkiem sodu); pisze odpowiednie równania reakcji"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "esters-fats"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-25-3",
+      "official": {
+        "number": "25.3",
+        "points": 1,
+        "paper_page": 27,
+        "scoring_page": 30,
+        "requirements": [
+          {
+            "code": "XII.7",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: klasyfikuje reakcje związków organicznych ze względu na typ procesu (addycja, eliminacja, substytucja, polimeryzacja, kondensacja) i mechanizm reakcji (elektrofilowy, nukleofilowy, rodnikowy); wyjaśnia mechanizmy reakcji [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-26",
+      "official": {
+        "number": "26",
+        "points": 1,
+        "paper_page": 28,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "XVIII.9",
+            "stage": "extended",
+            "text": "Związki organiczne zawierające azot: tworzy wzory dipeptydów i tripeptydów, powstających z podanych aminokwasów; rozpoznaje reszty aminokwasów białkowych w cząsteczkach peptydów"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "amino-acids-peptides"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-27",
+      "official": {
+        "number": "27",
+        "points": 2,
+        "paper_page": 28,
+        "scoring_page": 31,
+        "requirements": [
+          {
+            "code": "XII.5",
+            "stage": "extended",
+            "text": "Wstęp do chemii organicznej: wyjaśnia zjawisko izomerii optycznej; wskazuje centrum stereogeniczne (asymetryczny atom węgla); rysuje wzory w projekcji Fischera izomerów optycznych: enancjomerów i diastereoizomerów [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "organic-structure-isomerism"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-28",
+      "official": {
+        "number": "28",
+        "points": 1,
+        "paper_page": 29,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "XX.3",
+            "stage": "extended",
+            "text": "Cukry: [...] na podstawie wzoru łańcuchowego monosacharydu rysuje jego wzory taflowe [...]"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "sugars"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "chemistry-2026-main-f2023-ext-29",
+      "official": {
+        "number": "29",
+        "points": 1,
+        "paper_page": 29,
+        "scoring_page": 32,
+        "requirements": [
+          {
+            "code": "VIII.1",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: stosuje pojęcia: [...] utleniacz, reduktor, utlenianie, redukcja"
+          },
+          {
+            "code": "VIII.2",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: wskazuje utleniacz, reduktor [...]"
+          },
+          {
+            "code": "VIII.6",
+            "stage": "extended",
+            "text": "Reakcje utleniania i redukcji: przewiduje kierunek przebiegu reakcji utleniania-redukcji [...]"
+          },
+          {
+            "code": "XX.4",
+            "stage": "extended",
+            "text": "Cukry: projektuje [...] doświadczenie, którego wynik potwierdzi właściwości redukujące np. glukozy [...]"
+          },
+          {
+            "code": "XX.7",
+            "stage": "extended",
+            "text": "Cukry: wyjaśnia, dlaczego maltoza ma właściwości redukujące, a sacharoza nie wykazuje właściwości redukujących"
+          }
+        ]
+      },
+      "community": {
+        "topics": [
+          "oxidation-reduction",
+          "sugars"
+        ],
+        "basis": "requirements",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "cross_checked",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

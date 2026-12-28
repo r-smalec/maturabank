@@ -1,0 +1,570 @@
+{
+  "id": "biology-2005-main-f2005-basic",
+  "subject": "biology",
+  "year": 2005,
+  "session": "main",
+  "cover_date": null,
+  "formula": "2005",
+  "level": "basic",
+  "paper_code": "MBI-P1A1P-052",
+  "total_points": 50,
+  "documents": [
+    {
+      "kind": "paper",
+      "url": "https://egzaminy.gov.pl/pliki/19503/bc481e27ac01ca8bd0895d483d94e423eff00cb15b2c5192bbb008b258063b30",
+      "sha256": "5f78408efbf759e61d20d250e6a9828d812b3c413769ad99ac73488ac95ad9d1",
+      "pages": 13
+    },
+    {
+      "kind": "scoring_guide",
+      "url": "https://egzaminy.gov.pl/pliki/19506/ddf8032005b478df8b326603aab340488dd07c4d165bdecc71b58b41a4e28ebf",
+      "sha256": "301e75b72cf1510b74b141bfe9c7d13110b6e91a5376a8a00b556f80444f1189",
+      "pages": 6
+    }
+  ],
+  "tasks": [
+    {
+      "id": "biology-2005-main-f2005-basic-1",
+      "official": {
+        "number": "1",
+        "points": 2,
+        "paper_page": 2,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "skin-movement"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-2",
+      "official": {
+        "number": "2",
+        "points": 1,
+        "paper_page": 2,
+        "scoring_page": 1,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "homeostasis-tissues",
+          "skin-movement"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-3",
+      "official": {
+        "number": "3",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "skin-movement"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-4",
+      "official": {
+        "number": "4",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "skin-movement"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-5",
+      "official": {
+        "number": "5",
+        "points": 2,
+        "paper_page": 3,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-6",
+      "official": {
+        "number": "6",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-7",
+      "official": {
+        "number": "7",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-8",
+      "official": {
+        "number": "8",
+        "points": 2,
+        "paper_page": 4,
+        "scoring_page": 2,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "endocrine-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-9",
+      "official": {
+        "number": "9",
+        "points": 1,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "digestive-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-10",
+      "official": {
+        "number": "10",
+        "points": 3,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-11",
+      "official": {
+        "number": "11",
+        "points": 2,
+        "paper_page": 5,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "respiratory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-12",
+      "official": {
+        "number": "12",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "circulatory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-13",
+      "official": {
+        "number": "13",
+        "points": 1,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "immune-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-14",
+      "official": {
+        "number": "14",
+        "points": 2,
+        "paper_page": 6,
+        "scoring_page": 3,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "viruses",
+          "immune-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-15",
+      "official": {
+        "number": "15",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "excretory-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-16",
+      "official": {
+        "number": "16",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-17",
+      "official": {
+        "number": "17",
+        "points": 2,
+        "paper_page": 7,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-18",
+      "official": {
+        "number": "18",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-19",
+      "official": {
+        "number": "19",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "nervous-system"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-20",
+      "official": {
+        "number": "20",
+        "points": 2,
+        "paper_page": 8,
+        "scoring_page": 4,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "reproduction-development"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-21",
+      "official": {
+        "number": "21",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mutations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-22",
+      "official": {
+        "number": "22",
+        "points": 2,
+        "paper_page": 9,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "biotechnology"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-23",
+      "official": {
+        "number": "23",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "gene-expression"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-24",
+      "official": {
+        "number": "24",
+        "points": 1,
+        "paper_page": 10,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "mutations"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-25",
+      "official": {
+        "number": "25",
+        "points": 2,
+        "paper_page": 10,
+        "scoring_page": 5,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ecosystems"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-26",
+      "official": {
+        "number": "26",
+        "points": 2,
+        "paper_page": 11,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "ecosystems"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    },
+    {
+      "id": "biology-2005-main-f2005-basic-27",
+      "official": {
+        "number": "27",
+        "points": 2,
+        "paper_page": 12,
+        "scoring_page": 6,
+        "requirements": []
+      },
+      "community": {
+        "topics": [
+          "species-interactions",
+          "biodiversity"
+        ],
+        "basis": "content",
+        "difficulty": null,
+        "note": null
+      },
+      "verification": "extracted",
+      "content_policy": "metadata_only"
+    }
+  ]
+}

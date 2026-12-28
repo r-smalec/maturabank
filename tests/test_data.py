@@ -15,7 +15,7 @@ def physics():
     return load_subject("physics")
 
 
-@pytest.fixture(scope="module", params=["physics", "mathematics"])
+@pytest.fixture(scope="module", params=["biology", "chemistry", "mathematics", "physics"])
 def subject(request):
     return load_subject(request.param)
 
@@ -33,7 +33,7 @@ def test_every_requirement_is_recognised(subject):
 def test_requirement_texts_are_clean(subject):
     for _, task in subject.tasks():
         for r in task.official.requirements:
-            assert 8 < len(r.text) < 420, (task.id, r.text)
+            assert 8 < len(r.text) < 450, (task.id, r.text)
             assert "Strona" not in r.text and "Rozporządzenie" not in r.text, task.id
 
 
